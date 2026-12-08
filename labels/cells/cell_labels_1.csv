@@ -1,0 +1,700 @@
+block,cell,label,bad_points,note
+117533,C8,5,1;5;6;10;11;12;15;16;17;20;21;25,sand bar; water left & bank right
+117533,B7,0,,mixed scattered trees/fallow; rb 0.32
+118534,F3,1,1;3,embankment
+118534,G3,1,5;10;15;16;17;18;19;20;21;22;23;24;25,lower part cooling towers
+118534,G4,1,5;10;15;16;17;18;19;20;21;22;23;24;25,lower part embankment/plant
+118534,F4,1,4;5;9;10;14;15;19;20;24;25,divider and east embankment
+118534,H3,7,,
+118534,H4,7,8;9;10;13;14;15;18;19;20,green patches
+118534,I4,7,,coal yard
+118534,I5,10,1;2;3;4;5;11;12;13,rail/canal
+118534,I6,0,,mostly village/trees
+118534,D4,6,1;2;5;6;7;10;11;15;16;20;21;22;25,green gaps
+121531,H2,2,7;9;12,small clearings
+121531,I2,2,,
+121531,I3,2,,
+121531,A7,3,6;7,bare patch
+121531,D6,3,24,
+121531,G0,3,6;7;12;13,field/stream
+121531,H6,0,,low NDVI all seasons; ambiguous crop/fallow
+121531,I5,4,1;2;3;6;7;12,trees/houses
+121531,B2,4,21;22,kh>sm field pattern; rail
+121531,A3,4,4;5;10;21,trees/road
+121531,D7,0,,mixed eroded scrub
+121535,A2,2,,
+118534,D5,0,,mostly scrub; colony only top-left
+118534,C1,2,5;10;15;20;25,sand edge
+118534,D1,2,,
+118534,C4,3,,relabel scrub
+118534,D7,2,5;10;15;20;25,bare edge
+118534,B5,4,1;2;6;7,relabel rb>sm fields
+118534,B6,4,13;14,relabel fields
+118534,G8,4,1;2;3;7;8;12;13,village/trees
+118534,H9,4,6;7,
+118534,B2,4,1;6;11;16;21,relabel rb 0.40; river edge
+118534,F7,0,,NDVI not fallow; mixed
+119532,I4,0,,mixed sand/fields
+119532,H3,0,,sand mixed with water pools
+119532,G9,3,15;20,relabel scrub/grass
+119532,F9,3,4;9;10;14;15,relabel scrub; road
+119532,H8,3,,
+119532,I6,3,6;11;7,
+119532,B5,4,4;5;10,
+119532,F6,4,13;14;18;19,village
+119532,G5,4,19;20;24,
+119532,A4,4,6;11;12,trees
+119536,H3,2,,
+119536,J5,2,,
+119536,J6,2,7;12;13,clearing
+119536,I5,2,,
+120534,C9,2,,
+120534,D9,2,,
+120534,I8,2,,
+120534,A6,2,6;11,
+120534,F8,2,11;12;16;17;18,relabel NDVI high
+120534,H4,4,8;13;18;23,road
+120534,J4,4,7;8;15,
+120534,E1,4,2;7;11;12;16,river
+120534,B2,4,,
+120534,G0,5,,
+121531,H1,2,,
+121535,D3,2,,
+121535,E6,2,,
+121535,J4,2,,
+121535,I8,3,16;21;22;23;24,fields bottom
+121535,G4,4,1;2;6;7;14,
+121535,H5,4,7;12;17;21,trees
+121535,G2,4,2;3;4;8;9,village
+122531,B2,2,23,
+122531,B3,3,,relabel patchy
+122531,A3,3,6;7,
+122531,C1,3,8;9;12;13;14,bare patches
+122531,E1,4,16;17;18,road/village
+122531,F2,4,2;7;12;13,tree belt
+122531,H6,4,3;8,road
+122531,F5,4,13;18,village
+122531,J9,5,3;18;19;23,trees
+122535,A6,2,,
+122535,C7,2,,
+122535,F4,2,,
+122535,G1,2,,
+122535,H3,3,,
+122535,H9,3,8;9,path
+122535,B1,4,2;3;8,road/trees
+122535,J4,4,,
+123530,D1,5,1;2;3;6;9;11;16;17;21;22;23,water channel and fields
+123530,E2,5,1;2;6;7;11;12;16;17;21;22;23,water channel
+123530,B4,3,,
+123530,D3,3,18;19;22;23;25,stream/fields
+123530,C4,3,,
+123530,A3,4,18;19;22;23;24,trees
+123534,C0,0,,water only top part; drawdown
+123534,C7,2,,
+123534,D8,2,16;21;22,field
+123534,D9,2,,
+123534,E9,2,,
+123534,E6,3,13;14;17;18;19;22;23,fields
+123534,A7,0,,mixed scrub/fields
+123534,C4,3,1;6,road
+123534,G6,4,4;7;9;12;13;18;19;23,stream/village
+123534,I7,4,11;12;13;22,
+123534,J6,4,2;3;7;19;24,
+123534,G8,4,7;8;13;14;19;20,village/trees
+123534,H5,5,3;8;9;13;14;18;19,houses/road
+123538,B5,0,,sand/water mixed
+123538,B6,0,,sand/water/forest mixed
+123538,C1,3,,relabel sm<0.3
+123538,C2,3,,relabel sm<0.3
+123538,C3,2,,
+123538,C8,2,,
+123538,A8,3,,
+123538,I7,3,1,nodata
+123538,E5,4,7;18;19,trees/village
+123538,D7,4,12,
+123538,F8,4,17;18;22;23;24,road/stream
+123538,G6,4,13;18,
+124528,J9,0,,mixed sand/grass
+124532,B5,2,,
+124532,D3,0,,strips road/open
+124532,E3,2,3;8;21;22,road/open
+124532,H3,0,,half forest half fields
+124532,F1,3,13;18,path
+124532,D5,0,,mixed scrub/fields
+124532,I8,4,1;2;8;19;24,relabel fields
+124532,J2,4,3;4;19;20;24,pond/village
+124532,J4,4,7;12;17;21,road/houses
+124532,A2,4,1;6,
+124532,B1,4,1;6,
+124532,F5,5,1;3;4;5;8;9;10,trees
+124532,G6,5,1;2;3;6;8;11;16;21,road/trees
+124532,A7,5,,
+124536,G6,3,,relabel sm<0.3
+124536,H7,2,,
+124536,I3,2,,
+124536,J1,2,,
+124536,F6,3,3;8;9;13;14,clearing
+124536,H3,3,7;8;12;13;14;18;19,clearing
+124536,B0,4,10;14;15,trees
+124536,E0,4,10;15;19;20;24;25,trees
+124536,A3,0,,mostly trees/river
+124540,J2,5,4;5;6;10;11;15;16;20;21;22;25,water/banks
+124540,H4,0,,road/fields
+124540,G8,2,1;2;21;22;23;24;25,road/fields
+124540,I8,0,,village top
+124540,I9,2,1;2;6,road
+124540,F7,0,,mixed grass/fields
+124540,E5,0,,river mixed
+124540,F9,4,19;20;22;23;24;25,road/forest strip
+124540,I6,4,6;7;11;12,trees
+125529,I1,5,1;2;6;7;11;16;21,water channel
+125529,J1,5,2;3;7;8;12;13;17;18;22;23,water channel
+125529,G3,2,16;21,
+125529,F2,2,2;3,river
+125529,A2,2,,
+125529,E3,2,1;2;3;4;10,river
+125529,D6,0,,mixed fields/trees
+125529,E7,3,1;2;6,bare
+125529,C9,0,,mixed scrub/bare; nodata
+125529,H8,3,11;16,bare
+125529,F8,4,1;6,kharif fields
+125529,B6,4,5;10,trees
+125529,D3,5,1;6;11;16,relabel NDVI<0.3 all seasons
+125529,J5,4,2;3;7;8;19;20,river/houses
+125529,E5,5,1;2;6;7;11;16,fields/stream
+125533,D5,2,4;5;9;10,nodata
+125533,J3,2,1;2;3;6;7;11;16,open grass
+125533,A9,0,,low NDVI mixed
+125533,A5,3,,
+125533,A8,3,1;6;7;11;12,bare
+125533,B0,4,1;6;11;16;21,road
+125533,F1,4,9;10;15,
+125533,G0,4,,
+125533,G7,5,4;5,
+125533,H3,5,,
+125537,B9,5,3;4;5;8;9;10;13;14;15;18;19;20;23;24;25,only left sand
+125537,A1,2,1;2;6;7;11;16;21,
+125537,E0,2,,
+125537,F4,2,,
+125537,G8,0,,half fields/roads
+125537,E6,3,,
+125537,D2,0,,mixed fields/trees
+125537,H4,4,9;13;24,
+125537,I8,4,9;10;15;25,
+125537,J5,4,8;9;11;16;17,trees/stream
+125537,H8,4,1;2;6;7;8;13;14;15;19,village/trees
+125537,J1,0,,mixed scrub/fields
+125541,C9,0,,sand/water/scrub mixed
+125541,D8,0,,half scrub half sand
+125541,H2,0,,water channel large
+125541,I0,5,1;2;6;7;11;12;16;17;21;22;14;19;24,left bank fields; channel
+125541,J0,0,,mixed channels
+125541,I5,2,21;22;23;24;25,fields
+125541,J4,2,1;2;3;4;5;9;10;14;16;21;22;23;24;25,
+125541,G9,0,,half forest half fields
+125541,H5,2,,
+125541,F6,3,21;22;23;24;25,fields
+125541,I3,0,,mixed fields/trees
+125541,H8,4,9;14;20;24;25,trees
+125541,I9,4,6;11;12;13;14,trees
+125541,H7,4,12;13;14,
+126529,D9,9,,
+126529,C9,0,,village/fields top; dump bottom
+126529,D8,9,22;23,pit edge
+126529,E8,8,1;2;6,S2 pit/coal
+126529,E9,8,,S2 pit; hi-res old
+126529,F8,8,1;2;6;11;16;21;22,veg edge
+126529,F9,8,,benches
+126529,G7,0,,construction site ambiguous
+126529,I8,2,,
+126529,J6,2,,
+126529,J9,2,7;8;16;21,clearings
+126529,H9,2,1;6;11;16;21;22,open
+126529,G2,3,,
+126529,I3,0,,mixed fields/scrub
+126529,F4,4,,
+126529,H4,4,3;4;8,village
+126529,B5,4,5;10,
+126529,A6,0,,mixed houses/bare/fields
+126529,A1,5,1;2;6;7,fields
+126533,D6,2,1;6,
+126533,E4,3,1;2;3;4;5,relabel patchy
+126533,H7,3,1;2;3,relabel patchy
+126533,D4,3,,
+126533,E2,0,,mixed fallow/scrub
+126533,G3,3,,
+126533,F7,4,,
+126533,I1,0,,half scrub half fields
+126533,J5,4,,
+126533,H1,4,1;6;11;16;21,tree strip
+126533,I6,5,5;21,
+126537,I2,0,,mostly fields; sand only left
+126537,C0,5,3;4;8;9;13;14;19;20;24;25,channel
+126537,A5,0,,mostly fields; few houses
+126537,F0,2,1;2;3;4;5,
+126537,C8,4,13;22,
+126537,G8,4,13;14;18;23,trees
+126537,I4,0,,river mixed
+126537,A8,4,1;2;3,road/houses
+126541,B0,0,,water/sand/trees mixed
+126541,A1,0,,half sand half fields
+126541,C5,2,,
+126541,D6,2,11;12;13;16;17,bare strip
+126541,G4,2,21;22;23,road
+126541,F9,2,,
+126541,H8,0,,mixed trees/grass/stream
+126541,I8,0,,mixed trees/grass
+126541,A5,4,,
+126541,E9,0,,fields top forest bottom
+126541,I0,0,,half trees half fields
+127527,I6,2,,
+127527,J8,2,,
+127527,H8,2,,
+127527,A7,2,3;4;5;9,clearings
+128528,B2,2,,
+128528,D6,2,,
+128528,F8,2,,
+128528,J5,2,4;5,clearing
+128528,I2,3,9,pond
+128528,H3,2,1;6;7,relabel sm 0.36; clearings
+128528,J0,0,,mixed fields/stream
+128532,C0,6,1;2;3;4;5;6;10;11;16;21;22;25,open/trees
+128532,C1,6,1;5;16;21;22;23;24;25,trees/open
+128532,B0,0,,sparse houses mostly open
+128532,C5,4,2,house
+128532,D5,4,2;6;19;23,houses
+128532,J9,4,7;8;11;12;22;23;24,houses/trees
+128532,J4,2,,
+128532,I3,2,,
+128532,F6,2,3;4;7;8,clearing
+128532,H5,2,,
+128532,D2,3,,
+128532,G2,2,1;6;11;12,relabel closed canopy; clearings
+128532,C8,0,,fields/village mixed
+128536,H8,1,1;2;6;7;11;16;17;18;21;22;23;24;25,relabel water in ash dyke; ash/bank excluded
+128536,I8,0,,ash only top strip; village
+128536,H9,0,,mostly scrub; pond corner
+128536,D3,2,,
+129531,D8,0,,eroded scrub kh 0.5; nodata
+129531,E8,0,,ravine scrub/bare mixed
+129531,E6,0,,mixed trees/bare/pond
+129531,C7,2,3;4,clearing
+129531,D7,2,5;10,bare edge
+129531,C8,2,13;14;15;20,clearings
+129531,B1,4,2;3;7;16;21,houses
+129531,C1,4,1;2;3;4;8,village
+129531,H3,4,11;16,road
+129531,J9,4,1;2;6;7;11;17,village/road
+129535,C4,1,16;17;21;22,dyke
+129535,D4,1,16;20;21;22;25,bank
+129535,C5,0,,water only left strip
+129535,A5,7,1;2;6;7,trees
+129535,B5,7,7;8;12;13;17;21,trees/canal
+129535,A6,0,,mostly scrub
+129535,B6,0,,scrub/fields
+129535,A4,0,,plant mostly trees
+129535,G5,6,16;17;21;22,road/rail
+129535,F5,6,4;5;9;10;14;15,open field
+129535,B2,0,,colony mostly trees
+129535,H5,4,4;5;12,houses
+129535,I5,4,,
+129535,G1,4,1;5;21;22;23;24;25,village/road
+130526,C2,2,,
+130526,A1,0,,forest with field strips
+130530,B8,0,,sand/channel/fields mixed
+130530,C8,4,4;5;9;10;15;16,relabel rb 0.59; village
+130530,H5,0,,water only top-left; wetland
+130530,A2,4,4;9,houses
+130530,B1,4,3;4;8;9;12;13;14;17,village
+130530,D3,4,3;4;8;9;13;14;21;22;23,village/river
+130530,I4,4,5,
+127527,F8,0,,half bare half trees
+127527,I2,2,11;12;13;14;16;17,relabel sm 0.40; clearing
+127527,E5,0,,low NDVI terraced fields ambiguous
+127527,E9,4,21;22;23;24;25,stream/road
+127527,C5,4,6;11;12;16,trees/road
+127527,B2,0,,village/trees mixed
+127527,E6,0,,low NDVI ambiguous
+127531,A6,2,,
+127531,C1,2,,
+127531,H7,2,,
+127531,J6,2,,
+127531,F1,3,8;9;13;14;18,bare rock
+127531,J3,0,,mixed bare/scrub/fields
+127531,I1,0,,weak crop signal; trees/village
+127531,J0,4,1;2;7;8,trees
+127531,D8,0,,fields/trees/village mixed
+127535,A6,2,,
+127535,B6,2,16;17;21;22,field
+127535,G4,2,11;14;15,stream
+127535,H3,2,21;22,open
+127535,I5,3,,
+127535,J6,3,,
+127535,H6,3,,
+127535,C2,4,1;2;3;4;19;24,village/road
+127535,D2,4,11;16;17;18;19;20;21,road/fields bare
+127535,C8,0,,trees/stream/fields mixed
+127535,B1,4,1;6;7;11;12;16,trees/houses
+127535,J3,0,,bare only center; trees around
+127539,C7,2,,
+127539,D9,2,17;21;22;23,clearing
+127539,G7,2,,
+127539,D5,2,21;22;23,
+127539,H9,0,,half trees half bare
+127539,I7,3,,
+127539,E7,4,2;7;8;10;19;20,houses/trees
+127539,C0,4,2;3;4;8;9,village
+127539,F6,0,,village/fields/trees mixed
+127539,B3,0,,village/fields/trees mixed
+127543,G8,5,4;5;9;10;14;15;19;20;23;24;25,channel
+127543,H9,5,15;19;20;24;25,forest edge
+127543,I8,0,,channel and fields
+127543,C6,2,,
+127543,C7,2,4;5,
+127543,D8,2,16;21;22;23;24;25,road/open
+127543,D5,3,,
+127543,A6,3,,
+127543,E8,4,,
+127543,E9,4,4;5;8;9;10;14;15;21,road/houses
+128536,E1,2,3;8;14;19;24,stream bed
+128536,F3,2,,
+128536,E8,2,1;2;6;7,open
+128536,I2,4,1;6;20;21,houses/road
+128536,J5,4,5;12;16;21,houses/road
+128536,G2,4,1;2;6;16;17;21,houses/trees
+128536,H4,4,22;23;21,houses/road
+128540,E5,2,,
+128540,F3,2,1;2;3;4;5;6;7;8,fields top
+128540,H8,2,,
+128540,J4,2,,
+128540,G6,0,,fields/scrub/pond mixed
+128540,D8,0,,fields top forest bottom
+128540,A9,4,7;12;16;21,road/trees
+128540,H3,4,6;13;18;19;21,houses/trees
+128540,J9,4,6;7;12;13;14;17;18;19,tree block/road
+128540,B8,4,1;6;11;16;21;22;23,village/trees
+128544,I1,5,4;5;10,trees
+128544,I3,5,16;17;18;19;20;21;22;23;24;25,plantation rows
+128544,H6,0,,sapling plantation rows ambiguous
+128544,I6,0,,plantation/scrub kh 0.45
+128544,J4,3,3;8;13,track
+128544,J7,3,,
+128544,B8,4,7;8,road
+128544,A6,4,4;5;8;9,houses/trees
+128544,C9,0,,nodata; mixed village
+129527,A3,2,,
+129527,D5,2,,
+129527,F7,2,,
+129527,I5,2,21;22,
+129527,A8,0,,mixed scrub/fields/pond
+129527,H3,2,19;20;22;23;24;25,relabel sm 0.33; fields/pond
+129527,I1,0,,forest/fields/stream mixed
+129527,I4,4,1;2;3;4;5;9;10;16;19;20;21;22,trees/road
+129531,B3,0,,bare top fields bottom
+129531,C5,0,,scrub/bare mixed kh 0.38
+129535,B0,4,1;6;11;16;21,houses/road
+129539,A2,0,,half open half forest
+129539,B1,2,9;10;20,
+129539,D2,3,1;2;3;4;5;6,open field
+129539,F2,0,,fallow with scattered trees
+129539,G1,0,,mixed
+129539,F8,0,,rock/trees/fields mixed
+129539,I3,4,1;2;3;4;6;7;8;9;10,village
+129539,I4,4,,
+129539,J3,4,3;4,
+129539,C8,4,3;4;5;9;10;18,houses
+129543,G6,2,6;7;8;9,road
+129543,H7,2,21;22,road
+129543,C4,3,,relabel sm 0.21
+129543,H5,2,3;7;8;12;13;18;19;21,road
+129543,F5,3,,
+129543,C1,3,,
+129543,D1,3,,
+129543,E3,0,,bare center ringed by forest
+129543,I1,4,3;4;8;9;13;14;19;25,road/houses
+129543,I2,4,4;5;10;16;21;22;25,houses/road
+130526,B6,2,,
+130526,E4,2,,
+130526,F8,2,,
+130535,D9,0,,shed only small; rest trees/bare
+130535,A1,4,3;4;5;9;10;15;25,village
+130535,D1,4,2;3;4;7;8;13;14,village
+130535,F0,0,,village/water/fields mixed
+130535,E7,4,1;2;6;7;14;15;20,houses/road
+130535,J7,0,,mixed scrub/fields
+130535,I4,3,4;5;10,fields
+130539,C3,0,,half bare half forest
+130539,C4,0,,mixed forest/bare
+130539,C1,3,,
+130539,E5,0,,eroded mixed with trees
+130539,E2,0,,fields/trees mixed
+130539,H5,4,7;8;9;12;13,houses
+130539,H7,4,1;6;7;8;11;16;17;18;22,trees/houses
+130539,G9,4,3;4;8;13;18;23;24,road/trees
+130539,A4,4,1;2;3;4;5;10;15,canal/road
+130543,A1,0,,sm 0.24 ambiguous dense/open
+130543,I0,2,1;2;3;4;5,open top
+130543,J2,2,16;17;18;19;20,road
+130543,E2,3,,
+130543,F5,3,,
+130543,G5,0,,rock with trees ambiguous
+130543,B8,4,,
+130543,D9,4,3;8;9;23,houses/trees
+131531,G8,0,,kh 0.42 grassland not fallow
+131531,F8,0,,kh 0.38 mixed
+131531,I2,0,,river mixed
+131531,A4,0,,pond small; village
+131531,B5,4,,
+131531,C3,4,,
+131531,F4,4,2;3;7;8;12;13;16;17;18;22,village
+131531,J3,4,8;12;13;14,houses
+131535,B9,0,,water only top 5 points
+131535,E9,9,,relabel fresh spoil dump
+131535,F9,8,1;6,
+131535,E8,9,,
+131535,F8,9,1;2;6;7;11,trees
+131535,G8,0,,half dump half forest
+131535,H7,9,1;2;6,relabel fresh spoil
+131535,H8,0,,dump/trees/facility mixed
+131535,I7,9,21;22;23;24;25,haul road
+131535,I8,0,,dump/facility mixed
+131535,J7,7,1;2,coal yard
+131535,J6,7,16;17;21;22,bare/trees
+131535,J8,0,,haul roads/facility mixed
+131535,B1,0,,weak NDVI; rail
+131535,D2,4,9;14,track
+131535,F2,4,17;18;19;22;23,village
+131535,C5,4,1;6,village
+131535,J1,3,,
+131535,I0,3,,
+131539,I1,2,1;2;3;4;5;6;7;8;9;10,fields/road top
+131539,I8,0,,forest top fields bottom
+131539,D9,5,1;2;6,relabel NDVI<0.3 all; road
+131539,F0,0,,mixed trees/fields
+131539,H0,4,,
+131539,A9,4,,
+131539,C0,4,9;16;17;18,trees/road
+131539,C8,0,,stream/trees through fields
+131543,C4,3,,
+131543,E2,3,,
+131543,F1,3,,
+131543,D8,3,20;24;25,fields
+131543,J5,0,,grassy kh 0.37 ambiguous
+131543,J4,5,1;2;3;4;5;21;22;23;24;25,veg strips top/bottom
+131543,I6,0,,grassland kh 0.38
+131543,A3,4,3;4;9;13,houses/trees
+131543,J9,4,1;2;3;6,village
+131543,I9,0,,weak; trees/village
+132528,D4,8,1;2;5;6;10;11;16;20;21;25,stone quarry; forest/pond edges
+132528,A7,0,,quarry only center
+132528,A9,0,,village/fields mostly
+132528,E5,0,,quarry only top; fields
+132528,F6,0,,sm 0.25 forest/fields mixed
+132528,G6,0,,mixed
+132528,H5,4,1;2;3;7;8;12;13;16;17,trees/village
+132528,I4,4,4;14;19,
+132528,J1,0,,trees/fields mixed
+132528,C8,4,3;7;12;13,road/trees
+132532,D8,6,6;11;16;21,open plot
+132532,D9,6,10;14;15,trees/pond
+132532,C9,6,,
+132532,E9,6,,
+132532,F9,0,,fields center
+132532,C8,6,,
+132532,B0,0,,mostly fields; road strip
+132532,I7,0,,colony blocks with open ground
+132532,B5,0,,mostly fields
+132532,A0,0,,river/fields mostly
+132532,E8,0,,cleared plot kh 0.35 ambiguous
+132532,D4,4,,
+132532,E5,4,3;8;13;18;23,tree row
+132532,H7,4,5;10;15;20;25,stream
+132532,G4,4,1;2;3;4;5,
+132536,H7,0,,forest patch small; fields
+132536,C8,0,,plantation strip; fields
+132536,J5,0,,fallow fields with forest bottom; kh 0.36
+132536,J6,0,,mixed
+132536,C1,4,3;8;13;14;18;19;23,village/road
+132536,D3,4,7;12;13;14;17,trees
+132536,F6,4,2;3;7;8;14,ground/trees
+132536,E9,4,12;13;14;21;22,road/trees
+132540,B2,2,,
+132540,B5,2,,
+132540,C7,2,1;2;3;4;5;9;10,open top
+132540,A3,2,,
+132540,D4,0,,mixed scrub/fields
+132540,E7,0,,village/fields mixed
+132540,G9,5,8;9;16,shrubs
+132540,I1,5,1;2;6;11;16;17;21;22,stream/trees
+132540,H3,4,3;6;7,pond/trees
+132540,J8,4,6;11;12;13,village/road
+132540,F1,0,,weak NDVI mixed
+132544,J1,0,,rock top fields bottom
+132544,J5,5,1;6;11;16;21;22;23;24;25,fields/trees
+132544,B1,0,,rock with scrub ambiguous
+132544,D8,0,,rock/tree bands mixed
+132544,G7,0,,fields/rock/trees mixed
+132544,E6,0,,mixed
+132544,E1,4,6;11,houses
+132544,D4,4,10;15;20;25,road
+132544,B8,0,,NDVI borderline crop/fallow
+132544,G5,0,,pond/fallow mixed
+130535,J1,0,,quarry/pond mixed; not clear industrial
+130535,I1,0,,mostly open scrub
+130535,C9,0,,fields not industrial
+130543,C8,5,1;6,relabel NDVI<0.3 all seasons
+131527,C9,2,1,
+131527,H5,2,,
+131527,H8,2,,
+131527,D9,2,,
+131527,B7,0,,half grass half forest
+131527,F1,0,,village/fields mixed
+131527,F7,0,,fields/pond mixed
+131527,D5,4,7;11;12;16;17;21;22;23,village
+131527,E3,4,4;5;9;10,trees
+131527,A8,4,1;2;6;7;11;16;21,trees
+131527,G1,0,,weak NDVI; village
+133532,I4,10,16;17;18;19;20;21;22;23;24;25,dry ash; dyke/water bottom
+133532,I5,0,,dyke/water/ash mixed
+133532,H4,7,1;2;6,relabel coal stockyard/siding
+133532,J3,10,1;6;11;16;21;22,ash slurry pond; MNDWI>0
+133532,J4,10,10;15;20;25,ash slurry; dyke
+133532,J5,0,,half slurry half trees
+133532,I9,1,4;5;10;15,shore
+133532,J9,1,21;22,
+133532,I8,1,3;4;5;9;10,islands
+133532,A4,6,20;25,open
+133532,A5,6,1,
+133532,B6,6,6;11,trees
+133532,B7,6,,
+133532,E0,6,8;13,playground
+133532,F0,6,,
+133532,F1,6,,
+133532,D1,6,1;2;3,open
+133532,E1,6,2;7,trees
+133532,J1,6,10;15;19;20;21;22;23;24;25,open ground
+133532,G1,6,1;2,open/trees
+133532,D2,0,,grassy plot kh 0.37
+133532,C3,0,,open land kh 0.34
+133532,H8,0,,drawdown fields/water
+133532,A9,0,,trees/settlement/road mixed
+133532,C0,0,,settlement/fields mixed
+133532,F7,0,,rail/ponds/fields mixed
+133536,F9,3,1;2;3;4;5,relabel sm 0.25; open top
+133536,G5,4,1;6;7;11,relabel fields; trees/houses
+133536,A4,3,,
+133536,J5,5,7;12;17;18;19;20,stream/houses
+133536,J4,5,1;6,fields
+133536,I6,0,,scrub/bare mixed kh 0.41
+133536,C4,4,1;2;3;6;10;15;20;25,village/trees
+133536,E5,4,1;2;3;8;10;15,trees
+133536,E7,4,2;3;17;18;19,pond/road
+133536,F1,4,1;2,trees
+133540,A6,0,,pond too small
+133540,I5,5,17;18;19;20;22;23;24;25,scrub bottom
+133540,H4,5,1;6;7;16,trees
+133540,G6,5,11;16;17;21;22;23,trees/pond
+133540,G0,5,1;2;6,shrubs
+133540,A3,0,,fields with trees
+133540,J6,3,1;6;11;16;21,road/plantation
+133540,B5,4,4;5;10,trees/stream
+133540,D5,4,4;5,pond
+133540,E6,4,1;6;7,trees
+133540,F8,4,1;2;3;4;6;16,village/trees
+133544,B6,5,,bare rock
+133544,A6,5,1;2;3;4;5;16;21;22,fields
+133544,D3,0,,rock/fields mixed
+133544,E1,0,,rock with tree strands
+133544,J8,0,,river mixed
+133544,C0,0,,pond small
+133544,E8,3,,relabel sm 0.20
+133544,J0,3,,relabel sm 0.23
+133544,F6,3,,
+133544,I1,3,4;9;15;20;25,road
+133544,B2,4,2;3;6,houses
+133544,C2,4,1;6,pond
+133544,G6,0,,trees/fields mixed
+134530,H0,0,,sand/channel/islands mixed
+134530,I1,0,,river/fields mixed
+134530,G0,0,,sand/water mixed
+134530,J1,0,,braided channels
+134530,H5,0,,fields/sand plot mixed
+134530,D6,0,,mixed
+134530,D7,0,,fields top forest bottom
+134530,D8,2,1;2;3;4;5,houses/fields top
+134530,E9,0,,trees/fields mixed
+134530,B7,4,1;5;10;16;21,trees
+134530,J8,4,9;10;16;17;18;21;22;23,village/trees
+134530,I9,4,3;8;13;18;22;23;24,road/village
+134530,F3,4,3;4;5;10;15;19;20,village/trees
+134534,D3,8,,
+134534,D4,8,5,
+134534,E3,8,,
+134534,E4,8,,
+134534,E5,8,5;10,forest edge
+134534,F3,8,,
+134534,F4,8,,
+134534,F5,8,21;22,pit water
+134534,F6,8,,
+134534,G4,8,,
+134534,G6,8,,
+134534,G7,8,5;10;15;20;25,veg edge
+134534,H4,8,16;17;18;19;20;21;22;23;24;25,outside district
+134534,H5,8,16;21;22,outside district
+134534,H6,8,10,
+134534,H7,8,16;17;21;22,buildings
+134534,H8,8,5,
+134534,C2,8,,
+134534,G5,8,3;9;14;20,relabel benches; pit water excluded
+134534,E1,9,11;12;16;17;21;22,outside district
+134534,E2,9,5,
+134534,D1,9,,
+134534,D2,9,20,
+134534,G3,9,,
+134534,H3,9,1;6;16;21;22,outside district
+134534,F2,9,1;6;11;16;21,outside district
+134534,C1,8,,relabel benches/haul roads
+134534,B4,0,,colony small; mostly forest
+134534,B6,2,11;16;21;22,road/clearings
+134534,C8,2,,
+134534,D8,2,,
+134534,E8,2,,
+134538,I0,2,16;17;18;21;22;23;24;25,fields bottom
+134538,J1,0,,fields/trees mixed
+134538,A7,5,1;2;6;7;11;12,cropped strip
+134538,D3,5,1;2;3;8;9;10,trees/fields
+134538,F1,5,3;10;15,trees/canal
+134538,A5,5,4;5;9;10;14;15;19;20;24;25,scrub strip
+134538,G4,0,,fields/trees mixed
+134538,B4,0,,NDVI weak; mixed
+134538,C4,5,3;4;5;8;9;10;14;15;20;24;25,relabel NDVI<0.3; field strips
+134538,B1,4,3;4;8;9,trees
+134538,E4,0,,NDVI low; scrub mixed
+134542,C3,2,1;2;3;4;5;21;22,pale strip/field
+134542,D5,2,,
+134542,I2,0,,fields/stream mixed
+134542,H1,2,,
+134542,E2,0,,trees/fields mixed
+134542,G4,3,1;2;6;8;9,clearings
+134542,A1,4,4;9;14;19;24;10;15,road/houses
+134542,B1,4,3;4;8;13;20,road/houses
+134542,F2,0,,village/roads mixed
+134542,A5,4,3;4;9;14;24;25,trees/village
+134546,I0,3,,
+135532,D1,1,,
+135532,D3,1,,
+135532,D5,1,,
+135532,E0,1,,
+135532,E2,1,,
+135532,E4,1,,
+135532,E6,1,,
+135532,E7,1,,
+135532,F2,1,,
+135532,F4,1,,
+135532,F6,1,,
+135532,F7,1,,
+135532,G3,1,,
+135532,G5,1,,
+135532,G7,1,,
+135532,H3,1,22;23;24;25,shore
+135532,H6,1,14;15;17,island

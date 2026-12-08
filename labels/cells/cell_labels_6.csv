@@ -1,0 +1,232 @@
+block,cell,label,bad_points,note
+133530,C8,0,,river half sand half water mixed
+133530,D9,0,,mostly fields not water
+133530,B8,0,,mostly fields not water
+133530,A5,0,,fields and sand not water
+133530,F9,5,4;5;7;10;12;14;15;17;20;22,river sand bar
+133530,C5,4,5;10;14;19;24,fields; riparian strip
+133530,E5,4,1,fields
+133530,F7,4,1;6;11;16;21;23,fields with hamlet
+133530,G7,4,6;11;12;13;16;21;22,fields with houses and trees
+133534,C4,9,11;16,terraced dump
+133534,C5,9,,terraced dump
+133534,D3,9,,terraced dump
+133534,D4,9,20;24;25,dump; veg corner
+133534,D5,9,,terraced dump
+133534,C8,9,16;21;22,dump some scrub
+133534,C9,9,,dump
+133534,B8,9,,dump
+133534,B9,9,,dump
+133534,A8,0,,dark surface unclear pit vs dump
+133534,E4,9,,dump sparse veg
+133534,F4,9,6;7;21,dump with structure
+133534,G4,9,,dump
+133534,H4,0,,vegetated dump borderline plantation
+133534,F0,9,,dump
+133534,G0,9,,dump
+133534,G1,9,25,dump
+133534,E0,9,,terraced dump
+133534,C3,0,,dark channel unclear pit vs dump
+133534,D8,0,,vegetated with roads not dump
+133534,A3,8,3;4;11;12;13;16;17;18,pit with ponds
+133534,A4,8,15;20,pit floor
+133534,B3,8,12;13;14;16;17,pit with water strip
+133534,B4,8,6,pit floor
+133534,B5,8,,pit floor
+133534,A5,8,,coal benches with fire
+133534,C0,8,,coal benches
+133534,D0,8,8;9,pit with dark pond
+133534,D1,8,,coal benches and haul roads
+133534,C1,8,3;4,mine benches
+133534,A6,8,,coal pit
+133534,B6,8,,coal pit with haul roads
+133534,I2,0,,coal yard vs pit floor ambiguous
+133534,I1,0,,mixed scrub coal and buildings
+133534,J0,7,1;3;4;5;8;9;10;21;22;25,workshop complex; trees removed
+133534,J1,7,1;2;3;5;6;7;9;10,industrial sheds and rail; trees removed
+133534,H6,0,,mostly scrub with rail lines
+133534,I6,0,,mostly trees few sheds
+133534,F7,2,,reclaimed plantation; NDVI high all seasons
+133534,G7,2,20;24;25,forest; road corner
+133534,A0,2,,forest
+133534,B0,0,,S2 shows mine expansion over forest
+133534,I4,3,6;7;11;12;13;14;15,scrub; road removed
+133538,G6,0,,forest top fields bottom
+133538,F5,2,3;16,forest
+133538,H8,0,,mixed fields village forest
+133538,D1,0,,forest patch within fields
+133538,J2,3,,open forest
+133538,E4,0,,fields and forest strip mixed
+133538,A3,0,,kharif NDVI 0.32 crop vs fallow ambiguous
+133538,B8,5,5,fallow low NDVI all seasons
+133538,C7,0,,kharif NDVI 0.36 crop vs fallow ambiguous
+133538,D7,0,,kharif NDVI 0.31 crop vs fallow ambiguous
+133538,A7,4,3;8,kharif crop NDVI 0.41 not fallow
+133538,C4,0,,weak crop signal with hamlet
+133538,F1,4,6;20,fields with trees
+133538,H4,4,7;13;14,kharif fields
+133538,B4,0,,kharif NDVI 0.30 ambiguous
+133542,F0,0,,small quarry mostly forest and fields
+133542,D8,2,,forest
+133542,G7,2,,forest
+133542,I5,2,1;2;6;7;8;9;12,forest; clearing removed
+133542,J8,2,,forest
+133542,H6,3,,open forest
+133542,G2,0,,fields with quarry pond mixed
+133542,I0,0,,orchard and quarry pits mixed
+133542,A7,4,,rabi crop
+133542,B7,4,6,rabi crop
+133542,C5,4,7;12,rabi crop
+133542,C1,4,3;4;8;9,rabi crop; hamlet removed
+133546,I5,3,,sparse trees on bare ground; scrub not fallow
+133546,J6,0,,fields and barren mixed
+133546,H5,3,,open forest
+133546,H7,3,,open forest
+133546,J8,3,3;4,open forest; bare patch removed
+133546,I3,3,,open forest
+134532,E4,10,21;22,ash pond
+134532,E5,10,,wet ash pond
+134532,E6,10,,ash pond
+134532,F5,0,,mostly dyke and rail
+134532,F6,10,15;19;20;21;22;23;24;25,ash pond; dyke removed
+134532,F2,10,,dry ash
+134532,F3,10,1;2;3;4;5;10,ash pond; dyke removed
+134532,G2,10,21;22;23;24;25,ash pond; dyke removed
+134532,G3,10,,ash pond
+134532,G4,10,4;5;9;10;14;15;20;25,ash pond; dyke removed
+134532,H3,0,,dyke and vegetation outside pond
+134532,F8,10,,S2 shows pond filled with wet ash
+134532,G8,10,,S2 shows ash; hi-res older water
+134532,G9,0,,dykes crossing cell
+134532,H7,0,,dykes and vegetation
+134532,H6,10,5,dry ash
+134532,H5,10,1;6;11;16;21,dry ash; dyke removed
+134532,I5,0,,dyke rail and water
+134532,I6,10,,dry ash
+134532,I7,10,3;5;8;9;10;15,ash; dyke roads removed
+134532,J7,0,,rail lines over half the cell
+134532,I9,10,,ash
+134532,J9,10,1;6;7;12;13;18;19;24;25,ash; dyke removed
+134532,E2,0,,mixed dykes scrub small pond
+134532,H8,0,,plant structures and ash mixed
+134532,F4,0,,rail and coal yard mixed
+134532,A9,0,,no S2 data
+134532,B9,1,1;2;3;4;5,reservoir; top edge no data
+134532,C9,1,,reservoir
+134532,D9,1,1;6,reservoir
+134532,E9,1,1;6;11;16;21;22,reservoir; shore removed
+134532,I0,0,,land and water mixed in S2
+134532,J1,1,3;4;5;8;9;10;13,reservoir; peninsula removed
+134532,J4,1,7;8;11;12;13;16;17;18;22;23,reservoir; island removed
+134532,B2,0,,scattered houses mostly crops
+134532,B1,0,,linear village mostly fields
+134532,A3,4,3;4;9;10,rabi fields; hamlet removed
+134532,B4,4,20;25,rabi crop on drawdown land
+134532,A5,4,1;6,rabi crop on drawdown land
+134536,D6,0,,construction site with river and fields
+134536,A1,2,,forest
+134536,A2,2,3;4;5,forest; fields removed
+134536,A8,2,1;24;25,forest
+134536,I4,3,,open forest
+134536,J6,3,,open forest
+134536,H7,0,,S2 shows bare area; road and canal
+134536,C4,4,1;6,rabi crop
+134536,C5,4,12,rabi crop
+134536,B4,4,6;7;12;13;14,rabi crop; stream removed
+134536,E8,4,4;19;24,rabi crop; houses removed
+134540,C9,0,,single small pond
+134540,E1,0,,grass and shrubs; fallow vs scrub ambiguous
+134540,E2,0,,kharif NDVI 0.41 not fallow
+134540,E4,0,,kharif NDVI 0.48 scrub not fallow
+134540,I6,0,,mixed fields and scrub
+134540,J6,0,,kharif NDVI 0.32 ambiguous
+134540,F0,2,1;2;3;4;5;6;7;8;9;10,forest lower half
+134540,H3,2,16;21,forest
+134540,C8,2,5;10;15;20;25,forest; open right edge removed
+134540,G2,2,3;4;5;14;19,forest
+134540,D6,0,,fields and scrub mixed
+134540,D3,0,,fields trees stream mixed
+134540,B6,0,,scrub and fields mixed
+134540,A7,4,7;8;12;13;14,fields; tree clumps removed
+134544,I8,5,19;20;23;24;25,river sand; channel removed
+134544,J7,0,,water channel crosses half
+134544,H9,5,16;21;22,river sand
+134544,I9,0,,water and sand mixed
+134544,J8,0,,mostly riparian land not water
+134544,J6,5,19;20;23;24;25,river sand; channel removed
+134544,B8,6,1;5;6;7;10;11;15;16;17;21;22,village core; fields removed
+134544,C0,0,,small forested hill in fields
+134544,I3,4,3,rabi crop
+134544,H6,4,12;13,rabi crop
+134544,C8,4,1;2;3;4;6;7;8,rabi crop; village removed
+134544,G8,4,16;21,rabi crop
+135530,A5,0,,reservoir bays half land
+135530,B4,0,,small quarry in fields
+135530,G2,2,,forest
+135530,C8,2,1;6;16;21;22,forest
+135530,D1,2,1;2;6;7;11;12;16;17;21;22,forest; fields removed
+135530,F6,2,,forest
+135530,I5,3,6;7;8,open forest; pond removed
+135530,H7,3,,open forest
+135530,E7,0,,fields and scrub mixed
+135530,D4,4,21;25,rabi crop
+135530,C1,4,3;5;14,rabi crop; houses removed
+135530,F1,4,3;9,rabi crop
+135535,D0,8,2;3;4,mine benches and haul roads
+135535,E0,8,19;20;24;25,S2 shows benches; forest cleared
+135535,F0,9,16;21;22;23;24;25,dump terraces
+135535,G0,9,4;5;9;10;14;15;19;20;24;25,dump terraces in S2
+135535,C0,0,,mine band and forest mixed
+135535,I0,3,,open forest
+135539,I5,0,,bare and scrub ambiguous
+135539,J4,5,13;14;19;24,bare land NDVI low all seasons
+135539,I4,5,,bare land with sparse shrubs
+135539,H6,3,5;6;10;11;15;20;25,open forest; river and nodata edge removed
+135539,J0,4,5;10;15;20;25,crop; stream removed
+135544,F3,5,1;2;6;11;16;21,river sand; channel removed
+135544,F4,5,,river sand
+135544,F5,0,,riverbed cultivation ambiguous
+135544,G2,5,1;2;6;20;24;25,river sand
+135544,G3,0,,riverbed cultivation ambiguous
+135544,F2,0,,water channel crosses cell
+135544,E3,0,,water channel crosses cell
+135544,E4,0,,water channel crosses cell
+135544,E5,0,,mostly sand; water band only
+135544,E6,0,,half water half sand
+135544,E7,0,,water band and nodata
+135544,G0,5,3;4;5;8;9;10,river sand; channel removed
+135544,H0,0,,half water half sand
+135544,J3,0,,small plant in scrub and fields
+135544,A5,0,,mostly fields not settlement
+135544,B2,4,1;3;4;5;23;24,rabi crop; houses removed
+135544,A2,4,7;11;21;22,rabi crop; houses removed
+135544,H4,4,22,crop
+135544,I2,0,,village fields scrub mixed
+136531,I2,0,,river channel and land mixed
+136531,J1,3,,open forest
+136531,J4,3,12;13;17;18,open forest; fields removed
+136531,J5,3,,open forest
+132535,G9,2,,forest
+132535,I8,2,,forest
+132539,D3,5,,bare NDVI low all seasons
+132539,C3,5,13;14;17;18,fallow fields; houses and trees removed
+132539,I6,5,,bare NDVI low all seasons
+132539,I7,5,,bare NDVI low all seasons
+132539,H6,0,,kharif NDVI 0.30 borderline
+132539,G8,0,,kharif crop with village mixed
+132539,D6,4,3;8;13;14;18;23,kharif crop; road and trees removed
+132539,C7,0,,kharif NDVI 0.32 ambiguous
+132539,A4,4,7;13;14,kharif crop; trees removed
+132539,G9,0,,kharif NDVI 0.37 borderline with houses
+132539,E5,0,,fields top forest band below
+132543,J2,5,20;24;25,river sand; water edge removed
+132543,I3,5,6;14;15;19;20,river sand; channel removed
+132543,H5,5,1;2;6;9;10;19;20;24;25,river sand; water removed
+132543,C5,0,,rock and forest strip; kharif NDVI 0.38
+132543,B4,5,4;5;9;10;14;15;19;20;25,bare rock; tree line removed
+132543,D1,5,1;2;3;4;5;6;10;21;22,bare rock; fields removed
+132543,D7,2,1;2;3;6,forest
+132543,F4,0,,open forest and fields mixed
+132543,C8,0,,forest half open half
+132543,A6,0,,scrub strip and fields mixed
+132543,B6,0,,kharif NDVI 0.31 ambiguous

@@ -1,0 +1,12 @@
+V0192,4,1,mixed scrub and fields; pm NDVI 0.42
+V0193,4,2,fields near village; rb NDVI 0.52
+V0194,2,3,closed canopy forest; NDVI high all seasons
+V0195,5,2,river sand bed; NDVI below 0 all seasons
+V0196,3,2,trees and scrub patch; sm NDVI 0.22
+V0197,1,2,pond; dark in SWIR
+V0198,5,2,fallow fields; NDVI low
+V0199,1,3,reservoir; MNDWI 0.55
+V0200,5,1,narrow river with banks; mixed with water
+V0201,2,3,dense forest; NDVI 0.70
+V0202,2,2,forested hill; closed canopy
+V0203,8,2,coal bench; dark grey in pit area

@@ -1,0 +1,12 @@
+V0168,4,2,field pattern; rb NDVI 0.60
+V0169,5,1,mixed fields and hamlet; NDVI low all seasons
+V0170,2,3,closed forest canopy; NDVI high all seasons
+V0171,5,2,barren land; NDVI low all seasons
+V0172,2,2,forest on hills; sm NDVI 0.31
+V0173,8,2,quarry pit with exposed rock; NDVI near zero
+V0174,5,1,sparse scrub and fallow; NDVI low
+V0175,2,2,tree belt along rail line; NDVI high
+V0176,5,2,river sand bar; MNDWI negative
+V0177,5,1,fallow and sparse trees; rb NDVI 0.20
+V0178,4,2,fields with trees; NDVI 0.41 pm and rb
+V0179,4,1,small fields near village; rb NDVI 0.64

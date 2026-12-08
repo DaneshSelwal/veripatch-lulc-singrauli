@@ -1,0 +1,12 @@
+V0144,5,2,barren scrub-like ground; NDVI<0.15 all seasons
+V0145,6,1,village houses among fields; pm NDVI 0.50
+V0146,4,2,field pattern; rb NDVI 0.66
+V0147,2,2,closed forest canopy; NDVI 0.61 pm
+V0148,4,1,mixed fields and trees; rb NDVI 0.64
+V0149,2,2,dense forest; NDVI high all seasons
+V0150,3,1,scrub near mine edge; NDVI low
+V0151,4,2,fields; rb NDVI 0.60
+V0152,1,2,river water channel; dark in SWIR
+V0153,6,1,edge of village near fields
+V0154,5,2,barren ground near road; NDVI ~0.1
+V0155,4,1,fields with scrub; rb NDVI 0.50

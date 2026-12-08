@@ -1,0 +1,808 @@
+site_id,class_id,class_name,conf,block_id,lon,lat,note,image,geotiff
+S0000,7,Industrial,2,129535,82.47364250173113,24.207913059161957,rail siding + coal yard edge,images/07_industrial/S0000.png,patches_tif/S0000.tif
+S0001,1,Water,3,133531,82.65928222941606,24.036969636720663,reservoir,images/01_water/S0001.png,patches_tif/S0001.tif
+S0002,4,Cropland,3,130537,82.48980704490313,24.27710593085326,green fields rabi,images/04_cropland/S0002.png,patches_tif/S0002.tif
+S0003,5,Fallow/Barren,2,132536,82.58334879205628,24.226226046674793,fallow parcels low NDVI all seasons,images/05_fallow_barren/S0003.png,patches_tif/S0003.tif
+S0004,2,Dense forest,3,126539,82.31382330561175,24.38745405536023,,images/02_dense_forest/S0004.png,patches_tif/S0004.tif
+S0005,3,Open forest/Scrub,2,131540,82.55370704227455,24.43602023429667,patchy canopy,images/03_open_forest_scrub/S0005.png,patches_tif/S0005.tif
+S0006,5,Fallow/Barren,2,132543,82.61033372312146,24.584231251546868,grassy flat low NDVI,images/05_fallow_barren/S0006.png,patches_tif/S0006.tif
+S0007,3,Open forest/Scrub,3,133535,82.62771718322108,24.22313949723019,open trees,images/03_open_forest_scrub/S0007.png,patches_tif/S0007.tif
+S0008,2,Dense forest,3,128527,82.41736251312275,23.86177060906458,,images/02_dense_forest/S0008.png,patches_tif/S0008.tif
+S0010,5,Fallow/Barren,3,126542,82.31628799244474,24.50139357103964,river sand,images/05_fallow_barren/S0010.png,patches_tif/S0010.tif
+S0011,3,Open forest/Scrub,2,130545,82.5283821539236,24.64973621944573,sparse trees on bare,images/03_open_forest_scrub/S0011.png,patches_tif/S0011.tif
+S0012,5,Fallow/Barren,2,131539,82.55192214035276,24.402990240397873,bare sparse,images/05_fallow_barren/S0012.png,patches_tif/S0012.tif
+S0013,6,Settlement,2,130533,82.51538902818311,24.107992983250632,village houses,images/06_settlement/S0013.png,patches_tif/S0013.tif
+S0014,6,Settlement,2,131532,82.53888167115976,24.04870191338172,,images/06_settlement/S0014.png,patches_tif/S0014.tif
+S0015,6,Settlement,3,132532,82.60863779462643,24.083471892004752,town,images/06_settlement/S0015.png,patches_tif/S0015.tif
+S0016,2,Dense forest,3,121534,82.06221482154704,24.176839485445807,,images/02_dense_forest/S0016.png,patches_tif/S0016.tif
+S0017,9,Overburden dump,2,132533,82.61153474519254,24.126332780113966,light terraced spoil in mine,images/09_overburden_dump/S0017.png,patches_tif/S0017.tif
+S0018,5,Fallow/Barren,2,130536,82.50406881173878,24.250146658565075,bare red fields low NDVI,images/05_fallow_barren/S0018.png,patches_tif/S0018.tif
+S0019,2,Dense forest,3,124527,82.2239909374698,23.827756484235465,,images/02_dense_forest/S0019.png,patches_tif/S0019.tif
+S0020,2,Dense forest,3,127539,82.33324054439838,24.386832893216887,,images/02_dense_forest/S0020.png,patches_tif/S0020.tif
+S0021,3,Open forest/Scrub,2,126535,82.28895472971037,24.21952151750225,,images/03_open_forest_scrub/S0021.png,patches_tif/S0021.tif
+S0023,6,Settlement,1,131531,82.56024340236266,24.026271878057404,village with trees,images/06_settlement/S0023.png,patches_tif/S0023.tif
+S0024,1,Water,3,132543,82.61490099219627,24.555379033812514,river,images/01_water/S0024.png,patches_tif/S0024.tif
+S0025,3,Open forest/Scrub,2,131544,82.56790785219412,24.594882196049852,scattered trees on bare,images/03_open_forest_scrub/S0025.png,patches_tif/S0025.tif
+S0028,6,Settlement,1,130535,82.51512534357101,24.21075683459873,village + fields,images/06_settlement/S0028.png,patches_tif/S0028.tif
+S0029,3,Open forest/Scrub,2,125536,82.23201773572696,24.258192339519695,,images/03_open_forest_scrub/S0029.png,patches_tif/S0029.tif
+S0030,5,Fallow/Barren,2,131542,82.54086772505504,24.531774570383284,open grassy bare near river,images/05_fallow_barren/S0030.png,patches_tif/S0030.tif
+S0031,3,Open forest/Scrub,2,124538,82.20608949066188,24.35999430796875,,images/03_open_forest_scrub/S0031.png,patches_tif/S0031.tif
+S0032,4,Cropland,3,131535,82.53100477156177,24.22134358682061,,images/04_cropland/S0032.png,patches_tif/S0032.tif
+S0033,6,Settlement,3,133532,82.63022578069611,24.048388387623152,township,images/06_settlement/S0033.png,patches_tif/S0033.tif
+S0035,4,Cropland,3,125535,82.27318345764076,24.198071189233147,,images/04_cropland/S0035.png,patches_tif/S0035.tif
+S0036,1,Water,3,132530,82.59139958472709,23.969604497147937,,images/01_water/S0036.png,patches_tif/S0036.tif
+S0037,8,Active mining,2,129534,82.43257304784846,24.13615361149608,mine benches coal+spoil,images/08_active_mining/S0037.png,patches_tif/S0037.tif
+S0038,4,Cropland,3,132530,82.60880590379142,23.978543199708447,,images/04_cropland/S0038.png,patches_tif/S0038.tif
+S0039,9,Overburden dump,2,132534,82.60815472130712,24.139280954250044,ridged spoil heap,images/09_overburden_dump/S0039.png,patches_tif/S0039.tif
+S0040,1,Water,3,127538,82.3747730829818,24.334267489381343,,images/01_water/S0040.png,patches_tif/S0040.tif
+S0041,6,Settlement,2,130535,82.48829799307492,24.20668695990369,,images/06_settlement/S0041.png,patches_tif/S0041.tif
+S0042,5,Fallow/Barren,2,134543,82.70225697265033,24.58385210318063,river sand flat,images/05_fallow_barren/S0042.png,patches_tif/S0042.tif
+S0044,2,Dense forest,2,126530,82.28394069486069,23.983502780795323,,images/02_dense_forest/S0044.png,patches_tif/S0044.tif
+S0045,2,Dense forest,3,130526,82.51510067258657,23.788958280902502,,images/02_dense_forest/S0045.png,patches_tif/S0045.tif
+S0046,6,Settlement,2,132531,82.59094023284354,24.02017696879596,village row,images/06_settlement/S0046.png,patches_tif/S0046.tif
+S0047,4,Cropland,3,133543,82.66874190677741,24.558313806269677,,images/04_cropland/S0047.png,patches_tif/S0047.tif
+S0048,3,Open forest/Scrub,2,132543,82.60394587084905,24.57111669771206,sparse shrub slope,images/03_open_forest_scrub/S0048.png,patches_tif/S0048.tif
+S0049,2,Dense forest,2,124531,82.20426753538129,24.008893789286663,,images/02_dense_forest/S0049.png,patches_tif/S0049.tif
+S0050,3,Open forest/Scrub,2,126539,82.30298633456559,24.378697979078893,,images/03_open_forest_scrub/S0050.png,patches_tif/S0050.tif
+S0051,5,Fallow/Barren,3,129543,82.46913539510922,24.542513373118908,river sand,images/05_fallow_barren/S0051.png,patches_tif/S0051.tif
+S0053,3,Open forest/Scrub,2,136531,82.79417809039842,24.002040014850866,,images/03_open_forest_scrub/S0053.png,patches_tif/S0053.tif
+S0055,3,Open forest/Scrub,1,121533,82.07079444182692,24.119612886006376,grass + scattered trees,images/03_open_forest_scrub/S0055.png,patches_tif/S0055.tif
+S0056,2,Dense forest,3,123536,82.13542894244239,24.24061156460971,,images/02_dense_forest/S0056.png,patches_tif/S0056.tif
+S0057,6,Settlement,3,133532,82.62519882109814,24.07083568960906,town,images/06_settlement/S0057.png,patches_tif/S0057.tif
+S0058,2,Dense forest,2,122532,82.09844069768467,24.061527435986243,,images/02_dense_forest/S0058.png,patches_tif/S0058.tif
+S0059,6,Settlement,3,133532,82.6346248431817,24.061886099206024,town,images/06_settlement/S0059.png,patches_tif/S0059.tif
+S0060,2,Dense forest,3,127527,82.36275976602053,23.823521681522024,,images/02_dense_forest/S0060.png,patches_tif/S0060.tif
+S0061,2,Dense forest,3,128541,82.3828577336902,24.46133743370743,,images/02_dense_forest/S0061.png,patches_tif/S0061.tif
+S0062,5,Fallow/Barren,2,121532,82.07763070471445,24.054631108155956,bare clearing in forest,images/05_fallow_barren/S0062.png,patches_tif/S0062.tif
+S0063,2,Dense forest,3,131526,82.53870446685256,23.793330206388248,,images/02_dense_forest/S0063.png,patches_tif/S0063.tif
+S0064,2,Dense forest,2,127532,82.34466245570883,24.085479508705845,,images/02_dense_forest/S0064.png,patches_tif/S0064.tif
+S0065,1,Water,3,119531,81.96335371966683,24.042026614614798,river,images/01_water/S0065.png,patches_tif/S0065.tif
+S0066,6,Settlement,1,135543,82.7364721112523,24.57325876676877,village strip in fields,images/06_settlement/S0066.png,patches_tif/S0066.tif
+S0067,3,Open forest/Scrub,2,130527,82.50529900454663,23.858046309198876,,images/03_open_forest_scrub/S0067.png,patches_tif/S0067.tif
+S0068,3,Open forest/Scrub,1,121531,82.06871263848215,24.046565583702105,grass + scattered trees,images/03_open_forest_scrub/S0068.png,patches_tif/S0068.tif
+S0069,1,Water,3,135531,82.7365743768371,24.030785145520024,reservoir,images/01_water/S0069.png,patches_tif/S0069.tif
+S0070,4,Cropland,2,133545,82.66262976774016,24.65607585777937,,images/04_cropland/S0070.png,patches_tif/S0070.tif
+S0071,5,Fallow/Barren,2,124534,82.21263993453023,24.146548052875502,bare field,images/05_fallow_barren/S0071.png,patches_tif/S0071.tif
+S0072,3,Open forest/Scrub,1,123532,82.1525773419414,24.05534941505234,grassy scrub,images/03_open_forest_scrub/S0072.png,patches_tif/S0072.tif
+S0074,2,Dense forest,2,121532,82.07261756188129,24.078598859481257,,images/02_dense_forest/S0074.png,patches_tif/S0074.tif
+S0075,2,Dense forest,2,125540,82.23334211174944,24.415402577376813,,images/02_dense_forest/S0075.png,patches_tif/S0075.tif
+S0077,5,Fallow/Barren,2,128543,82.40342065098933,24.554065528434734,river sand,images/05_fallow_barren/S0077.png,patches_tif/S0077.tif
+S0078,3,Open forest/Scrub,2,123534,82.16769628852882,24.17173337072764,,images/03_open_forest_scrub/S0078.png,patches_tif/S0078.tif
+S0079,7,Industrial,3,129536,82.43742049148223,24.23507868316777,factory,images/07_industrial/S0079.png,patches_tif/S0079.tif
+S0081,5,Fallow/Barren,2,126534,82.31374994411682,24.16964201389391,small excavation/bare,images/05_fallow_barren/S0081.png,patches_tif/S0081.tif
+S0083,2,Dense forest,3,128539,82.39556128703074,24.405505569215975,,images/02_dense_forest/S0083.png,patches_tif/S0083.tif
+S0084,5,Fallow/Barren,1,133537,82.65982618592295,24.284644596413244,fields low NDVI,images/05_fallow_barren/S0084.png,patches_tif/S0084.tif
+S0085,4,Cropland,2,127537,82.33476975643761,24.297600519097816,,images/04_cropland/S0085.png,patches_tif/S0085.tif
+S0086,1,Water,3,134532,82.68721420908247,24.045242520096387,reservoir,images/01_water/S0086.png,patches_tif/S0086.tif
+S0088,5,Fallow/Barren,2,124540,82.19211412123612,24.425485844553847,rocky riverbed,images/05_fallow_barren/S0088.png,patches_tif/S0088.tif
+S0089,5,Fallow/Barren,2,130529,82.50258147387939,23.94575709275361,bare,images/05_fallow_barren/S0089.png,patches_tif/S0089.tif
+S0090,5,Fallow/Barren,1,127534,82.36605792255125,24.155095033656973,bare slope,images/05_fallow_barren/S0090.png,patches_tif/S0090.tif
+S0091,3,Open forest/Scrub,2,130528,82.51448871915746,23.871501666234384,,images/03_open_forest_scrub/S0091.png,patches_tif/S0091.tif
+S0092,2,Dense forest,2,125527,82.23989846264445,23.83846661134199,,images/02_dense_forest/S0092.png,patches_tif/S0092.tif
+S0093,2,Dense forest,3,129527,82.47198718610326,23.82965151109671,,images/02_dense_forest/S0093.png,patches_tif/S0093.tif
+S0094,2,Dense forest,2,128540,82.3984034617988,24.439703061408554,,images/02_dense_forest/S0094.png,patches_tif/S0094.tif
+S0095,5,Fallow/Barren,2,132540,82.58835687399286,24.414892508067183,fallow,images/05_fallow_barren/S0095.png,patches_tif/S0095.tif
+S0096,6,Settlement,2,131532,82.55378448955491,24.06959122584687,village,images/06_settlement/S0096.png,patches_tif/S0096.tif
+S0097,3,Open forest/Scrub,2,130540,82.49952305838434,24.43295524704728,,images/03_open_forest_scrub/S0097.png,patches_tif/S0097.tif
+S0098,2,Dense forest,3,121533,82.07521896339647,24.095649405205307,,images/02_dense_forest/S0098.png,patches_tif/S0098.tif
+S0099,5,Fallow/Barren,2,130545,82.49978551378751,24.662575309619843,fallow,images/05_fallow_barren/S0099.png,patches_tif/S0099.tif
+S0100,9,Overburden dump,2,132534,82.60194048258366,24.1617400728146,flat grey dump top beside benches,images/09_overburden_dump/S0100.png,patches_tif/S0100.tif
+S0101,6,Settlement,2,131533,82.54596469248018,24.089987926187632,,images/06_settlement/S0101.png,patches_tif/S0101.tif
+S0102,4,Cropland,2,129543,82.44008672692665,24.548843578248963,,images/04_cropland/S0102.png,patches_tif/S0102.tif
+S0103,6,Settlement,1,130533,82.52115379756172,24.121300122942877,village with trees,images/06_settlement/S0103.png,patches_tif/S0103.tif
+S0104,6,Settlement,2,134535,82.68370236636044,24.19769965305292,,images/06_settlement/S0104.png,patches_tif/S0104.tif
+S0105,7,Industrial,3,128531,82.41740605166466,24.00968975047096,power plant,images/07_industrial/S0105.png,patches_tif/S0105.tif
+S0106,3,Open forest/Scrub,1,128530,82.4204017305259,23.960175232181776,,images/03_open_forest_scrub/S0106.png,patches_tif/S0106.tif
+S0107,4,Cropland,2,132542,82.62680406815485,24.529156496369026,,images/04_cropland/S0107.png,patches_tif/S0107.tif
+S0108,2,Dense forest,2,122533,82.10278263035096,24.09771079980858,,images/02_dense_forest/S0108.png,patches_tif/S0108.tif
+S0109,6,Settlement,2,131541,82.53319137875093,24.46855560062957,,images/06_settlement/S0109.png,patches_tif/S0109.tif
+S0110,2,Dense forest,3,132527,82.57950902011515,23.832199186140997,,images/02_dense_forest/S0110.png,patches_tif/S0110.tif
+S0113,3,Open forest/Scrub,2,125540,82.28154263721751,24.432430595268457,,images/03_open_forest_scrub/S0113.png,patches_tif/S0113.tif
+S0114,5,Fallow/Barren,1,123532,82.13742942033825,24.088516228233324,fallow,images/05_fallow_barren/S0114.png,patches_tif/S0114.tif
+S0115,8,Active mining,2,134534,82.68238687917776,24.157442734082622,concentric pit benches,images/08_active_mining/S0115.png,patches_tif/S0115.tif
+S0116,2,Dense forest,3,129536,82.45735097081656,24.247079704794437,,images/02_dense_forest/S0116.png,patches_tif/S0116.tif
+S0117,5,Fallow/Barren,2,128543,82.42639122904197,24.5424723449841,river sand,images/05_fallow_barren/S0117.png,patches_tif/S0117.tif
+S0119,2,Dense forest,2,127539,82.34306181341775,24.364531854532743,,images/02_dense_forest/S0119.png,patches_tif/S0119.tif
+S0121,2,Dense forest,2,128536,82.38605632832935,24.257047110556886,,images/02_dense_forest/S0121.png,patches_tif/S0121.tif
+S0122,3,Open forest/Scrub,2,134535,82.70194254532268,24.185036410922862,,images/03_open_forest_scrub/S0122.png,patches_tif/S0122.tif
+S0123,5,Fallow/Barren,2,132540,82.62344176275663,24.42869636069927,bare grassland,images/05_fallow_barren/S0123.png,patches_tif/S0123.tif
+S0124,5,Fallow/Barren,1,129543,82.45858312837746,24.586048637301413,bare with scrub patches,images/05_fallow_barren/S0124.png,patches_tif/S0124.tif
+S0125,1,Water,2,118534,81.89875280265237,24.15612506904755,plant raw-water reservoir,images/01_water/S0125.png,patches_tif/S0125.tif
+S0126,5,Fallow/Barren,2,125534,82.25209424427146,24.165735681120562,bare near river,images/05_fallow_barren/S0126.png,patches_tif/S0126.tif
+S0127,6,Settlement,3,133532,82.6470791044586,24.074574704970424,town,images/06_settlement/S0127.png,patches_tif/S0127.tif
+S0129,2,Dense forest,2,131534,82.52812945755785,24.178390127956323,,images/02_dense_forest/S0129.png,patches_tif/S0129.tif
+S0130,2,Dense forest,3,126539,82.31216034368055,24.388732705184484,,images/02_dense_forest/S0130.png,patches_tif/S0130.tif
+S0131,4,Cropland,2,130541,82.48321984344679,24.480973626882605,,images/04_cropland/S0131.png,patches_tif/S0131.tif
+S0132,5,Fallow/Barren,1,134538,82.68332410719142,24.35580797964926,fallow fields,images/05_fallow_barren/S0132.png,patches_tif/S0132.tif
+S0134,2,Dense forest,3,129527,82.44750728662191,23.852911189193645,,images/02_dense_forest/S0134.png,patches_tif/S0134.tif
+S0135,1,Water,3,133532,82.67033997202022,24.04813647718082,reservoir,images/01_water/S0135.png,patches_tif/S0135.tif
+S0137,3,Open forest/Scrub,2,131539,82.54841658893332,24.382348269401657,,images/03_open_forest_scrub/S0137.png,patches_tif/S0137.tif
+S0138,5,Fallow/Barren,2,122537,82.101720332571,24.31762152906028,bare rocky bank,images/05_fallow_barren/S0138.png,patches_tif/S0138.tif
+S0139,2,Dense forest,2,127530,82.37507151767956,23.985241455251813,,images/02_dense_forest/S0139.png,patches_tif/S0139.tif
+S0140,9,Overburden dump,1,134534,82.67517510758951,24.16284951658657,grey striated spoil (pit vs dump unsure),images/09_overburden_dump/S0140.png,patches_tif/S0140.tif
+S0141,5,Fallow/Barren,3,129542,82.45123571611151,24.539706921705413,river sand,images/05_fallow_barren/S0141.png,patches_tif/S0141.tif
+S0142,5,Fallow/Barren,1,126528,82.29055878815402,23.887991513634518,fallow fields,images/05_fallow_barren/S0142.png,patches_tif/S0142.tif
+S0143,1,Water,3,133532,82.67168945320286,24.046044925549044,reservoir,images/01_water/S0143.png,patches_tif/S0143.tif
+S0144,2,Dense forest,3,127529,82.34445966443258,23.92410433626068,,images/02_dense_forest/S0144.png,patches_tif/S0144.tif
+S0145,7,Industrial,3,134533,82.6779215483203,24.094285115574227,power plant switchyard,images/07_industrial/S0145.png,patches_tif/S0145.tif
+S0146,3,Open forest/Scrub,1,126533,82.3136072996811,24.11717587200547,scrub edge,images/03_open_forest_scrub/S0146.png,patches_tif/S0146.tif
+S0148,6,Settlement,1,132536,82.60331981364605,24.240554745040743,village in fields,images/06_settlement/S0148.png,patches_tif/S0148.tif
+S0149,4,Cropland,2,133545,82.63830863875923,24.647223654561888,,images/04_cropland/S0149.png,patches_tif/S0149.tif
+S0150,6,Settlement,2,126538,82.29921776265395,24.31858832684094,,images/06_settlement/S0150.png,patches_tif/S0150.tif
+S0152,3,Open forest/Scrub,2,127540,82.33676987034644,24.422380693949755,,images/03_open_forest_scrub/S0152.png,patches_tif/S0152.tif
+S0153,2,Dense forest,2,127540,82.34226867778636,24.410773423272207,,images/02_dense_forest/S0153.png,patches_tif/S0153.tif
+S0154,1,Water,2,134544,82.71739625376314,24.586208280151588,river,images/01_water/S0154.png,patches_tif/S0154.tif
+S0156,7,Industrial,2,118534,81.90984928091848,24.1663550249199,plant premises,images/07_industrial/S0156.png,patches_tif/S0156.tif
+S0158,3,Open forest/Scrub,2,134537,82.71496596598898,24.2901721410406,,images/03_open_forest_scrub/S0158.png,patches_tif/S0158.tif
+S0159,4,Cropland,2,129543,82.43379393534585,24.5510707105382,,images/04_cropland/S0159.png,patches_tif/S0159.tif
+S0160,3,Open forest/Scrub,2,124530,82.21365133660926,23.982178534291222,,images/03_open_forest_scrub/S0160.png,patches_tif/S0160.tif
+S0162,3,Open forest/Scrub,2,135529,82.7425561659865,23.942047619121425,,images/03_open_forest_scrub/S0162.png,patches_tif/S0162.tif
+S0163,5,Fallow/Barren,1,133539,82.6485996729646,24.399078998611355,bare with scattered trees,images/05_fallow_barren/S0163.png,patches_tif/S0163.tif
+S0165,2,Dense forest,3,119536,81.96098585961263,24.23847164470375,,images/02_dense_forest/S0165.png,patches_tif/S0165.tif
+S0167,5,Fallow/Barren,1,125528,82.27430136062178,23.88270848152396,fallow,images/05_fallow_barren/S0167.png,patches_tif/S0167.tif
+S0169,5,Fallow/Barren,2,125532,82.2607532094117,24.075086632592907,fallow,images/05_fallow_barren/S0169.png,patches_tif/S0169.tif
+S0170,5,Fallow/Barren,2,134538,82.72494449409909,24.350554712306394,fallow bare,images/05_fallow_barren/S0170.png,patches_tif/S0170.tif
+S0171,2,Dense forest,2,126532,82.30727729233425,24.075147596922477,,images/02_dense_forest/S0171.png,patches_tif/S0171.tif
+S0172,3,Open forest/Scrub,1,126534,82.31310164165647,24.17362101663486,scrub/bare,images/03_open_forest_scrub/S0172.png,patches_tif/S0172.tif
+S0174,6,Settlement,3,132532,82.6139335631319,24.0743862942238,town,images/06_settlement/S0174.png,patches_tif/S0174.tif
+S0175,3,Open forest/Scrub,2,136530,82.77794670157759,23.95807548710598,,images/03_open_forest_scrub/S0175.png,patches_tif/S0175.tif
+S0176,6,Settlement,1,130532,82.51005590698021,24.05585189630955,village in fields,images/06_settlement/S0176.png,patches_tif/S0176.tif
+S0177,9,Overburden dump,2,134535,82.69391721604748,24.21085965210619,gullied dump slope,images/09_overburden_dump/S0177.png,patches_tif/S0177.tif
+S0178,5,Fallow/Barren,1,130545,82.51568292024356,24.661693397072412,barren scrub,images/05_fallow_barren/S0178.png,patches_tif/S0178.tif
+S0179,6,Settlement,2,131535,82.5578185295716,24.199670937915446,village,images/06_settlement/S0179.png,patches_tif/S0179.tif
+S0180,5,Fallow/Barren,1,131544,82.57424819602879,24.604387111579616,old hi-res green but S2 low all year,images/05_fallow_barren/S0180.png,patches_tif/S0180.tif
+S0182,2,Dense forest,2,129529,82.43124135073028,23.927294003094996,,images/02_dense_forest/S0182.png,patches_tif/S0182.tif
+S0183,5,Fallow/Barren,3,130542,82.48809667537122,24.53483281149882,river sand,images/05_fallow_barren/S0183.png,patches_tif/S0183.tif
+S0186,6,Settlement,1,132528,82.59260071889187,23.899338568399465,village with trees,images/06_settlement/S0186.png,patches_tif/S0186.tif
+S0188,4,Cropland,2,131537,82.57200991005783,24.29704621002756,,images/04_cropland/S0188.png,patches_tif/S0188.tif
+S0189,3,Open forest/Scrub,2,124536,82.23083495747228,24.25811161036116,,images/03_open_forest_scrub/S0189.png,patches_tif/S0189.tif
+S0191,6,Settlement,3,133532,82.65654724679071,24.08431477100073,town,images/06_settlement/S0191.png,patches_tif/S0191.tif
+S0194,6,Settlement,1,128536,82.41304931157839,24.230791830480072,village on highway,images/06_settlement/S0194.png,patches_tif/S0194.tif
+S0195,3,Open forest/Scrub,2,127532,82.33699645495481,24.057642330673268,,images/03_open_forest_scrub/S0195.png,patches_tif/S0195.tif
+S0196,7,Industrial,1,133533,82.62792090526386,24.130583507849973,mine workshop yard,images/07_industrial/S0196.png,patches_tif/S0196.tif
+S0197,6,Settlement,2,131531,82.53968330378224,24.025215720106125,,images/06_settlement/S0197.png,patches_tif/S0197.tif
+S0198,2,Dense forest,3,133541,82.66921473841086,24.474608395175935,,images/02_dense_forest/S0198.png,patches_tif/S0198.tif
+S0199,5,Fallow/Barren,2,125533,82.25406854836619,24.125984527375184,bare,images/05_fallow_barren/S0199.png,patches_tif/S0199.tif
+S0200,3,Open forest/Scrub,2,125534,82.233951807005,24.162451876000265,,images/03_open_forest_scrub/S0200.png,patches_tif/S0200.tif
+S0201,5,Fallow/Barren,1,121532,82.04439276275023,24.067234274653018,open grassy bare,images/05_fallow_barren/S0201.png,patches_tif/S0201.tif
+S0202,3,Open forest/Scrub,2,126532,82.31204952186629,24.089826612385277,,images/03_open_forest_scrub/S0202.png,patches_tif/S0202.tif
+S0204,7,Industrial,3,129536,82.43315913343633,24.232680738587725,aluminium plant roofs,images/07_industrial/S0204.png,patches_tif/S0204.tif
+S0205,2,Dense forest,3,128528,82.39826135614655,23.866099343761288,,images/02_dense_forest/S0205.png,patches_tif/S0205.tif
+S0207,5,Fallow/Barren,2,129546,82.4382024848494,24.6776249199036,bare,images/05_fallow_barren/S0207.png,patches_tif/S0207.tif
+S0208,6,Settlement,1,118533,81.92393008733488,24.12590034142375,village with trees,images/06_settlement/S0208.png,patches_tif/S0208.tif
+S0209,4,Cropland,2,127543,82.36208662026831,24.566183673579328,rabi crop,images/04_cropland/S0209.png,patches_tif/S0209.tif
+S0210,1,Water,3,135532,82.7575900326291,24.065218187924508,reservoir,images/01_water/S0210.png,patches_tif/S0210.tif
+S0211,5,Fallow/Barren,2,120531,82.0043047117229,24.022075223990587,bare,images/05_fallow_barren/S0211.png,patches_tif/S0211.tif
+S0212,1,Water,2,133543,82.67815835938818,24.58340030269103,river,images/01_water/S0212.png,patches_tif/S0212.tif
+S0213,6,Settlement,2,128534,82.39087221519412,24.156315684252245,village,images/06_settlement/S0213.png,patches_tif/S0213.tif
+S0214,6,Settlement,1,131541,82.53407806941647,24.468456304983963,village/road,images/06_settlement/S0214.png,patches_tif/S0214.tif
+S0215,5,Fallow/Barren,1,119534,81.97289039885865,24.17192655698898,bare grassy,images/05_fallow_barren/S0215.png,patches_tif/S0215.tif
+S0216,4,Cropland,2,128531,82.42071718631291,24.024739856945185,,images/04_cropland/S0216.png,patches_tif/S0216.tif
+S0217,3,Open forest/Scrub,2,126527,82.28847725914206,23.82650847218608,,images/03_open_forest_scrub/S0217.png,patches_tif/S0217.tif
+S0219,4,Cropland,3,124538,82.22803445251003,24.3458208852984,,images/04_cropland/S0219.png,patches_tif/S0219.tif
+S0220,9,Overburden dump,2,131533,82.5654886335699,24.13439691053278,grey gullied spoil slope,images/09_overburden_dump/S0220.png,patches_tif/S0220.tif
+S0221,6,Settlement,2,132532,82.61969676367379,24.071255243112194,town,images/06_settlement/S0221.png,patches_tif/S0221.tif
+S0222,8,Active mining,2,133534,82.6384688565308,24.170742851752408,pit benches,images/08_active_mining/S0222.png,patches_tif/S0222.tif
+S0224,5,Fallow/Barren,2,118532,81.91089574579306,24.091749657058614,bare,images/05_fallow_barren/S0224.png,patches_tif/S0224.tif
+S0225,3,Open forest/Scrub,1,125533,82.2571318768788,24.127313942388337,scrub/bare,images/03_open_forest_scrub/S0225.png,patches_tif/S0225.tif
+S0226,4,Cropland,3,131529,82.57159736072714,23.924929215260164,,images/04_cropland/S0226.png,patches_tif/S0226.tif
+S0227,2,Dense forest,3,127540,82.35972415114978,24.438430342461753,,images/02_dense_forest/S0227.png,patches_tif/S0227.tif
+S0228,5,Fallow/Barren,2,123533,82.14116259707549,24.11016273477606,fallow bare,images/05_fallow_barren/S0228.png,patches_tif/S0228.tif
+S0229,5,Fallow/Barren,1,131543,82.55124550983601,24.573023062774524,rocky sparse scrub,images/05_fallow_barren/S0229.png,patches_tif/S0229.tif
+S0231,1,Water,2,134532,82.68790827600994,24.045686348304738,reservoir near ash dyke,images/01_water/S0231.png,patches_tif/S0231.tif
+S0234,5,Fallow/Barren,1,124532,82.20741030104487,24.061157960727634,bare/scrub,images/05_fallow_barren/S0234.png,patches_tif/S0234.tif
+S0235,6,Settlement,1,132532,82.57751493118079,24.080003618096807,village on road,images/06_settlement/S0235.png,patches_tif/S0235.tif
+S0236,2,Dense forest,3,128540,82.38352373540945,24.431983788578528,,images/02_dense_forest/S0236.png,patches_tif/S0236.tif
+S0237,5,Fallow/Barren,2,130544,82.49559448270577,24.617650155115832,bare,images/05_fallow_barren/S0237.png,patches_tif/S0237.tif
+S0240,5,Fallow/Barren,2,129545,82.46560838768016,24.67194219612623,bare,images/05_fallow_barren/S0240.png,patches_tif/S0240.tif
+S0241,4,Cropland,2,134537,82.67689993307634,24.294570018161416,,images/04_cropland/S0241.png,patches_tif/S0241.tif
+S0242,3,Open forest/Scrub,1,131537,82.53991849408627,24.307397985381638,forest patch edge,images/03_open_forest_scrub/S0242.png,patches_tif/S0242.tif
+S0243,2,Dense forest,2,121533,82.0362971462332,24.136829381297513,,images/02_dense_forest/S0243.png,patches_tif/S0243.tif
+S0244,3,Open forest/Scrub,2,128532,82.379304920386,24.050403690135756,,images/03_open_forest_scrub/S0244.png,patches_tif/S0244.tif
+S0245,2,Dense forest,2,132541,82.60845194933317,24.467592610788365,,images/02_dense_forest/S0245.png,patches_tif/S0245.tif
+S0246,1,Water,3,135532,82.73582209732578,24.062577323438656,reservoir,images/01_water/S0246.png,patches_tif/S0246.tif
+S0247,2,Dense forest,2,122534,82.1089565388881,24.17479081679082,tree patch amid bare,images/02_dense_forest/S0247.png,patches_tif/S0247.tif
+S0248,8,Active mining,2,131535,82.57441447473637,24.18026689457928,pit benches with coal,images/08_active_mining/S0248.png,patches_tif/S0248.tif
+S0249,3,Open forest/Scrub,1,123536,82.14218849158614,24.26964012050903,,images/03_open_forest_scrub/S0249.png,patches_tif/S0249.tif
+S0250,6,Settlement,2,132531,82.607004897399,24.023440649191652,village,images/06_settlement/S0250.png,patches_tif/S0250.tif
+S0251,9,Overburden dump,2,133534,82.64507860026863,24.148910330936204,terraced dump,images/09_overburden_dump/S0251.png,patches_tif/S0251.tif
+S0252,5,Fallow/Barren,1,118535,81.91339331425277,24.194059957513545,riverbank field,images/05_fallow_barren/S0252.png,patches_tif/S0252.tif
+S0253,3,Open forest/Scrub,1,130544,82.52330272551318,24.605633812011533,sparse shrubs on rock,images/03_open_forest_scrub/S0253.png,patches_tif/S0253.tif
+S0254,6,Settlement,2,124531,82.19385362142087,24.04157694788179,,images/06_settlement/S0254.png,patches_tif/S0254.tif
+S0255,2,Dense forest,3,128529,82.37749591398287,23.95442548085477,,images/02_dense_forest/S0255.png,patches_tif/S0255.tif
+S0256,5,Fallow/Barren,3,130542,82.51346839699151,24.51868824031004,river sand,images/05_fallow_barren/S0256.png,patches_tif/S0256.tif
+S0257,4,Cropland,2,135543,82.74927026962206,24.549274509197947,,images/04_cropland/S0257.png,patches_tif/S0257.tif
+S0258,6,Settlement,2,133533,82.64491749236731,24.113244995331346,township colony,images/06_settlement/S0258.png,patches_tif/S0258.tif
+S0259,5,Fallow/Barren,2,133539,82.63523675905769,24.364370441867628,fallow,images/05_fallow_barren/S0259.png,patches_tif/S0259.tif
+S0260,5,Fallow/Barren,2,134539,82.7040323874997,24.371287461004965,fallow bare,images/05_fallow_barren/S0260.png,patches_tif/S0260.tif
+S0262,5,Fallow/Barren,1,126529,82.29601860207445,23.94303365440772,fallow,images/05_fallow_barren/S0262.png,patches_tif/S0262.tif
+S0263,4,Cropland,1,131537,82.57633721210719,24.28047706716249,,images/04_cropland/S0263.png,patches_tif/S0263.tif
+S0264,3,Open forest/Scrub,1,133542,82.64301427074518,24.515798116703216,ridge tree strip,images/03_open_forest_scrub/S0264.png,patches_tif/S0264.tif
+S0265,6,Settlement,2,134544,82.69906254256746,24.61783707985008,village,images/06_settlement/S0265.png,patches_tif/S0265.tif
+S0266,5,Fallow/Barren,1,131533,82.54331844279241,24.123606130575748,bare/scrub,images/05_fallow_barren/S0266.png,patches_tif/S0266.tif
+S0267,4,Cropland,2,133543,82.67680843572809,24.54874372245071,rabi crop,images/04_cropland/S0267.png,patches_tif/S0267.tif
+S0268,3,Open forest/Scrub,1,126533,82.29529131987672,24.105863414996776,scrub,images/03_open_forest_scrub/S0268.png,patches_tif/S0268.tif
+S0269,4,Cropland,3,132531,82.59666268020287,24.01388679961648,,images/04_cropland/S0269.png,patches_tif/S0269.tif
+S0270,5,Fallow/Barren,1,134544,82.70466852668467,24.62337158229127,fallow,images/05_fallow_barren/S0270.png,patches_tif/S0270.tif
+S0271,2,Dense forest,3,132542,82.59815592971026,24.495963863196877,,images/02_dense_forest/S0271.png,patches_tif/S0271.tif
+S0272,6,Settlement,3,133535,82.66583684540487,24.201598141504917,town,images/06_settlement/S0272.png,patches_tif/S0272.tif
+S0273,3,Open forest/Scrub,1,119535,81.959528610643,24.201723928503867,forest edge,images/03_open_forest_scrub/S0273.png,patches_tif/S0273.tif
+S0274,3,Open forest/Scrub,2,127528,82.36143998626486,23.875731001872225,,images/03_open_forest_scrub/S0274.png,patches_tif/S0274.tif
+S0275,5,Fallow/Barren,2,135543,82.73181945855217,24.579542268865037,fallow,images/05_fallow_barren/S0275.png,patches_tif/S0275.tif
+S0276,5,Fallow/Barren,2,129545,82.46025607837102,24.670549603312363,bare,images/05_fallow_barren/S0276.png,patches_tif/S0276.tif
+S0277,4,Cropland,2,134544,82.71528234030885,24.61945876498073,,images/04_cropland/S0277.png,patches_tif/S0277.tif
+S0278,10,Fly-ash pond,3,133530,82.64234464049028,23.957419193009322,fly-ash pond in dyke,images/10_fly_ash_pond/S0278.png,patches_tif/S0278.tif
+S0280,5,Fallow/Barren,1,127533,82.3541888471272,24.130818686869972,bare near small excavation,images/05_fallow_barren/S0280.png,patches_tif/S0280.tif
+S0281,4,Cropland,2,132537,82.58098300697326,24.313567610892218,,images/04_cropland/S0281.png,patches_tif/S0281.tif
+S0282,5,Fallow/Barren,2,130542,82.51547780788756,24.521647832734644,river sand,images/05_fallow_barren/S0282.png,patches_tif/S0282.tif
+S0283,5,Fallow/Barren,1,119532,81.96535310459197,24.0595348730187,fallow grass,images/05_fallow_barren/S0283.png,patches_tif/S0283.tif
+S0285,3,Open forest/Scrub,2,130544,82.51362722586437,24.59769519309428,,images/03_open_forest_scrub/S0285.png,patches_tif/S0285.tif
+S0286,6,Settlement,2,133535,82.66207903838806,24.192699969079513,town with trees,images/06_settlement/S0286.png,patches_tif/S0286.tif
+S0287,6,Settlement,1,125534,82.23402718325443,24.149808284803036,village on road,images/06_settlement/S0287.png,patches_tif/S0287.tif
+S0288,3,Open forest/Scrub,2,128533,82.41611292029653,24.097928419361367,,images/03_open_forest_scrub/S0288.png,patches_tif/S0288.tif
+S0289,5,Fallow/Barren,2,133539,82.6736298136358,24.38309347290512,fallow bare,images/05_fallow_barren/S0289.png,patches_tif/S0289.tif
+S0290,6,Settlement,2,133532,82.64945759259368,24.07599382043547,town,images/06_settlement/S0290.png,patches_tif/S0290.tif
+S0291,5,Fallow/Barren,2,125533,82.23958423221671,24.134140126230392,bare fallow,images/05_fallow_barren/S0291.png,patches_tif/S0291.tif
+S0293,2,Dense forest,3,129529,82.43117738293067,23.91257491967681,,images/02_dense_forest/S0293.png,patches_tif/S0293.tif
+S0294,2,Dense forest,2,124527,82.21497235999554,23.829182498482847,,images/02_dense_forest/S0294.png,patches_tif/S0294.tif
+S0295,9,Overburden dump,2,133533,82.6377914502763,24.12533103124994,beige terraced spoil sparse trees,images/09_overburden_dump/S0295.png,patches_tif/S0295.tif
+S0296,3,Open forest/Scrub,2,133535,82.63063579854807,24.189427854935065,,images/03_open_forest_scrub/S0296.png,patches_tif/S0296.tif
+S0297,6,Settlement,2,134535,82.67520418243352,24.20275954278182,colony with trees,images/06_settlement/S0297.png,patches_tif/S0297.tif
+S0298,2,Dense forest,2,129526,82.43690397583774,23.81733978340378,,images/02_dense_forest/S0298.png,patches_tif/S0298.tif
+S0300,3,Open forest/Scrub,2,127530,82.36912726338224,23.999382304724122,,images/03_open_forest_scrub/S0300.png,patches_tif/S0300.tif
+S0301,2,Dense forest,2,131538,82.55265778606082,24.3259597492014,,images/02_dense_forest/S0301.png,patches_tif/S0301.tif
+S0302,2,Dense forest,2,128532,82.3920193572568,24.062208756015224,,images/02_dense_forest/S0302.png,patches_tif/S0302.tif
+S0304,6,Settlement,2,130536,82.49198326452542,24.26101131084375,village,images/06_settlement/S0304.png,patches_tif/S0304.tif
+S0305,5,Fallow/Barren,1,130544,82.5247264075133,24.625303602327918,bare fallow,images/05_fallow_barren/S0305.png,patches_tif/S0305.tif
+S0306,9,Overburden dump,2,131533,82.5635640456365,24.121774799580745,partly revegetated spoil slope,images/09_overburden_dump/S0306.png,patches_tif/S0306.tif
+S0307,3,Open forest/Scrub,2,127531,82.3749483784616,24.001407231911294,,images/03_open_forest_scrub/S0307.png,patches_tif/S0307.tif
+S0308,5,Fallow/Barren,3,133543,82.66329460909198,24.57941184930709,river sand,images/05_fallow_barren/S0308.png,patches_tif/S0308.tif
+S0309,1,Water,3,135531,82.73841511904631,24.01415004831176,reservoir,images/01_water/S0309.png,patches_tif/S0309.tif
+S0310,4,Cropland,1,125535,82.27868043049214,24.186556350087535,,images/04_cropland/S0310.png,patches_tif/S0310.tif
+S0311,3,Open forest/Scrub,1,127544,82.35801488885795,24.60062444260762,scattered shrubs,images/03_open_forest_scrub/S0311.png,patches_tif/S0311.tif
+S0312,4,Cropland,2,134543,82.68826388194029,24.556471118769164,,images/04_cropland/S0312.png,patches_tif/S0312.tif
+S0313,6,Settlement,2,119533,81.95843380250064,24.10780572385366,village,images/06_settlement/S0313.png,patches_tif/S0313.tif
+S0314,2,Dense forest,2,125530,82.26347764149934,23.97148107606349,,images/02_dense_forest/S0314.png,patches_tif/S0314.tif
+S0315,4,Cropland,1,129542,82.47537433353492,24.518884977154464,,images/04_cropland/S0315.png,patches_tif/S0315.tif
+S0316,3,Open forest/Scrub,2,128543,82.41513893745308,24.586553519361647,,images/03_open_forest_scrub/S0316.png,patches_tif/S0316.tif
+S0320,5,Fallow/Barren,2,130543,82.52189873803292,24.579372210655496,fallow,images/05_fallow_barren/S0320.png,patches_tif/S0320.tif
+S0322,1,Water,3,134531,82.69344564549186,24.033074060642846,reservoir,images/01_water/S0322.png,patches_tif/S0322.tif
+S0323,6,Settlement,2,132533,82.59188921663035,24.089155394909064,village,images/06_settlement/S0323.png,patches_tif/S0323.tif
+S0324,4,Cropland,1,132544,82.58076322198417,24.60413822730993,,images/04_cropland/S0324.png,patches_tif/S0324.tif
+S0325,2,Dense forest,2,131527,82.53458439452791,23.826873696195154,,images/02_dense_forest/S0325.png,patches_tif/S0325.tif
+S0327,4,Cropland,2,125538,82.27933654658982,24.340701053232916,rabi crop,images/04_cropland/S0327.png,patches_tif/S0327.tif
+S0328,1,Water,3,133534,82.65305337893128,24.133925297662103,mine pit lake,images/01_water/S0328.png,patches_tif/S0328.tif
+S0329,3,Open forest/Scrub,2,126533,82.31277714876816,24.12260134299684,,images/03_open_forest_scrub/S0329.png,patches_tif/S0329.tif
+S0330,3,Open forest/Scrub,2,127531,82.33593163582324,24.021258352000043,,images/03_open_forest_scrub/S0330.png,patches_tif/S0330.tif
+S0331,5,Fallow/Barren,1,123531,82.1561447620003,24.014412033398536,bare scattered trees,images/05_fallow_barren/S0331.png,patches_tif/S0331.tif
+S0332,5,Fallow/Barren,2,133539,82.67353243300423,24.38318484151606,bare,images/05_fallow_barren/S0332.png,patches_tif/S0332.tif
+S0335,5,Fallow/Barren,2,131530,82.53086496151755,23.977896004517078,fallow,images/05_fallow_barren/S0335.png,patches_tif/S0335.tif
+S0339,5,Fallow/Barren,2,134540,82.6798371224157,24.42753889080072,bare grassy,images/05_fallow_barren/S0339.png,patches_tif/S0339.tif
+S0340,3,Open forest/Scrub,1,130528,82.5222221646182,23.8694387174973,scrub,images/03_open_forest_scrub/S0340.png,patches_tif/S0340.tif
+S0341,2,Dense forest,2,127527,82.34756599061447,23.825642018455106,,images/02_dense_forest/S0341.png,patches_tif/S0341.tif
+S0342,4,Cropland,3,129545,82.48059816670342,24.644255108981575,rabi crop,images/04_cropland/S0342.png,patches_tif/S0342.tif
+S0343,4,Cropland,3,130529,82.50024891765068,23.93097025659628,rabi crop,images/04_cropland/S0343.png,patches_tif/S0343.tif
+S0344,5,Fallow/Barren,2,132543,82.61533185786764,24.58128835926652,fallow (old hi-res green),images/05_fallow_barren/S0344.png,patches_tif/S0344.tif
+S0345,5,Fallow/Barren,2,135538,82.72821400819322,24.344558247543425,fallow bare,images/05_fallow_barren/S0345.png,patches_tif/S0345.tif
+S0347,2,Dense forest,2,133541,82.65708357086369,24.467337983018457,,images/02_dense_forest/S0347.png,patches_tif/S0347.tif
+S0348,3,Open forest/Scrub,2,124536,82.18206985925856,24.24666821854922,,images/03_open_forest_scrub/S0348.png,patches_tif/S0348.tif
+S0349,10,Fly-ash pond,3,133530,82.63849359132469,23.963690940200664,dry fly-ash pond,images/10_fly_ash_pond/S0349.png,patches_tif/S0349.tif
+S0352,2,Dense forest,3,120534,82.02629616840969,24.153785183321478,,images/02_dense_forest/S0352.png,patches_tif/S0352.tif
+S0353,9,Overburden dump,1,131533,82.56221422535113,24.12404608663949,dark spoil with shrubs,images/09_overburden_dump/S0353.png,patches_tif/S0353.tif
+S0354,6,Settlement,2,132529,82.59539344865257,23.950780680774365,township,images/06_settlement/S0354.png,patches_tif/S0354.tif
+S0355,4,Cropland,2,130536,82.50737756813442,24.263478157783723,rabi crop,images/04_cropland/S0355.png,patches_tif/S0355.tif
+S0356,4,Cropland,2,133536,82.6590195571248,24.245285002294295,,images/04_cropland/S0356.png,patches_tif/S0356.tif
+S0357,4,Cropland,2,122537,82.12779080236722,24.290247497973763,,images/04_cropland/S0357.png,patches_tif/S0357.tif
+S0358,4,Cropland,2,132536,82.6086537745022,24.26532988456491,,images/04_cropland/S0358.png,patches_tif/S0358.tif
+S0359,6,Settlement,2,128530,82.40984393462776,23.974269815048082,village near mine,images/06_settlement/S0359.png,patches_tif/S0359.tif
+S0360,5,Fallow/Barren,1,129544,82.43637740700255,24.630417335809696,bare scrub,images/05_fallow_barren/S0360.png,patches_tif/S0360.tif
+S0362,5,Fallow/Barren,1,133546,82.66735702652048,24.677241586794114,bare,images/05_fallow_barren/S0362.png,patches_tif/S0362.tif
+S0364,3,Open forest/Scrub,2,129532,82.45202323324138,24.045938412452056,,images/03_open_forest_scrub/S0364.png,patches_tif/S0364.tif
+S0365,5,Fallow/Barren,2,130539,82.49307066119411,24.38750903797958,bare,images/05_fallow_barren/S0365.png,patches_tif/S0365.tif
+S0366,3,Open forest/Scrub,2,128539,82.42205970393445,24.394242426422412,,images/03_open_forest_scrub/S0366.png,patches_tif/S0366.tif
+S0367,5,Fallow/Barren,1,132540,82.58356385364607,24.418012767820315,fallow,images/05_fallow_barren/S0367.png,patches_tif/S0367.tif
+S0369,3,Open forest/Scrub,2,131543,82.55791180736219,24.569161907531527,rocky scrub,images/03_open_forest_scrub/S0369.png,patches_tif/S0369.tif
+S0371,2,Dense forest,3,131527,82.56243323043276,23.824426667712054,,images/02_dense_forest/S0371.png,patches_tif/S0371.tif
+S0372,6,Settlement,1,133532,82.6366651283718,24.083174443091018,village edge,images/06_settlement/S0372.png,patches_tif/S0372.tif
+S0373,5,Fallow/Barren,1,124531,82.212008616891,24.037641343560562,bare open,images/05_fallow_barren/S0373.png,patches_tif/S0373.tif
+S0375,2,Dense forest,2,120533,82.03143975731928,24.132437013329028,,images/02_dense_forest/S0375.png,patches_tif/S0375.tif
+S0376,5,Fallow/Barren,1,126534,82.31692431635024,24.14324555728489,bare,images/05_fallow_barren/S0376.png,patches_tif/S0376.tif
+S0377,5,Fallow/Barren,2,132539,82.62186634681433,24.367132637399905,fallow,images/05_fallow_barren/S0377.png,patches_tif/S0377.tif
+S0378,2,Dense forest,3,128528,82.42338331321903,23.909486606629265,,images/02_dense_forest/S0378.png,patches_tif/S0378.tif
+S0379,5,Fallow/Barren,2,126537,82.29391025668336,24.29082004430419,river sand,images/05_fallow_barren/S0379.png,patches_tif/S0379.tif
+S0380,10,Fly-ash pond,2,134532,82.68700506717727,24.059330992250864,wet ash pond (slurry in dyke),images/10_fly_ash_pond/S0380.png,patches_tif/S0380.tif
+S0381,6,Settlement,3,132533,82.59653628783657,24.099039738323587,township,images/06_settlement/S0381.png,patches_tif/S0381.tif
+S0382,1,Water,3,132530,82.59200243708635,23.970681840172322,,images/01_water/S0382.png,patches_tif/S0382.tif
+S0384,7,Industrial,2,128531,82.40793826896687,24.006887279744223,power plant premises,images/07_industrial/S0384.png,patches_tif/S0384.tif
+S0385,3,Open forest/Scrub,2,124534,82.20631896934165,24.144159837871054,,images/03_open_forest_scrub/S0385.png,patches_tif/S0385.tif
+S0386,5,Fallow/Barren,2,133539,82.65659409110508,24.361881189858853,fallow,images/05_fallow_barren/S0386.png,patches_tif/S0386.tif
+S0387,1,Water,3,134531,82.69849512758502,24.01333363109037,reservoir,images/01_water/S0387.png,patches_tif/S0387.tif
+S0388,6,Settlement,1,126538,82.29843866881954,24.319498029532873,village on road,images/06_settlement/S0388.png,patches_tif/S0388.tif
+S0390,2,Dense forest,3,129528,82.42578687025586,23.87785751029009,,images/02_dense_forest/S0390.png,patches_tif/S0390.tif
+S0392,2,Dense forest,2,122533,82.09291046189108,24.105277491615507,,images/02_dense_forest/S0392.png,patches_tif/S0392.tif
+S0393,2,Dense forest,1,129531,82.47494046299084,24.03786302474898,plantation on reclaimed dump,images/02_dense_forest/S0393.png,patches_tif/S0393.tif
+S0395,5,Fallow/Barren,1,122532,82.11456473790275,24.072248116113666,bare scrub,images/05_fallow_barren/S0395.png,patches_tif/S0395.tif
+S0396,5,Fallow/Barren,1,125531,82.25477159236293,24.0162551509681,bare scrub,images/05_fallow_barren/S0396.png,patches_tif/S0396.tif
+S0397,6,Settlement,3,133533,82.65055192442314,24.10767613399357,township,images/06_settlement/S0397.png,patches_tif/S0397.tif
+S0398,9,Overburden dump,2,132534,82.61421432046072,24.151677995408722,dump top with tracks,images/09_overburden_dump/S0398.png,patches_tif/S0398.tif
+S0399,2,Dense forest,3,128530,82.40342565725517,23.962408401115674,,images/02_dense_forest/S0399.png,patches_tif/S0399.tif
+S0401,6,Settlement,2,126538,82.30795103101542,24.3245636602195,village,images/06_settlement/S0401.png,patches_tif/S0401.tif
+S0403,3,Open forest/Scrub,2,125527,82.26172584655792,23.84172121089319,,images/03_open_forest_scrub/S0403.png,patches_tif/S0403.tif
+S0404,9,Overburden dump,2,131535,82.56800687633071,24.20362982229952,dump slopes sparse veg,images/09_overburden_dump/S0404.png,patches_tif/S0404.tif
+S0405,5,Fallow/Barren,1,131544,82.56230320656992,24.59683663969024,grass/scrub,images/05_fallow_barren/S0405.png,patches_tif/S0405.tif
+S0406,6,Settlement,2,133533,82.6619743222895,24.108545561417323,town,images/06_settlement/S0406.png,patches_tif/S0406.tif
+S0407,1,Water,3,129534,82.43819773499857,24.155154466472005,reservoir,images/01_water/S0407.png,patches_tif/S0407.tif
+S0408,5,Fallow/Barren,2,133539,82.6645077582175,24.38662511446868,fallow bare,images/05_fallow_barren/S0408.png,patches_tif/S0408.tif
+S0409,5,Fallow/Barren,2,131536,82.55861267578382,24.24065808856246,fallow bare,images/05_fallow_barren/S0409.png,patches_tif/S0409.tif
+S0411,5,Fallow/Barren,1,130544,82.50729674188521,24.5968557699799,scrub/bare,images/05_fallow_barren/S0411.png,patches_tif/S0411.tif
+S0412,4,Cropland,3,130532,82.4831458416368,24.067402794314035,rabi crop,images/04_cropland/S0412.png,patches_tif/S0412.tif
+S0413,3,Open forest/Scrub,2,126536,82.29305568923417,24.255066808236553,,images/03_open_forest_scrub/S0413.png,patches_tif/S0413.tif
+S0414,5,Fallow/Barren,3,129542,82.46448479877134,24.541565352319072,river sand,images/05_fallow_barren/S0414.png,patches_tif/S0414.tif
+S0415,5,Fallow/Barren,1,134545,82.68733176597402,24.634221278845338,grass/rocky,images/05_fallow_barren/S0415.png,patches_tif/S0415.tif
+S0417,2,Dense forest,2,125530,82.23819356910681,23.999592609693174,,images/02_dense_forest/S0417.png,patches_tif/S0417.tif
+S0418,6,Settlement,1,132535,82.57666635287374,24.211306030821707,settlement near mine,images/06_settlement/S0418.png,patches_tif/S0418.tif
+S0419,1,Water,3,135544,82.7609887593814,24.61080468626396,river,images/01_water/S0419.png,patches_tif/S0419.tif
+S0420,10,Fly-ash pond,1,134532,82.69082061278432,24.057844143503164,water inside ash dyke,images/10_fly_ash_pond/S0420.png,patches_tif/S0420.tif
+S0421,2,Dense forest,3,127529,82.36113506487726,23.94039331774178,,images/02_dense_forest/S0421.png,patches_tif/S0421.tif
+S0423,5,Fallow/Barren,1,125529,82.27201206827486,23.919754108343508,bare scrub,images/05_fallow_barren/S0423.png,patches_tif/S0423.tif
+S0424,3,Open forest/Scrub,2,125531,82.23405039966843,24.018681143019645,,images/03_open_forest_scrub/S0424.png,patches_tif/S0424.tif
+S0425,6,Settlement,3,133535,82.66437441749497,24.195112882272714,town,images/06_settlement/S0425.png,patches_tif/S0425.tif
+S0426,3,Open forest/Scrub,2,126527,82.28280295849932,23.83847665049768,,images/03_open_forest_scrub/S0426.png,patches_tif/S0426.tif
+S0428,3,Open forest/Scrub,2,119535,81.97408812886376,24.225925371011463,,images/03_open_forest_scrub/S0428.png,patches_tif/S0428.tif
+S0429,4,Cropland,2,129531,82.43402000468762,24.00086603386707,,images/04_cropland/S0429.png,patches_tif/S0429.tif
+S0430,6,Settlement,1,134533,82.69557075871282,24.097521556801482,settlement with trees,images/06_settlement/S0430.png,patches_tif/S0430.tif
+S0431,5,Fallow/Barren,3,127542,82.36068492373857,24.53693928799161,river sand,images/05_fallow_barren/S0431.png,patches_tif/S0431.tif
+S0432,3,Open forest/Scrub,1,120534,82.0266595362011,24.149989661023657,forest clearing,images/03_open_forest_scrub/S0432.png,patches_tif/S0432.tif
+S0433,3,Open forest/Scrub,2,124538,82.20493228296961,24.362712669198338,,images/03_open_forest_scrub/S0433.png,patches_tif/S0433.tif
+S0435,2,Dense forest,3,130541,82.51854332539544,24.481074111821066,,images/02_dense_forest/S0435.png,patches_tif/S0435.tif
+S0436,4,Cropland,2,131539,82.57646550691449,24.402285193438477,,images/04_cropland/S0436.png,patches_tif/S0436.tif
+S0437,2,Dense forest,2,131534,82.52724583833229,24.178579581270753,,images/02_dense_forest/S0437.png,patches_tif/S0437.tif
+S0438,4,Cropland,2,131532,82.54899726526533,24.088602732376817,rabi crop,images/04_cropland/S0438.png,patches_tif/S0438.tif
+S0439,9,Overburden dump,2,131534,82.56236531195577,24.15266924385412,dark gullied dump,images/09_overburden_dump/S0439.png,patches_tif/S0439.tif
+S0440,5,Fallow/Barren,2,133545,82.6551566881104,24.6362944726053,bare,images/05_fallow_barren/S0440.png,patches_tif/S0440.tif
+S0442,4,Cropland,3,125538,82.25015453303644,24.33995099667356,rabi crop,images/04_cropland/S0442.png,patches_tif/S0442.tif
+S0443,3,Open forest/Scrub,2,131539,82.54708067344777,24.361683992919982,,images/03_open_forest_scrub/S0443.png,patches_tif/S0443.tif
+S0445,5,Fallow/Barren,1,125539,82.26686197224257,24.404379623937647,fallow field,images/05_fallow_barren/S0445.png,patches_tif/S0445.tif
+S0446,5,Fallow/Barren,1,131545,82.536457532479,24.63954095721595,bare scrub,images/05_fallow_barren/S0446.png,patches_tif/S0446.tif
+S0447,5,Fallow/Barren,1,130544,82.52477827520688,24.613293908805165,bare scrub,images/05_fallow_barren/S0447.png,patches_tif/S0447.tif
+S0448,5,Fallow/Barren,1,126528,82.28035142292565,23.86875066256357,fallow grassy,images/05_fallow_barren/S0448.png,patches_tif/S0448.tif
+S0449,4,Cropland,3,130531,82.49369446092895,24.0271159104583,rabi crop,images/04_cropland/S0449.png,patches_tif/S0449.tif
+S0450,3,Open forest/Scrub,2,126530,82.30857271114564,23.989435508149782,,images/03_open_forest_scrub/S0450.png,patches_tif/S0450.tif
+S0451,5,Fallow/Barren,2,134543,82.68156069981413,24.57938956779409,river sand bank,images/05_fallow_barren/S0451.png,patches_tif/S0451.tif
+S0453,6,Settlement,3,133535,82.66623627747086,24.194460467199185,town,images/06_settlement/S0453.png,patches_tif/S0453.tif
+S0454,5,Fallow/Barren,2,129545,82.4748801246757,24.670496998402825,fallow,images/05_fallow_barren/S0454.png,patches_tif/S0454.tif
+S0455,3,Open forest/Scrub,2,132535,82.61009355847767,24.184047874467094,,images/03_open_forest_scrub/S0455.png,patches_tif/S0455.tif
+S0456,3,Open forest/Scrub,2,134534,82.70905190640082,24.164550426702615,,images/03_open_forest_scrub/S0456.png,patches_tif/S0456.tif
+S0457,3,Open forest/Scrub,1,128534,82.40102209306878,24.166517341755004,trees on old dump area,images/03_open_forest_scrub/S0457.png,patches_tif/S0457.tif
+S0458,2,Dense forest,2,135535,82.73403174212858,24.18512616032513,,images/02_dense_forest/S0458.png,patches_tif/S0458.tif
+S0459,8,Active mining,2,132534,82.61388459305618,24.164593957998594,coal seam/pit floor dark,images/08_active_mining/S0459.png,patches_tif/S0459.tif
+S0461,3,Open forest/Scrub,1,127543,82.36685649886802,24.55078959250613,,images/03_open_forest_scrub/S0461.png,patches_tif/S0461.tif
+S0462,5,Fallow/Barren,1,134537,82.70586667450816,24.3021932289309,fallow,images/05_fallow_barren/S0462.png,patches_tif/S0462.tif
+S0464,4,Cropland,1,133537,82.66494041400932,24.276462169070957,,images/04_cropland/S0464.png,patches_tif/S0464.tif
+S0466,4,Cropland,2,134543,82.70514460450917,24.556461630469986,,images/04_cropland/S0466.png,patches_tif/S0466.tif
+S0467,4,Cropland,2,132530,82.58310740534206,23.96652977411112,rabi crop,images/04_cropland/S0467.png,patches_tif/S0467.tif
+S0468,4,Cropland,2,132538,82.60498505146231,24.326047425030854,rabi crop,images/04_cropland/S0468.png,patches_tif/S0468.tif
+S0469,4,Cropland,3,134536,82.6751350245939,24.257659291139145,rabi crop,images/04_cropland/S0469.png,patches_tif/S0469.tif
+S0470,5,Fallow/Barren,1,129546,82.44618650386214,24.684410725759882,bare (hi-res cloudy),images/05_fallow_barren/S0470.png,patches_tif/S0470.tif
+S0472,7,Industrial,3,133530,82.62575344181995,23.982066763957228,power plant blocks,images/07_industrial/S0472.png,patches_tif/S0472.tif
+S0475,2,Dense forest,2,120536,82.0045264177645,24.252008022928646,,images/02_dense_forest/S0475.png,patches_tif/S0475.tif
+S0477,5,Fallow/Barren,2,133539,82.6722474631616,24.38292815326646,bare,images/05_fallow_barren/S0477.png,patches_tif/S0477.tif
+S0478,3,Open forest/Scrub,2,127529,82.36920756617523,23.923253684127047,,images/03_open_forest_scrub/S0478.png,patches_tif/S0478.tif
+S0480,2,Dense forest,2,122536,82.10731131874,24.23503900065051,,images/02_dense_forest/S0480.png,patches_tif/S0480.tif
+S0481,4,Cropland,2,131532,82.55876165041704,24.050126150158963,,images/04_cropland/S0481.png,patches_tif/S0481.tif
+S0485,6,Settlement,1,129535,82.44896093490733,24.201919076220527,village junction,images/06_settlement/S0485.png,patches_tif/S0485.tif
+S0486,5,Fallow/Barren,3,128543,82.39823078887024,24.5579063047035,river sand,images/05_fallow_barren/S0486.png,patches_tif/S0486.tif
+S0488,2,Dense forest,2,121531,82.03724417331549,24.00993448732057,riparian forest,images/02_dense_forest/S0488.png,patches_tif/S0488.tif
+S0489,5,Fallow/Barren,1,131545,82.56696267285673,24.645817461082416,bare/grass,images/05_fallow_barren/S0489.png,patches_tif/S0489.tif
+S0491,3,Open forest/Scrub,1,130543,82.52224130045565,24.558691165053883,rocky scrub,images/03_open_forest_scrub/S0491.png,patches_tif/S0491.tif
+S0493,9,Overburden dump,1,127529,82.33904242850738,23.93227927072539,old-hi-res trees; S2 shows mine spoil edge,images/09_overburden_dump/S0493.png,patches_tif/S0493.tif
+S0494,2,Dense forest,2,128536,82.41745090529798,24.25477112066742,,images/02_dense_forest/S0494.png,patches_tif/S0494.tif
+S0495,4,Cropland,2,122537,82.12395812962073,24.30255775881561,,images/04_cropland/S0495.png,patches_tif/S0495.tif
+S0496,6,Settlement,1,134535,82.69597740177869,24.187992321357303,settlement edge,images/06_settlement/S0496.png,patches_tif/S0496.tif
+S0497,5,Fallow/Barren,1,130545,82.52686194566594,24.646591378873943,bare scrub,images/05_fallow_barren/S0497.png,patches_tif/S0497.tif
+S0498,5,Fallow/Barren,1,122538,82.12970298283525,24.3392702507022,bare/eroded,images/05_fallow_barren/S0498.png,patches_tif/S0498.tif
+S0499,3,Open forest/Scrub,2,120535,82.0233098806041,24.223615657174797,,images/03_open_forest_scrub/S0499.png,patches_tif/S0499.tif
+S0500,4,Cropland,2,131530,82.54114212444892,23.990886752817797,,images/04_cropland/S0500.png,patches_tif/S0500.tif
+S0501,5,Fallow/Barren,2,128545,82.40922909522216,24.64078752133322,fallow,images/05_fallow_barren/S0501.png,patches_tif/S0501.tif
+S0502,3,Open forest/Scrub,2,126535,82.3201715864022,24.191079079404325,,images/03_open_forest_scrub/S0502.png,patches_tif/S0502.tif
+S0503,5,Fallow/Barren,1,124531,82.21639578770377,24.033632971388084,fallow,images/05_fallow_barren/S0503.png,patches_tif/S0503.tif
+S0505,3,Open forest/Scrub,2,121532,82.06172751644456,24.058174100867475,,images/03_open_forest_scrub/S0505.png,patches_tif/S0505.tif
+S0506,4,Cropland,1,128544,82.40933659978023,24.615142035239394,rabi crop small fields,images/04_cropland/S0506.png,patches_tif/S0506.tif
+S0507,2,Dense forest,3,128529,82.40528555263424,23.943607923098178,,images/02_dense_forest/S0507.png,patches_tif/S0507.tif
+S0508,5,Fallow/Barren,1,127544,82.33951863346711,24.616592593958444,bare scrub,images/05_fallow_barren/S0508.png,patches_tif/S0508.tif
+S0510,3,Open forest/Scrub,2,128532,82.38372230157063,24.077184235222646,,images/03_open_forest_scrub/S0510.png,patches_tif/S0510.tif
+S0511,1,Water,3,133534,82.6503057272063,24.134496803827627,mine pit lake,images/01_water/S0511.png,patches_tif/S0511.tif
+S0512,5,Fallow/Barren,1,132545,82.62319955848022,24.655333243681145,fallow (old hi-res green),images/05_fallow_barren/S0512.png,patches_tif/S0512.tif
+S0513,2,Dense forest,2,129533,82.43527789869731,24.114004114435485,,images/02_dense_forest/S0513.png,patches_tif/S0513.tif
+S0514,2,Dense forest,1,124539,82.22569801377807,24.36931906223119,forest strip edge,images/02_dense_forest/S0514.png,patches_tif/S0514.tif
+S0515,3,Open forest/Scrub,1,122536,82.10958494605985,24.236015838924814,forest edge,images/03_open_forest_scrub/S0515.png,patches_tif/S0515.tif
+S0516,3,Open forest/Scrub,2,127531,82.33433872763536,24.028857946118357,,images/03_open_forest_scrub/S0516.png,patches_tif/S0516.tif
+S0518,4,Cropland,3,132531,82.5945919098193,24.013366568300068,rabi crop,images/04_cropland/S0518.png,patches_tif/S0518.tif
+S0519,1,Water,2,119533,81.95379558723685,24.119214202032154,pond,images/01_water/S0519.png,patches_tif/S0519.tif
+S0521,2,Dense forest,2,126528,82.30468546846475,23.90593401589464,,images/02_dense_forest/S0521.png,patches_tif/S0521.tif
+S0523,9,Overburden dump,2,131534,82.56358015109605,24.15545605337972,graded dump slope,images/09_overburden_dump/S0523.png,patches_tif/S0523.tif
+S0524,3,Open forest/Scrub,2,124532,82.19489103869536,24.068661563635413,,images/03_open_forest_scrub/S0524.png,patches_tif/S0524.tif
+S0527,2,Dense forest,3,121534,82.04060316235766,24.1460118368974,,images/02_dense_forest/S0527.png,patches_tif/S0527.tif
+S0528,6,Settlement,1,118533,81.92391927269793,24.138092722984553,village on road,images/06_settlement/S0528.png,patches_tif/S0528.tif
+S0529,6,Settlement,1,130531,82.49093071034913,24.000594011715478,village,images/06_settlement/S0529.png,patches_tif/S0529.tif
+S0530,3,Open forest/Scrub,1,121533,82.07490008515204,24.10459244018737,grass/scrub,images/03_open_forest_scrub/S0530.png,patches_tif/S0530.tif
+S0531,5,Fallow/Barren,1,126528,82.31116402586692,23.86650452659398,fallow with trees,images/05_fallow_barren/S0531.png,patches_tif/S0531.tif
+S0533,4,Cropland,1,134544,82.6843984599856,24.60698663813912,,images/04_cropland/S0533.png,patches_tif/S0533.tif
+S0534,8,Active mining,2,132534,82.61218185611558,24.146552546625433,coal pit floor + rail,images/08_active_mining/S0534.png,patches_tif/S0534.tif
+S0535,6,Settlement,1,125539,82.24152736124631,24.395197861870923,village,images/06_settlement/S0535.png,patches_tif/S0535.tif
+S0536,5,Fallow/Barren,1,133538,82.66140860266484,24.353160329533935,fallow,images/05_fallow_barren/S0536.png,patches_tif/S0536.tif
+S0537,5,Fallow/Barren,2,125532,82.22966505642304,24.0537560822726,fallow,images/05_fallow_barren/S0537.png,patches_tif/S0537.tif
+S0538,3,Open forest/Scrub,1,134545,82.7204178543475,24.641069381717035,rocky scrub,images/03_open_forest_scrub/S0538.png,patches_tif/S0538.tif
+S0539,4,Cropland,2,126537,82.31689468590494,24.28403039999177,rabi crop,images/04_cropland/S0539.png,patches_tif/S0539.tif
+S0540,7,Industrial,2,133533,82.6686534996538,24.09258066025313,power plant premises,images/07_industrial/S0540.png,patches_tif/S0540.tif
+S0543,6,Settlement,2,119533,81.9571554552976,24.10790404974466,town,images/06_settlement/S0543.png,patches_tif/S0543.tif
+S0544,5,Fallow/Barren,2,120532,82.03063690255969,24.081325946490118,bare fallow,images/05_fallow_barren/S0544.png,patches_tif/S0544.tif
+S0545,4,Cropland,3,130536,82.51145389739334,24.266688448378705,rabi crop,images/04_cropland/S0545.png,patches_tif/S0545.tif
+S0546,6,Settlement,1,134535,82.69408837788632,24.186568623928718,settlement edge,images/06_settlement/S0546.png,patches_tif/S0546.tif
+S0547,3,Open forest/Scrub,2,121533,82.07003143699058,24.098846696978658,,images/03_open_forest_scrub/S0547.png,patches_tif/S0547.tif
+S0548,5,Fallow/Barren,1,123538,82.13918804353025,24.330800770261476,bare,images/05_fallow_barren/S0548.png,patches_tif/S0548.tif
+S0549,4,Cropland,1,130531,82.49246579258588,24.022883695068007,,images/04_cropland/S0549.png,patches_tif/S0549.tif
+S0550,5,Fallow/Barren,2,126537,82.29039931193809,24.29437176657278,river sand,images/05_fallow_barren/S0550.png,patches_tif/S0550.tif
+S0551,5,Fallow/Barren,2,133538,82.64780789494505,24.353218453010204,fallow,images/05_fallow_barren/S0551.png,patches_tif/S0551.tif
+S0552,3,Open forest/Scrub,1,131528,82.56777927082456,23.893453138596307,,images/03_open_forest_scrub/S0552.png,patches_tif/S0552.tif
+S0554,7,Industrial,3,131533,82.55596296339374,24.127812172615258,coal handling plant,images/07_industrial/S0554.png,patches_tif/S0554.tif
+S0555,5,Fallow/Barren,1,122538,82.11871357804927,24.34495074119322,fallow,images/05_fallow_barren/S0555.png,patches_tif/S0555.tif
+S0557,8,Active mining,3,126529,82.32638150394293,23.93356309429473,active pit with coal,images/08_active_mining/S0557.png,patches_tif/S0557.tif
+S0558,2,Dense forest,2,126536,82.29571119365833,24.25468299174052,,images/02_dense_forest/S0558.png,patches_tif/S0558.tif
+S0559,5,Fallow/Barren,2,130544,82.5252930614678,24.60687777507083,bare,images/05_fallow_barren/S0559.png,patches_tif/S0559.tif
+S0561,6,Settlement,1,131528,82.56739217422879,23.88578147212733,village,images/06_settlement/S0561.png,patches_tif/S0561.tif
+S0562,5,Fallow/Barren,2,130543,82.52135601073044,24.575314416909173,fallow,images/05_fallow_barren/S0562.png,patches_tif/S0562.tif
+S0563,1,Water,2,122538,82.12052509104863,24.360379906307905,river,images/01_water/S0563.png,patches_tif/S0563.tif
+S0564,3,Open forest/Scrub,1,134534,82.70025454027464,24.169073180924652,forest near mine,images/03_open_forest_scrub/S0564.png,patches_tif/S0564.tif
+S0566,8,Active mining,2,133534,82.64971978104388,24.173149822587924,pit floor haul roads,images/08_active_mining/S0566.png,patches_tif/S0566.tif
+S0568,3,Open forest/Scrub,2,129532,82.43309020477993,24.067699295394476,,images/03_open_forest_scrub/S0568.png,patches_tif/S0568.tif
+S0569,5,Fallow/Barren,1,134545,82.69106187762263,24.66180790711035,fallow,images/05_fallow_barren/S0569.png,patches_tif/S0569.tif
+S0570,4,Cropland,1,123531,82.17941092443472,24.042953211950067,,images/04_cropland/S0570.png,patches_tif/S0570.tif
+S0571,9,Overburden dump,1,134535,82.72202602809791,24.199980096857725,dark spoil near pit,images/09_overburden_dump/S0571.png,patches_tif/S0571.tif
+S0572,5,Fallow/Barren,3,130542,82.48438549893902,24.53821035907271,river sand,images/05_fallow_barren/S0572.png,patches_tif/S0572.tif
+S0573,4,Cropland,2,124530,82.19020466644871,23.99771492405046,rabi crop,images/04_cropland/S0573.png,patches_tif/S0573.tif
+S0574,7,Industrial,3,133533,82.67090144735458,24.099057412928307,power plant units,images/07_industrial/S0574.png,patches_tif/S0574.tif
+S0575,3,Open forest/Scrub,2,126535,82.29857911255169,24.21700151186947,,images/03_open_forest_scrub/S0575.png,patches_tif/S0575.tif
+S0576,5,Fallow/Barren,1,128539,82.39603651317853,24.37696624275637,bare clearing,images/05_fallow_barren/S0576.png,patches_tif/S0576.tif
+S0580,4,Cropland,2,130544,82.48929160630506,24.627554890827938,rabi crop,images/04_cropland/S0580.png,patches_tif/S0580.tif
+S0581,3,Open forest/Scrub,1,133535,82.63054918196255,24.19809721101109,,images/03_open_forest_scrub/S0581.png,patches_tif/S0581.tif
+S0583,5,Fallow/Barren,1,125528,82.25030289385063,23.879112340091243,bare scrub,images/05_fallow_barren/S0583.png,patches_tif/S0583.tif
+S0585,6,Settlement,1,133532,82.65321272473179,24.04669708030671,village near ash dyke,images/06_settlement/S0585.png,patches_tif/S0585.tif
+S0586,1,Water,3,131542,82.57579689990686,24.538727460083916,river,images/01_water/S0586.png,patches_tif/S0586.tif
+S0587,4,Cropland,1,128545,82.42660914587535,24.65750908216537,kharif only field,images/04_cropland/S0587.png,patches_tif/S0587.tif
+S0588,3,Open forest/Scrub,2,126532,82.31820787350975,24.076408370043776,,images/03_open_forest_scrub/S0588.png,patches_tif/S0588.tif
+S0589,4,Cropland,2,130532,82.50984024003512,24.054228603560595,,images/04_cropland/S0589.png,patches_tif/S0589.tif
+S0590,6,Settlement,3,132532,82.61977843305137,24.077755816796145,town,images/06_settlement/S0590.png,patches_tif/S0590.tif
+S0591,5,Fallow/Barren,1,123531,82.1424816207861,24.003586912053354,bare scattered trees,images/05_fallow_barren/S0591.png,patches_tif/S0591.tif
+S0592,5,Fallow/Barren,1,132540,82.6205342604197,24.417260205300984,fallow grass,images/05_fallow_barren/S0592.png,patches_tif/S0592.tif
+S0593,5,Fallow/Barren,1,134539,82.71169797873702,24.376889445590834,fallow,images/05_fallow_barren/S0593.png,patches_tif/S0593.tif
+S0594,3,Open forest/Scrub,1,130544,82.5127395939392,24.58957755695505,rocky scrub,images/03_open_forest_scrub/S0594.png,patches_tif/S0594.tif
+S0595,5,Fallow/Barren,1,134539,82.67865296517618,24.397665284894856,fallow scattered trees,images/05_fallow_barren/S0595.png,patches_tif/S0595.tif
+S0596,5,Fallow/Barren,2,123535,82.1667122287249,24.19341487040941,fallow bare,images/05_fallow_barren/S0596.png,patches_tif/S0596.tif
+S0597,2,Dense forest,3,128527,82.40197106869634,23.864078870515193,,images/02_dense_forest/S0597.png,patches_tif/S0597.tif
+S0598,2,Dense forest,3,121535,82.06307491953383,24.209345165012163,,images/02_dense_forest/S0598.png,patches_tif/S0598.tif
+S0599,4,Cropland,2,131531,82.5516664255564,23.999720379956333,,images/04_cropland/S0599.png,patches_tif/S0599.tif
+S0600,3,Open forest/Scrub,2,127530,82.35728424161496,23.994882013663037,,images/03_open_forest_scrub/S0600.png,patches_tif/S0600.tif
+S0601,8,Active mining,2,133534,82.65541993065865,24.164871135186097,pit haul road/benches,images/08_active_mining/S0601.png,patches_tif/S0601.tif
+S0603,3,Open forest/Scrub,1,124529,82.2243897485854,23.93278423063907,,images/03_open_forest_scrub/S0603.png,patches_tif/S0603.tif
+S0604,5,Fallow/Barren,1,132532,82.62018860417777,24.04777257789713,open land in industrial area,images/05_fallow_barren/S0604.png,patches_tif/S0604.tif
+S0605,5,Fallow/Barren,1,121536,82.0472100434548,24.256055051683013,bare grass,images/05_fallow_barren/S0605.png,patches_tif/S0605.tif
+S0606,5,Fallow/Barren,2,128545,82.42465066091557,24.6590627096727,bare fallow,images/05_fallow_barren/S0606.png,patches_tif/S0606.tif
+S0607,4,Cropland,2,130545,82.48297923691764,24.636737117392755,rabi crop,images/04_cropland/S0607.png,patches_tif/S0607.tif
+S0609,5,Fallow/Barren,1,133546,82.64868375901013,24.67744778880611,bare,images/05_fallow_barren/S0609.png,patches_tif/S0609.tif
+S0610,3,Open forest/Scrub,2,127541,82.34285584531207,24.466213186606165,,images/03_open_forest_scrub/S0610.png,patches_tif/S0610.tif
+S0611,5,Fallow/Barren,2,133545,82.67814539522772,24.634233811249537,fallow (old hi-res green),images/05_fallow_barren/S0611.png,patches_tif/S0611.tif
+S0612,3,Open forest/Scrub,2,135534,82.7273127925226,24.17590224882016,,images/03_open_forest_scrub/S0612.png,patches_tif/S0612.tif
+S0613,5,Fallow/Barren,2,133540,82.66700328102489,24.41901277115876,bare,images/05_fallow_barren/S0613.png,patches_tif/S0613.tif
+S0614,5,Fallow/Barren,1,134544,82.70886347213298,24.590458687431052,riverbank fallow,images/05_fallow_barren/S0614.png,patches_tif/S0614.tif
+S0615,6,Settlement,1,135543,82.77546158802693,24.558629042299426,village/fields,images/06_settlement/S0615.png,patches_tif/S0615.tif
+S0616,2,Dense forest,2,127532,82.35458337997208,24.06543452436019,,images/02_dense_forest/S0616.png,patches_tif/S0616.tif
+S0617,5,Fallow/Barren,1,126544,82.29745559453427,24.60856332001108,bare scrub,images/05_fallow_barren/S0617.png,patches_tif/S0617.tif
+S0618,6,Settlement,2,128532,82.38253385211418,24.08559327978495,village,images/06_settlement/S0618.png,patches_tif/S0618.tif
+S0619,5,Fallow/Barren,1,130545,82.50295564533315,24.663265982899265,fallow,images/05_fallow_barren/S0619.png,patches_tif/S0619.tif
+S0620,2,Dense forest,2,128528,82.38463486488718,23.895933317066326,,images/02_dense_forest/S0620.png,patches_tif/S0620.tif
+S0621,9,Overburden dump,1,133534,82.65364128112971,24.156673513869286,spoil next to haul road,images/09_overburden_dump/S0621.png,patches_tif/S0621.tif
+S0622,3,Open forest/Scrub,1,131543,82.55282174747853,24.57273593838514,rocky scrub,images/03_open_forest_scrub/S0622.png,patches_tif/S0622.tif
+S0623,3,Open forest/Scrub,2,123536,82.17105353312836,24.248288635896607,,images/03_open_forest_scrub/S0623.png,patches_tif/S0623.tif
+S0624,6,Settlement,1,131533,82.54183181554389,24.089849066778182,village strip,images/06_settlement/S0624.png,patches_tif/S0624.tif
+S0626,5,Fallow/Barren,1,127533,82.33797842981089,24.11434549617679,bare (new plotting in S2),images/05_fallow_barren/S0626.png,patches_tif/S0626.tif
+S0627,3,Open forest/Scrub,2,127532,82.34188876931779,24.055251564873544,,images/03_open_forest_scrub/S0627.png,patches_tif/S0627.tif
+S0628,1,Water,3,133531,82.66489252450278,24.022190345648244,reservoir,images/01_water/S0628.png,patches_tif/S0628.tif
+S0629,5,Fallow/Barren,1,126534,82.31709150799,24.14035434758092,bare scrub,images/05_fallow_barren/S0629.png,patches_tif/S0629.tif
+S0630,5,Fallow/Barren,1,132534,82.5833812860097,24.165094293251034,fallow,images/05_fallow_barren/S0630.png,patches_tif/S0630.tif
+S0631,5,Fallow/Barren,1,122534,82.11173287137059,24.165739651115505,bare,images/05_fallow_barren/S0631.png,patches_tif/S0631.tif
+S0632,7,Industrial,2,133530,82.63219790779063,23.978747577932754,power plant premises,images/07_industrial/S0632.png,patches_tif/S0632.tif
+S0633,1,Water,3,120533,81.99285895611088,24.106321548382958,pond/reservoir,images/01_water/S0633.png,patches_tif/S0633.tif
+S0634,4,Cropland,1,126541,82.33100361220308,24.455572187958367,,images/04_cropland/S0634.png,patches_tif/S0634.tif
+S0635,2,Dense forest,3,130526,82.5077086029876,23.81169697905053,,images/02_dense_forest/S0635.png,patches_tif/S0635.tif
+S0636,1,Water,3,129542,82.45526166721574,24.537862173096233,river,images/01_water/S0636.png,patches_tif/S0636.tif
+S0637,5,Fallow/Barren,1,121531,82.07146154703155,24.04600449931356,bare scrub,images/05_fallow_barren/S0637.png,patches_tif/S0637.tif
+S0638,5,Fallow/Barren,1,121532,82.05771196432646,24.084211676654686,bare scattered trees,images/05_fallow_barren/S0638.png,patches_tif/S0638.tif
+S0641,1,Water,2,127543,82.37162279249416,24.544244745122526,river channel,images/01_water/S0641.png,patches_tif/S0641.tif
+S0642,6,Settlement,3,133533,82.65622690724676,24.11294219819827,town,images/06_settlement/S0642.png,patches_tif/S0642.tif
+S0643,2,Dense forest,2,120535,82.00350190300335,24.22185096622064,,images/02_dense_forest/S0643.png,patches_tif/S0643.tif
+S0644,10,Fly-ash pond,3,134532,82.71914065614192,24.05048557904945,dry fly-ash surface,images/10_fly_ash_pond/S0644.png,patches_tif/S0644.tif
+S0646,5,Fallow/Barren,1,120531,82.0020027687062,24.016852121239562,bare,images/05_fallow_barren/S0646.png,patches_tif/S0646.tif
+S0647,7,Industrial,3,134533,82.68112875592811,24.098854950446626,power plant,images/07_industrial/S0647.png,patches_tif/S0647.tif
+S0648,1,Water,2,129535,82.44676760935079,24.216929915177044,plant water reservoir,images/01_water/S0648.png,patches_tif/S0648.tif
+S0649,6,Settlement,1,130531,82.50766316553498,24.02779176642132,village,images/06_settlement/S0649.png,patches_tif/S0649.tif
+S0650,2,Dense forest,2,119536,81.94135317081162,24.233988438047152,,images/02_dense_forest/S0650.png,patches_tif/S0650.tif
+S0651,5,Fallow/Barren,2,128541,82.42358603527637,24.459966012837715,fallow,images/05_fallow_barren/S0651.png,patches_tif/S0651.tif
+S0652,5,Fallow/Barren,1,132545,82.60895523300829,24.646276697293718,bare,images/05_fallow_barren/S0652.png,patches_tif/S0652.tif
+S0653,5,Fallow/Barren,2,135544,82.73700431384255,24.60467305052214,river sand/shallow,images/05_fallow_barren/S0653.png,patches_tif/S0653.tif
+S0654,6,Settlement,1,131530,82.55626230832586,23.98956013704492,village,images/06_settlement/S0654.png,patches_tif/S0654.tif
+S0655,5,Fallow/Barren,2,135538,82.75616375389791,24.32744310968519,bare,images/05_fallow_barren/S0655.png,patches_tif/S0655.tif
+S0656,5,Fallow/Barren,1,128546,82.40522164066645,24.679923722908207,bare,images/05_fallow_barren/S0656.png,patches_tif/S0656.tif
+S0658,4,Cropland,3,131529,82.53295578609757,23.913670620785577,rabi crop,images/04_cropland/S0658.png,patches_tif/S0658.tif
+S0659,5,Fallow/Barren,1,132545,82.62518586431956,24.671383595796005,fallow,images/05_fallow_barren/S0659.png,patches_tif/S0659.tif
+S0660,5,Fallow/Barren,1,125527,82.27460137421097,23.863199200183978,bare near stream,images/05_fallow_barren/S0660.png,patches_tif/S0660.tif
+S0661,6,Settlement,1,123535,82.14947863883204,24.192913675490402,village,images/06_settlement/S0661.png,patches_tif/S0661.tif
+S0662,5,Fallow/Barren,2,124532,82.21990116658749,24.092395845245548,bare,images/05_fallow_barren/S0662.png,patches_tif/S0662.tif
+S0663,5,Fallow/Barren,1,130540,82.49139272883582,24.412538072021324,fallow,images/05_fallow_barren/S0663.png,patches_tif/S0663.tif
+S0664,1,Water,3,129534,82.44086175655875,24.1557614432342,reservoir,images/01_water/S0664.png,patches_tif/S0664.tif
+S0665,6,Settlement,1,118534,81.91660869651194,24.147980957600968,settlement near plant,images/06_settlement/S0665.png,patches_tif/S0665.tif
+S0667,3,Open forest/Scrub,2,123534,82.17322972594,24.17403891196885,,images/03_open_forest_scrub/S0667.png,patches_tif/S0667.tif
+S0668,8,Active mining,3,128533,82.42470512863183,24.127648497147703,coal seam exposed in pit,images/08_active_mining/S0668.png,patches_tif/S0668.tif
+S0669,5,Fallow/Barren,2,127544,82.36697595166048,24.598195550637573,bare,images/05_fallow_barren/S0669.png,patches_tif/S0669.tif
+S0670,4,Cropland,1,129545,82.4813570798943,24.6583337004774,,images/04_cropland/S0670.png,patches_tif/S0670.tif
+S0673,6,Settlement,1,122537,82.11177023215683,24.306079164067704,village,images/06_settlement/S0673.png,patches_tif/S0673.tif
+S0674,5,Fallow/Barren,1,124534,82.19684004499426,24.140802759227793,bare scrub,images/05_fallow_barren/S0674.png,patches_tif/S0674.tif
+S0675,6,Settlement,1,133535,82.66272468278392,24.189352002988024,settlement edge near mine,images/06_settlement/S0675.png,patches_tif/S0675.tif
+S0676,4,Cropland,1,129531,82.45515981230496,24.001389252145657,,images/04_cropland/S0676.png,patches_tif/S0676.tif
+S0677,9,Overburden dump,2,132533,82.57556787119223,24.129868591603742,dark terraced dump,images/09_overburden_dump/S0677.png,patches_tif/S0677.tif
+S0678,7,Industrial,3,129535,82.4481271266107,24.223960470626373,power plant,images/07_industrial/S0678.png,patches_tif/S0678.tif
+S0679,4,Cropland,2,120533,81.99282952470935,24.115262674927237,,images/04_cropland/S0679.png,patches_tif/S0679.tif
+S0680,5,Fallow/Barren,2,124535,82.19277563222549,24.19059418453909,bare,images/05_fallow_barren/S0680.png,patches_tif/S0680.tif
+S0681,3,Open forest/Scrub,2,125535,82.25472121997561,24.19280597536148,,images/03_open_forest_scrub/S0681.png,patches_tif/S0681.tif
+S0682,5,Fallow/Barren,1,125533,82.23215665493916,24.118938304057206,bare scrub,images/05_fallow_barren/S0682.png,patches_tif/S0682.tif
+S0683,7,Industrial,2,133530,82.63250634994034,23.979827876536802,power plant premises,images/07_industrial/S0683.png,patches_tif/S0683.tif
+S0684,5,Fallow/Barren,3,135544,82.7453770773442,24.60313155352211,river sand,images/05_fallow_barren/S0684.png,patches_tif/S0684.tif
+S0686,3,Open forest/Scrub,2,127534,82.35724331149882,24.149845761108292,,images/03_open_forest_scrub/S0686.png,patches_tif/S0686.tif
+S0688,8,Active mining,2,132535,82.58189602123649,24.188316231206468,pit benches dark,images/08_active_mining/S0688.png,patches_tif/S0688.tif
+S0689,2,Dense forest,2,127528,82.34529441490231,23.890864005035624,,images/02_dense_forest/S0689.png,patches_tif/S0689.tif
+S0690,4,Cropland,2,130533,82.5025726799078,24.11407941384075,rabi crop,images/04_cropland/S0690.png,patches_tif/S0690.tif
+S0691,2,Dense forest,1,120535,82.01593763488097,24.212918039937733,forest edge,images/02_dense_forest/S0691.png,patches_tif/S0691.tif
+T0001,9,Overburden dump,2,133534,82.62455781460083,24.147308057116593,dump top tracks,images/09_overburden_dump/T0001.png,patches_tif/T0001.tif
+T0002,8,Active mining,3,126529,82.32368825179978,23.932934237348007,dark coal pit floor,images/08_active_mining/T0002.png,patches_tif/T0002.tif
+T0003,7,Industrial,1,133533,82.63778355430496,24.115258509729234,solar farm (industrial infra),images/07_industrial/T0003.png,patches_tif/T0003.tif
+T0004,1,Water,2,134532,82.69976958383799,24.07724803612287,reservoir arm,images/01_water/T0004.png,patches_tif/T0004.tif
+T0007,9,Overburden dump,2,131534,82.56389373664781,24.142634406222857,dump slope,images/09_overburden_dump/T0007.png,patches_tif/T0007.tif
+T0008,7,Industrial,1,132533,82.58853638235357,24.117929297864414,coal handling area,images/07_industrial/T0008.png,patches_tif/T0008.tif
+T0009,5,Fallow/Barren,1,118534,81.93400421004094,24.162926917568722,bare,images/05_fallow_barren/T0009.png,patches_tif/T0009.tif
+T0010,7,Industrial,3,133533,82.66500357060659,24.1016147040001,coal yard/plant,images/07_industrial/T0010.png,patches_tif/T0010.tif
+T0011,8,Active mining,2,133534,82.62951018107943,24.167254250239278,pit benches dark,images/08_active_mining/T0011.png,patches_tif/T0011.tif
+T0012,10,Fly-ash pond,3,134532,82.70326924673161,24.056643566428406,ash dyke surface,images/10_fly_ash_pond/T0012.png,patches_tif/T0012.tif
+T0013,7,Industrial,3,133533,82.67241881968779,24.095843941483064,plant switchyard,images/07_industrial/T0013.png,patches_tif/T0013.tif
+T0014,1,Water,3,135532,82.73135422507565,24.056892793805936,reservoir,images/01_water/T0014.png,patches_tif/T0014.tif
+T0015,6,Settlement,1,128531,82.42307007117661,24.034385091273045,village,images/06_settlement/T0015.png,patches_tif/T0015.tif
+T0017,9,Overburden dump,2,133535,82.65073262823066,24.184529764946827,dump top light,images/09_overburden_dump/T0017.png,patches_tif/T0017.tif
+T0018,7,Industrial,2,128531,82.40878746648778,24.003307338842077,plant construction yard,images/07_industrial/T0018.png,patches_tif/T0018.tif
+T0019,9,Overburden dump,2,127529,82.32901776532967,23.940562347897846,dump edge,images/09_overburden_dump/T0019.png,patches_tif/T0019.tif
+T0020,5,Fallow/Barren,1,127529,82.33115308275333,23.94907769463007,fallow,images/05_fallow_barren/T0020.png,patches_tif/T0020.tif
+T0021,1,Water,2,134531,82.7051476350882,24.033812142418725,reservoir near ash dyke,images/01_water/T0021.png,patches_tif/T0021.tif
+T0022,5,Fallow/Barren,1,131533,82.52762036709072,24.132813349752247,bare,images/05_fallow_barren/T0022.png,patches_tif/T0022.tif
+T0023,9,Overburden dump,2,132534,82.57721015698517,24.140513243977665,terraced dump,images/09_overburden_dump/T0023.png,patches_tif/T0023.tif
+T0025,7,Industrial,2,129536,82.4359168111418,24.241714403811546,solar farm,images/07_industrial/T0025.png,patches_tif/T0025.tif
+T0026,9,Overburden dump,2,131533,82.57331019404609,24.1290535580942,dump top,images/09_overburden_dump/T0026.png,patches_tif/T0026.tif
+T0027,3,Open forest/Scrub,1,134535,82.71026313571515,24.187791936989747,scrub,images/03_open_forest_scrub/T0027.png,patches_tif/T0027.tif
+T0028,1,Water,3,118534,81.90385981448614,24.15917851637791,plant raw-water reservoir,images/01_water/T0028.png,patches_tif/T0028.tif
+T0029,5,Fallow/Barren,1,133530,82.6664401262835,23.972446572706037,riverbank bare,images/05_fallow_barren/T0029.png,patches_tif/T0029.tif
+T0030,9,Overburden dump,2,131534,82.57026948672583,24.160718870813312,dump top tracks,images/09_overburden_dump/T0030.png,patches_tif/T0030.tif
+T0031,10,Fly-ash pond,2,134532,82.7059609905997,24.045548786879493,ash dyke bund/ash,images/10_fly_ash_pond/T0031.png,patches_tif/T0031.tif
+T0032,1,Water,3,134531,82.69996071616004,24.031266310149526,reservoir,images/01_water/T0032.png,patches_tif/T0032.tif
+T0033,9,Overburden dump,2,132534,82.6029578776845,24.164349853851014,light dump surface,images/09_overburden_dump/T0033.png,patches_tif/T0033.tif
+T0034,7,Industrial,2,132535,82.57828670284081,24.212928947356417,coal stockyard/siding,images/07_industrial/T0034.png,patches_tif/T0034.tif
+T0035,4,Cropland,1,129531,82.44002586724609,24.019640604959402,,images/04_cropland/T0035.png,patches_tif/T0035.tif
+T0037,8,Active mining,1,133534,82.6391375945536,24.145228590619592,haul road in pit,images/08_active_mining/T0037.png,patches_tif/T0037.tif
+T0038,5,Fallow/Barren,1,131534,82.53667889297454,24.1354003380503,bare eroded,images/05_fallow_barren/T0038.png,patches_tif/T0038.tif
+T0039,8,Active mining,2,134534,82.69525321259707,24.153929941243575,pit benches,images/08_active_mining/T0039.png,patches_tif/T0039.tif
+T0040,9,Overburden dump,2,129534,82.43499235531623,24.142653987338694,terraced dump,images/09_overburden_dump/T0040.png,patches_tif/T0040.tif
+T0041,8,Active mining,2,132534,82.6174860729491,24.16334131928252,dark pit floor,images/08_active_mining/T0041.png,patches_tif/T0041.tif
+T0042,6,Settlement,2,133533,82.65993578744488,24.11129367173964,town,images/06_settlement/T0042.png,patches_tif/T0042.tif
+T0043,7,Industrial,1,133533,82.63636002981177,24.12205550648709,mine infrastructure yard,images/07_industrial/T0043.png,patches_tif/T0043.tif
+T0045,10,Fly-ash pond,3,134532,82.70003068501649,24.04961982143506,ash pond surface,images/10_fly_ash_pond/T0045.png,patches_tif/T0045.tif
+T0046,9,Overburden dump,1,132535,82.58062025197341,24.193072661476187,dump slope edge,images/09_overburden_dump/T0046.png,patches_tif/T0046.tif
+T0048,1,Water,3,135531,82.7352526511839,24.039894175427843,reservoir,images/01_water/T0048.png,patches_tif/T0048.tif
+T0052,9,Overburden dump,2,131534,82.5513850315706,24.139938811617778,terraced dump slope,images/09_overburden_dump/T0052.png,patches_tif/T0052.tif
+T0053,9,Overburden dump,2,133534,82.63175772001284,24.148601725530906,dump top,images/09_overburden_dump/T0053.png,patches_tif/T0053.tif
+T0054,6,Settlement,1,133533,82.63391656018818,24.09896738085851,village,images/06_settlement/T0054.png,patches_tif/T0054.tif
+T0055,9,Overburden dump,1,131534,82.5641802360549,24.165365358656164,dump edge,images/09_overburden_dump/T0055.png,patches_tif/T0055.tif
+T0056,8,Active mining,2,133534,82.67233586421551,24.163685192609336,pit benches/haul road,images/08_active_mining/T0056.png,patches_tif/T0056.tif
+T0058,9,Overburden dump,2,131534,82.55931911216315,24.15624557437894,terraced dump top,images/09_overburden_dump/T0058.png,patches_tif/T0058.tif
+T0059,8,Active mining,1,132534,82.5750771706361,24.138585972082794,pit area,images/08_active_mining/T0059.png,patches_tif/T0059.tif
+T0060,9,Overburden dump,2,131535,82.56847400500182,24.201214397601074,gullied dump slope,images/09_overburden_dump/T0060.png,patches_tif/T0060.tif
+T0061,5,Fallow/Barren,1,126529,82.29927958423686,23.936762110421622,fallow,images/05_fallow_barren/T0061.png,patches_tif/T0061.tif
+T0062,9,Overburden dump,1,132533,82.6136858139519,24.118644299877637,dump benches,images/09_overburden_dump/T0062.png,patches_tif/T0062.tif
+T0063,1,Water,2,118534,81.8978335531552,24.165463661176737,river below dam,images/01_water/T0063.png,patches_tif/T0063.tif
+T0064,8,Active mining,2,134534,82.70639275353119,24.14998378400609,pit floor,images/08_active_mining/T0064.png,patches_tif/T0064.tif
+T0066,7,Industrial,1,132535,82.58789080457464,24.210291483017254,rail siding/coal,images/07_industrial/T0066.png,patches_tif/T0066.tif
+T0067,3,Open forest/Scrub,1,133535,82.63993566515082,24.193320485486375,scrub,images/03_open_forest_scrub/T0067.png,patches_tif/T0067.tif
+T0068,1,Water,3,118534,81.90902682003629,24.15548506061208,plant reservoir,images/01_water/T0068.png,patches_tif/T0068.tif
+T0069,10,Fly-ash pond,3,134532,82.69904470375924,24.05551894754054,ash pond,images/10_fly_ash_pond/T0069.png,patches_tif/T0069.tif
+T0071,7,Industrial,2,118534,81.90817452747224,24.1453069031136,coal stockyard,images/07_industrial/T0071.png,patches_tif/T0071.tif
+T0072,5,Fallow/Barren,1,133531,82.63578367492404,24.00699511800272,fallow,images/05_fallow_barren/T0072.png,patches_tif/T0072.tif
+T0073,1,Water,2,134531,82.67264029840592,24.039853644269698,reservoir near jetty,images/01_water/T0073.png,patches_tif/T0073.tif
+T0074,10,Fly-ash pond,2,134532,82.7124736435873,24.064924092013275,wet ash pond (water in dyke),images/10_fly_ash_pond/T0074.png,patches_tif/T0074.tif
+T0075,1,Water,3,135532,82.72201838957193,24.063231017078508,reservoir,images/01_water/T0075.png,patches_tif/T0075.tif
+T0076,5,Fallow/Barren,1,134532,82.68885564814823,24.086620798378117,fallow,images/05_fallow_barren/T0076.png,patches_tif/T0076.tif
+T0077,10,Fly-ash pond,2,128530,82.41375602501428,23.993107274064684,ash pond small dyke,images/10_fly_ash_pond/T0077.png,patches_tif/T0077.tif
+T0078,9,Overburden dump,2,131533,82.56250109252986,24.125641079762673,terraced dump,images/09_overburden_dump/T0078.png,patches_tif/T0078.tif
+T0080,3,Open forest/Scrub,1,133535,82.64984269816871,24.18855259468187,scrub near mine,images/03_open_forest_scrub/T0080.png,patches_tif/T0080.tif
+T0081,8,Active mining,2,132535,82.57670602881868,24.18513041902157,pit benches,images/08_active_mining/T0081.png,patches_tif/T0081.tif
+T0082,9,Overburden dump,1,133534,82.64821352234324,24.161568879310966,dump,images/09_overburden_dump/T0082.png,patches_tif/T0082.tif
+T0083,9,Overburden dump,2,129533,82.44553165691453,24.12901136610084,terraced dump,images/09_overburden_dump/T0083.png,patches_tif/T0083.tif
+T0084,3,Open forest/Scrub,1,128533,82.41489274893154,24.12963294958439,scrub near pit,images/03_open_forest_scrub/T0084.png,patches_tif/T0084.tif
+T0087,8,Active mining,2,131533,82.57073366148872,24.13077691295501,pit floor/ramp,images/08_active_mining/T0087.png,patches_tif/T0087.tif
+T0089,8,Active mining,1,127529,82.34065620791912,23.933831668425025,pit edge (old hi-res village),images/08_active_mining/T0089.png,patches_tif/T0089.tif
+T0090,5,Fallow/Barren,1,134536,82.68123911434971,24.228612439258903,fallow,images/05_fallow_barren/T0090.png,patches_tif/T0090.tif
+T0092,10,Fly-ash pond,3,134532,82.693257725894,24.065496453553703,ash dyke surface,images/10_fly_ash_pond/T0092.png,patches_tif/T0092.tif
+T0093,9,Overburden dump,2,133534,82.66179536813114,24.17350460760255,terraced dump,images/09_overburden_dump/T0093.png,patches_tif/T0093.tif
+T0094,8,Active mining,2,134534,82.7001397803791,24.156151751140467,dark pit floor,images/08_active_mining/T0094.png,patches_tif/T0094.tif
+T0096,10,Fly-ash pond,2,134532,82.701240702278,24.070071908583152,wet ash pond,images/10_fly_ash_pond/T0096.png,patches_tif/T0096.tif
+T0097,3,Open forest/Scrub,1,133535,82.63519702536995,24.19467334447722,scrub,images/03_open_forest_scrub/T0097.png,patches_tif/T0097.tif
+T0098,1,Water,2,126529,82.31572674481858,23.930289236020162,mine pit lake,images/01_water/T0098.png,patches_tif/T0098.tif
+T0101,5,Fallow/Barren,1,131533,82.55415459004365,24.11327941591023,fallow,images/05_fallow_barren/T0101.png,patches_tif/T0101.tif
+T0102,7,Industrial,1,132535,82.59586979892043,24.18128056055603,industrial sheds,images/07_industrial/T0102.png,patches_tif/T0102.tif
+T0104,8,Active mining,2,131534,82.56819986513088,24.157667841419105,dark pit floor,images/08_active_mining/T0104.png,patches_tif/T0104.tif
+T0105,9,Overburden dump,1,133534,82.64660061716167,24.14621229110113,old dump with sparse veg,images/09_overburden_dump/T0105.png,patches_tif/T0105.tif
+T0106,9,Overburden dump,1,131535,82.56788291310497,24.190105902450725,dump top,images/09_overburden_dump/T0106.png,patches_tif/T0106.tif
+T0107,8,Active mining,1,132534,82.5994878803953,24.14161980678268,pit area near workshop,images/08_active_mining/T0107.png,patches_tif/T0107.tif
+T0108,7,Industrial,1,133534,82.64239137617378,24.148814562814472,mine workshop,images/07_industrial/T0108.png,patches_tif/T0108.tif
+T0109,3,Open forest/Scrub,1,133535,82.64912548602356,24.193606643203537,scrub,images/03_open_forest_scrub/T0109.png,patches_tif/T0109.tif
+T0110,9,Overburden dump,2,133534,82.65015224672547,24.165532437002017,dump top,images/09_overburden_dump/T0110.png,patches_tif/T0110.tif
+T0112,8,Active mining,1,127529,82.33126412358513,23.934267166308377,pit edge,images/08_active_mining/T0112.png,patches_tif/T0112.tif
+T0113,9,Overburden dump,2,134535,82.69431069317515,24.207942137920842,dump,images/09_overburden_dump/T0113.png,patches_tif/T0113.tif
+T0114,8,Active mining,2,133534,82.67130595095716,24.160511397787573,pit benches dark,images/08_active_mining/T0114.png,patches_tif/T0114.tif
+T0115,9,Overburden dump,1,134534,82.67841651100424,24.15826054027268,dump benches,images/09_overburden_dump/T0115.png,patches_tif/T0115.tif
+T0116,10,Fly-ash pond,2,128530,82.41281889187157,23.99570691030699,ash pond small,images/10_fly_ash_pond/T0116.png,patches_tif/T0116.tif
+T0117,9,Overburden dump,2,132534,82.60263310607907,24.138093195157555,light dump top,images/09_overburden_dump/T0117.png,patches_tif/T0117.tif
+T0118,9,Overburden dump,1,131534,82.5703659339422,24.146244492204264,dump,images/09_overburden_dump/T0118.png,patches_tif/T0118.tif
+T0119,7,Industrial,2,133533,82.63773723625846,24.101512725834294,solar farm,images/07_industrial/T0119.png,patches_tif/T0119.tif
+T0121,8,Active mining,1,134535,82.71520373882414,24.20212177673441,pit benches,images/08_active_mining/T0121.png,patches_tif/T0121.tif
+T0122,9,Overburden dump,1,127529,82.33286656747487,23.938510941427747,dump edge,images/09_overburden_dump/T0122.png,patches_tif/T0122.tif
+T0124,1,Water,3,134531,82.68376443973014,24.03759282322508,reservoir,images/01_water/T0124.png,patches_tif/T0124.tif
+T0125,1,Water,2,134531,82.68041324423305,24.039654778604312,reservoir (submerged fields old img),images/01_water/T0125.png,patches_tif/T0125.tif
+T0126,5,Fallow/Barren,1,133530,82.62581532188565,23.961275654785794,bare scrub,images/05_fallow_barren/T0126.png,patches_tif/T0126.tif
+T0127,8,Active mining,2,132534,82.60579227274935,24.152697489036786,pit benches/haul road,images/08_active_mining/T0127.png,patches_tif/T0127.tif
+T0128,7,Industrial,1,133534,82.6669013378837,24.154974537151876,conveyor/rail corridor,images/07_industrial/T0128.png,patches_tif/T0128.tif
+T0129,8,Active mining,1,132534,82.59762747129496,24.13679225670956,pit benches,images/08_active_mining/T0129.png,patches_tif/T0129.tif
+T0130,7,Industrial,3,134533,82.67726991348066,24.09562565941989,plant switchyard,images/07_industrial/T0130.png,patches_tif/T0130.tif
+T0131,9,Overburden dump,2,132533,82.60652738071845,24.1229512436508,dump top,images/09_overburden_dump/T0131.png,patches_tif/T0131.tif
+T0132,7,Industrial,2,128531,82.39857893650228,24.008805134883833,coal stockyard,images/07_industrial/T0132.png,patches_tif/T0132.tif
+T0133,7,Industrial,2,133533,82.62509565038091,24.120815389680512,coal handling conveyors,images/07_industrial/T0133.png,patches_tif/T0133.tif
+T0135,8,Active mining,2,134534,82.70909665780802,24.148629278084435,pit benches,images/08_active_mining/T0135.png,patches_tif/T0135.tif
+T0136,5,Fallow/Barren,1,126529,82.2991345940583,23.9279597336763,fallow,images/05_fallow_barren/T0136.png,patches_tif/T0136.tif
+T0138,6,Settlement,2,132533,82.60692245491191,24.10291042051063,town,images/06_settlement/T0138.png,patches_tif/T0138.tif
+T0139,6,Settlement,1,133533,82.65964636106348,24.123469522541072,colony near siding,images/06_settlement/T0139.png,patches_tif/T0139.tif
+T0140,7,Industrial,1,134533,82.68521067036743,24.1042533623257,plant periphery,images/07_industrial/T0140.png,patches_tif/T0140.tif
+T0141,7,Industrial,2,133533,82.63397091164725,24.12849639400248,mine workshop sheds,images/07_industrial/T0141.png,patches_tif/T0141.tif
+T0142,6,Settlement,1,130535,82.48678719651166,24.22549632478626,village,images/06_settlement/T0142.png,patches_tif/T0142.tif
+T0143,9,Overburden dump,1,132534,82.61249339675248,24.169521618810467,dump edge,images/09_overburden_dump/T0143.png,patches_tif/T0143.tif
+T0144,10,Fly-ash pond,2,134532,82.71585794642081,24.057589121782502,water inside ash dyke,images/10_fly_ash_pond/T0144.png,patches_tif/T0144.tif
+T0145,9,Overburden dump,2,131534,82.55563260439901,24.167225590418795,terraced dump,images/09_overburden_dump/T0145.png,patches_tif/T0145.tif
+T0146,1,Water,3,129534,82.43172553984114,24.155882612798344,reservoir,images/01_water/T0146.png,patches_tif/T0146.tif
+T0147,3,Open forest/Scrub,1,128533,82.39981963639003,24.131096843070498,scrub,images/03_open_forest_scrub/T0147.png,patches_tif/T0147.tif
+T0148,9,Overburden dump,2,133534,82.66187960793687,24.1765632007288,terraced dump slope,images/09_overburden_dump/T0148.png,patches_tif/T0148.tif
+T0149,6,Settlement,1,129530,82.43178564588634,23.999374048845542,village,images/06_settlement/T0149.png,patches_tif/T0149.tif
+T0151,9,Overburden dump,2,128534,82.41964547900041,24.139428641571754,dump light surface,images/09_overburden_dump/T0151.png,patches_tif/T0151.tif
+T0153,1,Water,1,129535,82.45503574774578,24.215271206107627,reservoir edge,images/01_water/T0153.png,patches_tif/T0153.tif
+T0154,7,Industrial,1,133533,82.63092654104734,24.11828225269972,rail/solar mix,images/07_industrial/T0154.png,patches_tif/T0154.tif
+T0155,7,Industrial,3,129536,82.4415632945084,24.23024717555326,aluminium smelter,images/07_industrial/T0155.png,patches_tif/T0155.tif
+T0157,9,Overburden dump,2,126529,82.32498131621861,23.943631106482147,gullied dump slope,images/09_overburden_dump/T0157.png,patches_tif/T0157.tif
+T0158,6,Settlement,1,132534,82.57760888468371,24.17358487070294,settlement near mine,images/06_settlement/T0158.png,patches_tif/T0158.tif
+T0159,8,Active mining,3,132534,82.58875254051726,24.147228458951155,dark coal pit floor,images/08_active_mining/T0159.png,patches_tif/T0159.tif
+T0160,6,Settlement,2,132533,82.61568730091382,24.105388686906945,town,images/06_settlement/T0160.png,patches_tif/T0160.tif
+T0161,6,Settlement,1,132534,82.5795510665555,24.170884779385478,settlement,images/06_settlement/T0161.png,patches_tif/T0161.tif
+T0162,8,Active mining,2,133535,82.65641412285147,24.18131647876678,pit benches,images/08_active_mining/T0162.png,patches_tif/T0162.tif
+T0165,6,Settlement,1,133533,82.65438982253862,24.1042337287402,colony,images/06_settlement/T0165.png,patches_tif/T0165.tif
+T0166,9,Overburden dump,2,132534,82.5848537142228,24.141624153674737,dump top,images/09_overburden_dump/T0166.png,patches_tif/T0166.tif
+T0167,8,Active mining,2,134534,82.68379638499023,24.172261686113146,pit haul roads,images/08_active_mining/T0167.png,patches_tif/T0167.tif
+T0170,8,Active mining,2,134534,82.68839839477647,24.156702783722775,pit benches,images/08_active_mining/T0170.png,patches_tif/T0170.tif
+T0171,9,Overburden dump,2,132533,82.59707876030218,24.131639926888166,dump benches,images/09_overburden_dump/T0171.png,patches_tif/T0171.tif
+T0172,1,Water,3,134532,82.69272271348746,24.04352528707422,reservoir,images/01_water/T0172.png,patches_tif/T0172.tif
+T0173,6,Settlement,2,132533,82.60032836132395,24.10296748963195,township,images/06_settlement/T0173.png,patches_tif/T0173.tif
+T0174,9,Overburden dump,1,134535,82.69894168954553,24.207612759312347,dump top (old hi-res pit lake),images/09_overburden_dump/T0174.png,patches_tif/T0174.tif
+T0175,6,Settlement,1,128535,82.42374803142886,24.222567012676013,highway settlement,images/06_settlement/T0175.png,patches_tif/T0175.tif
+T0176,9,Overburden dump,2,134534,82.68128799915134,24.176488583132226,dump top,images/09_overburden_dump/T0176.png,patches_tif/T0176.tif
+T0177,9,Overburden dump,1,133534,82.64088186206118,24.156118987857436,partly revegetated dump,images/09_overburden_dump/T0177.png,patches_tif/T0177.tif
+T0178,9,Overburden dump,2,131534,82.55321103220216,24.15702449391314,terraced dump,images/09_overburden_dump/T0178.png,patches_tif/T0178.tif
+T0179,7,Industrial,3,132530,82.61865292615184,23.981317857288857,switchyard,images/07_industrial/T0179.png,patches_tif/T0179.tif
+T0180,7,Industrial,1,132534,82.61508679749156,24.135157306624208,conveyor/rail corridor,images/07_industrial/T0180.png,patches_tif/T0180.tif
+T0182,9,Overburden dump,2,133534,82.64177105298728,24.160808899511057,dump top,images/09_overburden_dump/T0182.png,patches_tif/T0182.tif
+T0183,7,Industrial,1,132533,82.59356086623298,24.12638823017744,mine sheds/siding,images/07_industrial/T0183.png,patches_tif/T0183.tif
+T0185,5,Fallow/Barren,1,134535,82.67592728496743,24.221567610208307,fallow,images/05_fallow_barren/T0185.png,patches_tif/T0185.tif
+T0186,1,Water,3,134531,82.68773049333245,24.035060964860012,reservoir,images/01_water/T0186.png,patches_tif/T0186.tif
+T0187,8,Active mining,2,132534,82.62359277242045,24.160952380361994,pit benches,images/08_active_mining/T0187.png,patches_tif/T0187.tif
+T0188,9,Overburden dump,1,134535,82.71615979198998,24.21199516191664,dump edge,images/09_overburden_dump/T0188.png,patches_tif/T0188.tif
+T0189,6,Settlement,1,129535,82.45565957799955,24.195079680753025,village,images/06_settlement/T0189.png,patches_tif/T0189.tif
+T0190,8,Active mining,2,133534,82.64190501378984,24.171436395555965,pit floor,images/08_active_mining/T0190.png,patches_tif/T0190.tif
+T0191,3,Open forest/Scrub,1,128533,82.4033487563085,24.134630365101348,scrub,images/03_open_forest_scrub/T0191.png,patches_tif/T0191.tif
+T0192,10,Fly-ash pond,2,134532,82.69776405847344,24.066890096972617,water in ash dyke,images/10_fly_ash_pond/T0192.png,patches_tif/T0192.tif
+T0193,9,Overburden dump,2,131533,82.56288356476648,24.132256884994945,dump,images/09_overburden_dump/T0193.png,patches_tif/T0193.tif
+T0194,3,Open forest/Scrub,1,133535,82.63193577383949,24.179558885865372,scrub,images/03_open_forest_scrub/T0194.png,patches_tif/T0194.tif
+T0195,6,Settlement,3,133532,82.65482589315423,24.083430100189823,town,images/06_settlement/T0195.png,patches_tif/T0195.tif
+T0196,9,Overburden dump,1,135535,82.7267792421794,24.203261790929787,dump with veg patches,images/09_overburden_dump/T0196.png,patches_tif/T0196.tif
+T0197,7,Industrial,2,118534,81.90302935585314,24.15445143751931,plant cooling towers/reservoir edge,images/07_industrial/T0197.png,patches_tif/T0197.tif
+T0198,9,Overburden dump,2,132534,82.60830663744012,24.140945703545004,light dump top,images/09_overburden_dump/T0198.png,patches_tif/T0198.tif
+T0199,5,Fallow/Barren,1,132535,82.60379561888112,24.204985598296123,fallow,images/05_fallow_barren/T0199.png,patches_tif/T0199.tif
+T0200,1,Water,3,129535,82.44487081664738,24.21358484428181,plant reservoir,images/01_water/T0200.png,patches_tif/T0200.tif
+T0202,7,Industrial,1,132533,82.57968215005657,24.117976666998125,mine facility,images/07_industrial/T0202.png,patches_tif/T0202.tif
+T0203,6,Settlement,3,133535,82.67175275037185,24.187371168967424,town,images/06_settlement/T0203.png,patches_tif/T0203.tif
+T0204,6,Settlement,1,131535,82.57534804342961,24.20927475805013,colony near mine,images/06_settlement/T0204.png,patches_tif/T0204.tif
+T0205,3,Open forest/Scrub,1,128534,82.40040457331617,24.142404824811056,scrub,images/03_open_forest_scrub/T0205.png,patches_tif/T0205.tif
+T0206,1,Water,2,134532,82.68827978516447,24.050393460131215,reservoir near ash dyke,images/01_water/T0206.png,patches_tif/T0206.tif
+T0207,9,Overburden dump,2,131534,82.5565654434328,24.143129171128248,light dump top,images/09_overburden_dump/T0207.png,patches_tif/T0207.tif
+T0208,9,Overburden dump,1,133535,82.65843053993844,24.188139936242756,dump edge,images/09_overburden_dump/T0208.png,patches_tif/T0208.tif
+T0209,7,Industrial,3,129536,82.44364045897794,24.22684488198081,plant switchyard,images/07_industrial/T0209.png,patches_tif/T0209.tif
+T0210,7,Industrial,1,128531,82.40778229201025,24.0095346810403,plant water tank edge,images/07_industrial/T0210.png,patches_tif/T0210.tif
+T0212,4,Cropland,1,132530,82.60037318103866,23.992357257938615,,images/04_cropland/T0212.png,patches_tif/T0212.tif
+T0213,8,Active mining,1,131533,82.56324507966394,24.129558797556268,pit benches,images/08_active_mining/T0213.png,patches_tif/T0213.tif
+T0214,8,Active mining,2,134534,82.68822543035884,24.166232841997417,pit benches dark,images/08_active_mining/T0214.png,patches_tif/T0214.tif
+T0215,5,Fallow/Barren,1,133535,82.65278372180573,24.19008024108546,bare scrub,images/05_fallow_barren/T0215.png,patches_tif/T0215.tif
+T0216,9,Overburden dump,1,132534,82.62141133492051,24.138060473021003,dump top,images/09_overburden_dump/T0216.png,patches_tif/T0216.tif
+T0217,1,Water,1,132535,82.58028998389098,24.22013961904084,mine pit lake shore,images/01_water/T0217.png,patches_tif/T0217.tif
+T0218,7,Industrial,2,133533,82.62802210895141,24.122174615810106,coal conveyor/siding,images/07_industrial/T0218.png,patches_tif/T0218.tif
+T0220,10,Fly-ash pond,3,134531,82.71157142640727,24.041077332997393,ash pond wet,images/10_fly_ash_pond/T0220.png,patches_tif/T0220.tif
+T0221,8,Active mining,2,132534,82.60081680874622,24.145624294057686,pit benches,images/08_active_mining/T0221.png,patches_tif/T0221.tif
+T0222,9,Overburden dump,1,129534,82.42995292222933,24.136099567295354,dump slope,images/09_overburden_dump/T0222.png,patches_tif/T0222.tif
+T0223,9,Overburden dump,2,132534,82.6061673317431,24.16867589492595,dump top light,images/09_overburden_dump/T0223.png,patches_tif/T0223.tif
+T0224,9,Overburden dump,2,132534,82.60785305218099,24.146004092915128,dump top,images/09_overburden_dump/T0224.png,patches_tif/T0224.tif
+T0225,6,Settlement,1,130535,82.48090897269788,24.20552033897369,village,images/06_settlement/T0225.png,patches_tif/T0225.tif
+T0227,9,Overburden dump,1,132534,82.58365965036639,24.15562301768546,dump revegetating,images/09_overburden_dump/T0227.png,patches_tif/T0227.tif
+T0228,8,Active mining,2,133534,82.62835162683356,24.161102060716093,pit benches,images/08_active_mining/T0228.png,patches_tif/T0228.tif
+T0229,7,Industrial,3,131535,82.55589460869666,24.182907906946866,mine workshop sheds,images/07_industrial/T0229.png,patches_tif/T0229.tif
+T0230,3,Open forest/Scrub,1,132535,82.5968505319238,24.197191197148715,scrub,images/03_open_forest_scrub/T0230.png,patches_tif/T0230.tif
+T0232,6,Settlement,1,127529,82.35265755263984,23.95113857354084,village,images/06_settlement/T0232.png,patches_tif/T0232.tif
+T0233,9,Overburden dump,1,131533,82.56889486420033,24.11911098561328,dump edge,images/09_overburden_dump/T0233.png,patches_tif/T0233.tif
+T0234,6,Settlement,2,133533,82.65675735280828,24.118350070371118,town,images/06_settlement/T0234.png,patches_tif/T0234.tif
+T0235,9,Overburden dump,1,129533,82.42704495221919,24.13257185891557,dump near pit,images/09_overburden_dump/T0235.png,patches_tif/T0235.tif
+T0236,8,Active mining,2,133534,82.63808162689637,24.15823273842352,pit haul road,images/08_active_mining/T0236.png,patches_tif/T0236.tif
+T0238,9,Overburden dump,1,131534,82.55965673356353,24.172289681841487,dump slope,images/09_overburden_dump/T0238.png,patches_tif/T0238.tif
+T0239,9,Overburden dump,2,134534,82.69830538385021,24.149409233081432,dump benches,images/09_overburden_dump/T0239.png,patches_tif/T0239.tif
+T0240,8,Active mining,2,126529,82.32033493808957,23.93369409033239,dark pit floor,images/08_active_mining/T0240.png,patches_tif/T0240.tif
+T0241,9,Overburden dump,2,132534,82.58129736898613,24.15197348110705,light dump top,images/09_overburden_dump/T0241.png,patches_tif/T0241.tif
+T0243,1,Water,3,134532,82.67779612945296,24.046214475417386,reservoir,images/01_water/T0243.png,patches_tif/T0243.tif
+T0244,1,Water,3,134532,82.71837009186285,24.072641045316985,reservoir,images/01_water/T0244.png,patches_tif/T0244.tif
+T0245,9,Overburden dump,2,129534,82.43184430127103,24.14023371494981,terraced dump,images/09_overburden_dump/T0245.png,patches_tif/T0245.tif
+T0247,1,Water,3,133532,82.66592139031648,24.04982375339736,reservoir,images/01_water/T0247.png,patches_tif/T0247.tif
+T0248,7,Industrial,1,133530,82.62330861847617,23.96742143344816,plant yard bare,images/07_industrial/T0248.png,patches_tif/T0248.tif
+T0249,8,Active mining,1,132534,82.58127656123354,24.145207233203138,pit area,images/08_active_mining/T0249.png,patches_tif/T0249.tif
+T0250,1,Water,3,134531,82.6939405995157,24.0350478938698,reservoir,images/01_water/T0250.png,patches_tif/T0250.tif
+T0251,9,Overburden dump,2,134535,82.70022891704424,24.210597362644336,dump,images/09_overburden_dump/T0251.png,patches_tif/T0251.tif
+T0252,8,Active mining,2,133534,82.66634354980681,24.17747114769528,dark pit benches,images/08_active_mining/T0252.png,patches_tif/T0252.tif
+T0253,7,Industrial,3,133533,82.66400046096528,24.09474077708364,plant switchyard,images/07_industrial/T0253.png,patches_tif/T0253.tif
+T0254,1,Water,2,134532,82.6936461799941,24.048644545660387,reservoir,images/01_water/T0254.png,patches_tif/T0254.tif
+T0255,9,Overburden dump,1,132534,82.59581774593518,24.1572459640539,dump surface,images/09_overburden_dump/T0255.png,patches_tif/T0255.tif
+T0256,9,Overburden dump,1,135535,82.72398431672336,24.20760977717285,dump top tracks,images/09_overburden_dump/T0256.png,patches_tif/T0256.tif
+T0259,7,Industrial,2,132530,82.62133530607109,23.99023135172242,coal stockyard,images/07_industrial/T0259.png,patches_tif/T0259.tif
+T0260,6,Settlement,1,129535,82.45183851632085,24.206879422355676,village near reservoir,images/06_settlement/T0260.png,patches_tif/T0260.tif
+T0261,6,Settlement,1,129531,82.43566622911416,24.024554495764722,village,images/06_settlement/T0261.png,patches_tif/T0261.tif
+T0262,9,Overburden dump,2,131534,82.56441773420583,24.15047751505876,gullied dump slope,images/09_overburden_dump/T0262.png,patches_tif/T0262.tif
+T0263,6,Settlement,3,134535,82.68538689840352,24.184324488299627,town,images/06_settlement/T0263.png,patches_tif/T0263.tif
+T0265,8,Active mining,1,134534,82.67669437883232,24.177179131731645,pit benches,images/08_active_mining/T0265.png,patches_tif/T0265.tif
+T0266,3,Open forest/Scrub,1,133529,82.62575615264507,23.936661681543995,scrub,images/03_open_forest_scrub/T0266.png,patches_tif/T0266.tif
+T0267,6,Settlement,1,128530,82.4132676898114,23.98968939259758,village near ash pond,images/06_settlement/T0267.png,patches_tif/T0267.tif
+T0268,3,Open forest/Scrub,1,131534,82.54004963332329,24.148520797414932,scrub/forest,images/03_open_forest_scrub/T0268.png,patches_tif/T0268.tif
+T0269,1,Water,2,129535,82.46091792946103,24.216357232925567,pond,images/01_water/T0269.png,patches_tif/T0269.tif
+T0270,9,Overburden dump,1,133534,82.64666957705174,24.154752971128612,dump with sparse veg,images/09_overburden_dump/T0270.png,patches_tif/T0270.tif
+T0271,1,Water,3,129535,82.44947965520058,24.208738459189092,plant reservoir,images/01_water/T0271.png,patches_tif/T0271.tif
+T0272,6,Settlement,3,133532,82.65017978219619,24.08709177625857,town,images/06_settlement/T0272.png,patches_tif/T0272.tif
+T0273,9,Overburden dump,1,132534,82.61821093288903,24.14125279864349,dump strips,images/09_overburden_dump/T0273.png,patches_tif/T0273.tif
+T0274,9,Overburden dump,2,132535,82.57628171434813,24.20325077257204,dump top,images/09_overburden_dump/T0274.png,patches_tif/T0274.tif
+T0276,6,Settlement,1,131533,82.5287813824217,24.120211810363983,village bare,images/06_settlement/T0276.png,patches_tif/T0276.tif
+T0277,9,Overburden dump,1,131533,82.574131013129,24.125004567577303,dump slope,images/09_overburden_dump/T0277.png,patches_tif/T0277.tif
+T0278,5,Fallow/Barren,2,118535,81.91120810989126,24.19165315123576,river sand,images/05_fallow_barren/T0278.png,patches_tif/T0278.tif
+T0279,3,Open forest/Scrub,1,131534,82.5396176714279,24.169909301031666,scrub,images/03_open_forest_scrub/T0279.png,patches_tif/T0279.tif
+T0280,7,Industrial,3,133530,82.63050223745681,23.977768340595375,power plant,images/07_industrial/T0280.png,patches_tif/T0280.tif
+T0282,7,Industrial,1,134533,82.68532632716993,24.092411305792535,plant periphery rail,images/07_industrial/T0282.png,patches_tif/T0282.tif
+T0283,9,Overburden dump,1,131535,82.5642274567318,24.18760672811471,dump surface,images/09_overburden_dump/T0283.png,patches_tif/T0283.tif
+T0284,7,Industrial,3,133533,82.66657533587022,24.09887332330952,power plant,images/07_industrial/T0284.png,patches_tif/T0284.tif
+T0285,10,Fly-ash pond,3,133530,82.64156843327231,23.960689688836503,dry ash pond,images/10_fly_ash_pond/T0285.png,patches_tif/T0285.tif
+T0286,9,Overburden dump,1,132533,82.57572828231197,24.119986796068268,dump edge,images/09_overburden_dump/T0286.png,patches_tif/T0286.tif
+T0290,3,Open forest/Scrub,1,133534,82.63118116703863,24.173668877398587,forest edge near pit,images/03_open_forest_scrub/T0290.png,patches_tif/T0290.tif
+T0292,8,Active mining,1,133534,82.63215211488465,24.13911132141168,pit floor/haul roads,images/08_active_mining/T0292.png,patches_tif/T0292.tif
+T0293,9,Overburden dump,2,133534,82.63197964949082,24.15278937799309,dump top,images/09_overburden_dump/T0293.png,patches_tif/T0293.tif
+T0295,5,Fallow/Barren,1,129535,82.46432644477149,24.204089011349478,fallow,images/05_fallow_barren/T0295.png,patches_tif/T0295.tif
+T0296,9,Overburden dump,1,133534,82.64926811398612,24.153122838155134,dump strips,images/09_overburden_dump/T0296.png,patches_tif/T0296.tif
+T0298,7,Industrial,2,118534,81.91128282235836,24.14750342315383,coal stockyard,images/07_industrial/T0298.png,patches_tif/T0298.tif
+T0299,8,Active mining,1,126529,82.32066598080691,23.92921902045663,pit edge,images/08_active_mining/T0299.png,patches_tif/T0299.tif

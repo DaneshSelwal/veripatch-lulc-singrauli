@@ -1,0 +1,511 @@
+site_id,label,conf,note
+V0000,5,2,river sand bed
+V0001,2,1,tree strip on dump
+V0002,3,1,sparse scrub
+V0003,5,1,reservoir drawdown land
+V0004,8,2,pit edge road
+V0005,3,1,floodplain grass/scrub
+V0006,1,2,small pond
+V0007,4,3,fields
+V0008,2,3,forest
+V0009,5,2,bare
+V0010,5,2,fallow fields
+V0011,8,2,pit haul road
+V0012,5,2,bare patch in forest
+V0013,2,1,trees; high NDVI all seasons
+V0014,5,3,bare
+V0015,5,1,rocky river bank near dam
+V0016,4,2,fields
+V0017,7,2,rail siding
+V0018,1,2,reservoir
+V0019,5,2,fallow
+V0020,1,2,river pool
+V0021,1,1,reservoir edge
+V0022,8,2,mine bench
+V0023,4,2,fields
+V0024,2,3,forest
+V0025,5,2,river sand
+V0026,4,1,fields
+V0027,4,1,fields with trees
+V0028,3,1,tree strip by coal yard; low NDVI
+V0029,7,1,shed by railway
+V0030,3,2,scrub
+V0031,7,1,white-roof sheds
+V0032,2,3,forest
+V0033,10,2,water in ash pond dyke
+V0034,3,1,scattered trees
+V0035,4,1,fields with trees
+V0036,7,2,industrial compound by mine
+V0037,3,2,scrub with trees
+V0038,3,1,scrub near stream
+V0039,3,1,grassy scrub
+V0040,3,1,ravine trees
+V0041,5,1,bare scrub land near siding
+V0042,3,2,degraded rocky scrub
+V0043,3,1,bushy trees
+V0044,8,2,pit haul road
+V0045,7,2,coal yard
+V0046,4,3,fields
+V0047,7,2,rail coal siding
+V0048,3,1,scattered trees
+V0049,7,1,solar farm edge
+V0050,3,1,trees and fields
+V0051,5,2,fallow fields
+V0052,9,2,terraced dump
+V0053,6,1,village along road
+V0054,3,1,grassy clearing
+V0055,7,2,solar farm
+V0056,2,1,forest edge
+V0057,6,1,large building compound
+V0058,2,3,forest
+V0059,1,2,river
+V0060,5,1,seasonal wet bare land
+V0061,4,1,fields
+V0062,2,3,forest
+V0063,5,2,bare fallow
+V0064,4,2,fields
+V0065,6,1,road interchange built-up
+V0066,7,1,solar panels on reclaimed land
+V0067,3,1,scrub
+V0068,4,1,fields near village
+V0069,6,1,village with trees
+V0070,2,3,forest
+V0071,5,1,pond bank
+V0072,6,2,village
+V0073,3,2,scrub with trees
+V0074,4,3,fields
+V0075,3,2,open trees
+V0076,1,2,reservoir
+V0077,1,2,pond
+V0078,3,1,scrub by coal siding
+V0079,1,3,river
+V0080,4,3,fields
+V0081,2,3,plantation block
+V0082,1,1,river channel
+V0083,5,2,fallow fields
+V0084,3,2,scrub
+V0085,5,2,bare
+V0086,2,3,forest
+V0087,1,1,river channel edge
+V0088,1,1,river channel
+V0089,2,2,trees
+V0090,3,1,riparian vegetation
+V0091,5,1,fields low NDVI
+V0092,5,2,fallow fields
+V0093,4,2,fields
+V0094,2,2,trees
+V0095,1,2,reservoir
+V0096,8,1,pit floor near workshop
+V0097,1,1,river water/sand
+V0098,4,2,fields
+V0099,2,2,trees
+V0100,5,2,fallow fields
+V0101,1,2,pond
+V0102,7,2,rail siding
+V0103,4,2,fields
+V0104,4,1,fields
+V0105,5,2,river sand
+V0106,5,1,river bank
+V0107,3,2,scrub with trees
+V0108,5,1,bare patch in forest
+V0109,2,2,forest
+V0110,1,2,river
+V0111,6,1,houses by road
+V0112,1,3,reservoir
+V0113,4,1,fields
+V0114,4,1,fields
+V0115,3,1,scrub
+V0116,4,2,fields
+V0117,3,1,floodplain grass
+V0118,5,1,river sand edge
+V0119,2,3,forest
+V0120,3,2,ravine scrub
+V0121,4,2,fields
+V0122,5,1,fields low NDVI
+V0123,2,3,forest
+V0124,5,2,bare
+V0125,4,2,fields
+V0126,8,1,haul road at mine edge
+V0127,2,2,forest
+V0128,5,1,fallow
+V0129,5,1,bare open land
+V0130,5,2,fallow
+V0131,2,3,forest
+V0132,3,1,drawdown shore vegetation
+V0133,5,2,dry pond bed
+V0134,5,1,bare near quarry
+V0135,5,1,fallow fields
+V0136,4,2,fields
+V0137,2,3,forest
+V0138,1,2,river
+V0139,2,3,forest
+V0140,8,1,haul road and bench
+V0141,4,2,fields
+V0142,2,3,forest
+V0143,3,1,scrub near coal yard
+V0144,5,1,bare grassland
+V0145,4,1,fields with hamlet
+V0146,4,3,fields
+V0147,2,2,forest
+V0148,4,3,fields
+V0149,2,2,forest
+V0150,7,1,coal siding area
+V0151,4,2,fields
+V0152,1,1,river edge
+V0153,6,1,village junction
+V0154,7,1,rail line near industry
+V0155,4,2,fields
+V0156,4,2,fields
+V0157,4,2,fields
+V0158,5,1,bare scrub
+V0159,7,2,industrial sheds
+V0160,5,1,river bank
+V0161,3,1,riparian trees
+V0162,2,3,forest
+V0163,1,1,braided river channel
+V0164,4,2,fields
+V0165,4,3,fields
+V0166,5,3,river sand
+V0167,3,1,scrub
+V0168,4,2,fields
+V0169,5,1,fallow
+V0170,2,2,forest
+V0171,5,1,fallow scrub
+V0172,2,2,forest
+V0173,8,2,quarry pit
+V0174,5,2,fallow
+V0175,2,2,tree belt
+V0176,1,2,river
+V0177,5,1,bare
+V0178,6,1,houses by road
+V0179,4,2,fields
+V0180,2,1,dense village trees
+V0181,1,1,river channel
+V0182,3,1,scrub
+V0183,4,1,drawdown fields
+V0184,4,2,fields
+V0185,5,1,river bank sand
+V0186,2,2,forest
+V0187,2,3,forest
+V0188,3,1,shore grassland
+V0189,5,2,bare
+V0190,6,2,town
+V0191,8,2,haul roads
+V0192,4,1,fields
+V0193,4,1,fields near houses
+V0194,2,3,forest
+V0195,1,2,river
+V0196,4,1,fields with trees
+V0197,1,1,tank
+V0198,5,1,fallow
+V0199,1,1,reservoir drawdown
+V0200,1,1,stream channel
+V0201,2,2,forest
+V0202,2,2,forest
+V0203,8,2,coal in pit
+V0204,4,1,fields with trees
+V0205,4,2,fields
+V0206,4,2,fields
+V0207,3,2,open trees scrub
+V0208,1,1,river channel
+V0209,4,1,fields
+V0210,4,3,fields
+V0211,5,1,fields low NDVI
+V0212,4,1,fields
+V0213,2,2,dense trees
+V0214,2,3,forest
+V0215,7,2,solar farm
+V0216,1,1,small pond
+V0217,1,1,braided channel
+V0218,3,1,scrub
+V0219,4,1,fields
+V0220,6,1,village with trees
+V0221,5,1,fallow scrub
+V0222,7,1,road and embankment near plant
+V0223,3,1,riparian strip
+V0224,1,1,reservoir arm
+V0225,4,2,fields
+V0226,1,1,small pond in fields
+V0227,1,3,reservoir
+V0228,2,3,forest
+V0229,1,1,braided channel
+V0230,7,2,industrial compound by rail
+V0231,4,1,drawdown fields
+V0232,1,2,tank
+V0233,4,1,fields with trees
+V0234,4,3,fields
+V0235,4,2,fields
+V0236,4,2,fields
+V0237,7,1,coal stockyard
+V0238,4,1,fields
+V0239,7,1,rail and coal band
+V0240,8,1,pit edge
+V0241,2,2,dense trees
+V0242,3,1,scrub
+V0243,1,1,small pond
+V0244,9,1,gullied spoil
+V0245,4,1,fields
+V0246,3,1,ridge scrub
+V0247,4,1,fields
+V0248,5,1,fallow fields near village
+V0249,7,1,rail siding
+V0250,4,3,fields
+V0251,2,3,forest
+V0252,2,2,forest peninsula
+V0253,2,3,forest
+V0254,2,3,forest
+V0255,4,1,fields
+V0256,5,1,river bank
+V0257,2,2,open forest
+V0258,6,1,village houses
+V0259,1,1,braided channel
+V0260,1,1,small pond
+V0261,8,2,haul road bench
+V0262,9,1,terraced pale spoil
+V0263,5,1,bare road edge
+V0264,1,3,river
+V0265,1,1,village pond
+V0266,3,1,vegetation by industrial ponds
+V0267,1,1,small pond
+V0268,2,1,forest
+V0269,8,2,mine edge
+V0270,8,1,quarry bare ground
+V0271,4,1,fields by river
+V0272,8,1,quarry pit
+V0273,1,1,river channel
+V0274,4,1,fields
+V0275,1,1,seasonal water
+V0276,2,3,forest
+V0277,2,3,forest
+V0278,1,3,river
+V0279,4,2,fields
+V0280,4,1,drawdown vegetation
+V0281,2,2,forest
+V0282,7,1,rail/conveyor corridor by mine
+V0283,2,2,forest
+V0284,7,2,coal yard
+V0285,1,1,wet channel edge
+V0286,1,1,small pond
+V0287,4,1,fields
+V0288,4,1,fields
+V0289,4,2,fields
+V0290,4,1,fields with trees
+V0291,2,3,forest
+V0292,6,1,scattered houses
+V0293,1,3,reservoir
+V0294,5,1,fallow
+V0295,3,1,riparian strip
+V0296,7,1,mine sheds
+V0297,5,1,river sand
+V0298,3,2,scrub
+V0299,1,3,reservoir
+V0300,3,1,scrub
+V0301,2,3,forest
+V0302,5,2,bare
+V0303,4,1,fields by canal
+V0304,2,2,forest
+V0305,2,3,forest
+V0306,4,2,fields
+V0307,5,1,fallow scrub
+V0308,1,3,reservoir
+V0309,5,1,fallow fields
+V0310,5,1,fallow fields
+V0311,6,1,houses by road
+V0312,6,1,road interchange
+V0313,2,3,forest
+V0314,7,1,white-roof sheds
+V0315,1,2,pond
+V0316,3,1,open forest
+V0317,4,1,fields
+V0318,2,2,forest
+V0319,4,2,fields
+V0320,5,1,bare by pond
+V0321,3,1,sparse trees grass
+V0322,3,2,scrub
+V0323,2,3,forest
+V0324,8,2,haul road
+V0325,2,3,forest
+V0326,5,1,bare
+V0327,8,2,small quarry
+V0328,3,1,scrub
+V0329,4,2,fields
+V0330,4,2,fields
+V0331,6,2,mine township
+V0332,4,1,fields by village
+V0333,10,2,ash pond dyke
+V0334,2,1,open forest
+V0335,1,1,tank
+V0336,5,1,open ground in town
+V0337,3,1,trees and scrub
+V0338,7,1,airport apron
+V0339,3,1,open trees
+V0340,2,2,forest
+V0341,4,2,fields near plant
+V0342,5,1,river bed
+V0343,6,1,houses
+V0344,8,2,coal pit floor
+V0345,2,3,forest
+V0346,1,2,reservoir edge
+V0347,1,1,river channel edge
+V0348,2,2,forest edge
+V0349,1,2,small pond
+V0350,3,1,scrub
+V0351,2,1,open forest
+V0352,8,2,small quarry
+V0353,2,3,forest
+V0354,1,1,river edge
+V0355,1,2,reservoir by dyke
+V0356,1,1,small pond
+V0357,5,1,fallow grassland
+V0358,10,1,water in ash pond compartment
+V0359,8,1,mine haul road edge
+V0360,4,1,fields
+V0361,4,1,fields
+V0362,1,1,small pond
+V0363,4,3,fields
+V0364,4,2,fields
+V0365,4,2,fields
+V0366,5,1,river sand
+V0367,4,1,fields
+V0368,4,1,fields
+V0369,1,2,river
+V0370,4,2,fields
+V0371,4,2,fields
+V0372,4,1,fields with trees
+V0373,4,2,fields
+V0374,4,1,fields
+V0375,2,1,deciduous forest
+V0376,1,1,river channel
+V0377,5,1,rocky stream bed
+V0378,4,1,fields
+V0379,8,1,mine edge
+V0380,4,2,fields
+V0381,8,2,pit
+V0382,2,2,forest strip
+V0383,3,1,scattered trees
+V0384,7,1,rail embankment
+V0385,3,1,open trees
+V0386,1,3,reservoir
+V0387,6,1,village houses
+V0388,2,2,trees
+V0389,2,3,forest
+V0390,1,1,small pond
+V0391,4,1,fields
+V0392,3,1,riparian strip
+V0393,4,1,fields
+V0394,1,2,river
+V0395,4,1,fields
+V0396,4,2,fields
+V0397,5,1,fallow
+V0398,4,1,fields
+V0399,4,2,fields
+V0400,3,1,scrub with trees
+V0401,3,1,scrub trees
+V0402,4,1,fields
+V0403,1,2,river
+V0404,4,1,fields by reservoir
+V0405,2,1,forest
+V0406,3,1,highway through scrub
+V0407,4,1,fields
+V0408,4,1,fields by stream
+V0409,4,1,irrigated fields
+V0410,4,1,fields
+V0411,8,2,pit
+V0412,3,1,open forest
+V0413,1,3,reservoir
+V0414,1,1,seasonal tank
+V0415,2,1,forest
+V0416,3,2,open forest
+V0417,8,2,pit benches
+V0418,1,1,small pond
+V0419,6,1,village houses
+V0420,4,2,fields
+V0421,1,1,river channel
+V0422,5,1,fallow
+V0423,4,1,fields
+V0424,1,2,reservoir
+V0425,1,1,braided channel
+V0426,1,1,river channel
+V0427,5,2,river sand
+V0428,1,2,river
+V0429,4,1,fields
+V0430,6,1,village
+V0431,1,1,seasonal tank
+V0432,5,1,river sand
+V0433,7,2,coal yard
+V0434,3,1,scrub with trees
+V0435,3,1,scrub
+V0436,3,1,scrub
+V0437,9,1,grey spoil slope
+V0438,3,1,scrub
+V0439,7,1,airstrip
+V0440,2,1,trees
+V0441,5,1,fallow
+V0442,4,1,fields
+V0443,3,1,drawdown wetland vegetation
+V0444,3,1,scrub
+V0445,2,3,forest
+V0446,5,1,fallow scrub
+V0447,2,2,dense trees
+V0448,1,2,pond
+V0449,7,2,industrial compound
+V0450,5,1,bare
+V0451,8,2,haul road
+V0452,8,1,mine conveyor area
+V0453,4,1,fields
+V0454,5,1,fallow
+V0455,10,2,ash pond
+V0456,7,1,rail/conveyor by mine
+V0457,10,1,grey ash patch
+V0458,4,2,fields
+V0459,6,2,township
+V0460,3,1,vegetated slope
+V0461,3,1,scrub
+V0462,5,1,drawdown land
+V0463,5,1,bare patch
+V0464,4,2,fields
+V0465,1,1,seasonal pond
+V0466,3,1,scrub
+V0467,9,1,spoil terraces
+V0468,4,1,green fields by stream
+V0469,3,1,scrub
+V0470,5,1,fallow
+V0471,5,1,fallow near pond
+V0472,4,2,fields
+V0473,2,2,forest
+V0474,5,1,fallow fields
+V0475,4,2,fields
+V0476,4,2,fields
+V0477,2,3,forest
+V0478,5,1,bare
+V0479,4,1,fields
+V0480,1,3,reservoir
+V0481,5,1,bare road edge
+V0482,5,1,fallow fields
+V0483,2,3,forest
+V0484,1,1,reservoir edge
+V0485,9,2,dump terraces
+V0486,8,2,mine bench
+V0487,1,1,pond
+V0488,3,1,scattered trees
+V0489,2,3,forest
+V0490,10,2,ash pond dyke
+V0491,3,1,grassland with trees
+V0492,8,1,pit edge vegetation
+V0493,5,1,fallow fields
+V0494,2,3,forest
+V0495,3,1,stream with riparian veg
+V0496,7,2,solar farm
+V0497,2,2,forest
+V0498,1,3,reservoir
+V0499,7,1,rail near coal yard
+V0500,4,1,drawdown fields
+V0501,7,1,rail corridor
+V0502,4,2,fields
+V0503,1,1,river channel
+V0504,4,2,fields
+V0505,4,1,fields with trees
+V0506,1,2,pond
+V0507,4,1,drawdown vegetation
+V0508,4,2,fields
+V0509,4,2,fields
