@@ -31,7 +31,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 os.environ['GDAL_HTTP_MULTIRANGE'] = 'YES'
-os.environ['CPL_VSIL_CURL_ALLOWED_EXTENSIONS'] = '.tif,.TIF'
+os.environ['CPL_VSIL_CURL_ALLOWED_EXTENSIONS'] = '.tif,.TIF,.tiff,.TIFF'
 os.environ['GDAL_DISABLE_READDIR_ON_OPEN'] = 'EMPTY_DIR'
 os.environ['GDAL_HTTP_MAX_RETRY'] = '4'
 os.environ['GDAL_HTTP_RETRY_DELAY'] = '2'
@@ -535,12 +535,21 @@ def main():
     save_roles(OUT, data)
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        meta_s2 = extract_s2_rededge(data, tmp_dir)
-        meta_s1 = extract_s1_radar(data, tmp_dir)
+        # Run S1 RTC first to verify the .tiff fix and S1 parity early (~5 min), then S2 Red-Edge (~20 min).
+        with rasterio.Env(
+            GDAL_HTTP_MULTIRANGE='YES',
+            CPL_VSIL_CURL_ALLOWED_EXTENSIONS='.tif,.TIF,.tiff,.TIFF',
+            GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR',
+            GDAL_HTTP_MAX_RETRY='4',
+            GDAL_HTTP_RETRY_DELAY='2',
+            GDAL_HTTP_TIMEOUT='45',
+        ):
+            meta_s1 = extract_s1_radar(data, tmp_dir)
+            meta_s2 = extract_s2_rededge(data, tmp_dir)
     meta = dict(
         rededge_bands=RE_BANDS,
         radar_bands=RADAR_BANDS,
-        source='Microsoft Planetary Computer STAC (sentinel-2-l2a & sentinel-1-rtc, v2 overview+parallel)',
+        source='Microsoft Planetary Computer STAC (sentinel-2-l2a & sentinel-1-rtc, v3 .tiff fix)',
         grid=dict(crs='EPSG:32644', x0=X0, y_top=Y_TOP, res=GRID_RES, width=WIDTH, height=HEIGHT),
         split_fingerprint=data['fingerprint'],
         total_sec=round(time.monotonic() - t0, 1),
