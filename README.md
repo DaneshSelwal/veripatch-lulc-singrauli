@@ -1,3 +1,12 @@
+> ### V2 & V2.1 Classification Study Update (22 December 2026)
+> - **Study hub & V2 baselines:** [study_v21/README.md](study_v21/README.md)
+> - **Live V2.1 experiment tracker:** [study_v21/EXPERIMENTS_LOG.md](study_v21/EXPERIMENTS_LOG.md)
+> - **Reports:** [Technical Study PDF](study_v21/reports/Singrauli-LULC-Classification-Study.pdf) · [Plain-Language Visual Guide PDF](study_v21/reports/Singrauli-LULC-Complete-Guide.pdf)
+> - **V2.1 code & locks:** [`study_v21/code/`](study_v21/code/) (original VeriPatch V2 files below remain unchanged)
+> - **Strict firewall:** All feature/model tuning uses `train` (163 blocks) + `validation` (27 blocks) only; `calibration`, `test`, and `blind` remain untouched during development.
+
+---
+
 # VeriPatch — Visually Verified multi-scale Patch sampling for LULC (Singrauli, India)
 
 **VeriPatch** is the method used to build a fully eye-checked training/validation set of Sentinel-1/2 image patches
