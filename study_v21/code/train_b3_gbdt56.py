@@ -178,7 +178,7 @@ def main():
         cnts = np.bincount(y[ftr], minlength=10).astype(np.float64)
         wc = (cnts.mean() / cnts) ** 0.40
         m = CatBoostClassifier(
-            loss_function="MultiClass", eval_metric="MultiClass",
+            loss_function="MultiClass", eval_metric="MultiClass", classes_count=10,
             iterations=1800, learning_rate=0.05, depth=7, l2_leaf_reg=5.0, rsm=0.4,
             class_weights=wc.tolist(), random_seed=SEED + 20 + fi, thread_count=4,
             early_stopping_rounds=120, verbose=False,

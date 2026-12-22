@@ -171,7 +171,12 @@ def build_fp16_stack(x33, t6, re9, rad8, tr_idx, mode="full56", out_dir=None,
 
 
 def make_block_kfold(blocks, y, tr_idx, n_splits=5, seed=SEED):
-    """Deterministic whole-block balanced K-fold STRICTLY inside tr_idx (zero val/test leakage)."""
+    """Deterministic whole-block balanced K-fold STRICTLY inside tr_idx (zero val/test leakage).
+
+    Never splits any 5 km block across folds. Strictly requires all 10 classes in every fold's
+    TRAINING split (f_tr), and spreads scarce classes (< n_splits blocks) across
+    min(n_splits, blocks_per_cls) distinct validation folds.
+    """
     tr_blocks = blocks[tr_idx]
     tr_y = y[tr_idx]
     uniq_b, inv = np.unique(tr_blocks, return_inverse=True)
@@ -180,34 +185,84 @@ def make_block_kfold(blocks, y, tr_idx, n_splits=5, seed=SEED):
     np.add.at(counts, (inv, tr_y), 1)
     rng = np.random.default_rng(seed)
 
+    cls_tot = counts.sum(axis=0)
+    assert cls_tot.min() > 0, f"Training pool missing class(es): {cls_tot.tolist()}"
+    blocks_per_cls = (counts > 0).sum(axis=0)
+    assert blocks_per_cls.min() >= 2, (
+        f"Scarce class has < 2 blocks in training pool; cannot guarantee all 10 classes in every f_tr: "
+        f"{blocks_per_cls.tolist()}"
+    )
+    max_val_folds = np.minimum(n_splits, blocks_per_cls)
     target = np.full(n_splits, 1.0 / n_splits)
-    assign0 = np.searchsorted(np.cumsum(target), (np.arange(n_b) + 0.5) / n_b)
-    best_err, best_p = np.inf, None
-    cls_tot = np.maximum(counts.sum(axis=0), 1)
-    for step in range(8000):
-        if step < 3000 or best_p is None:
-            p = rng.permutation(assign0)
-        else:
-            p = best_p.copy()
-            i, j = rng.integers(n_b, size=2)
-            if p[i] == p[j]:
-                continue
-            p[i], p[j] = p[j], p[i]
+
+    # Greedy rarest-class-first whole-block initialization
+    fold_p = np.full(n_b, -1, dtype=int)
+    fold_cls = np.zeros((n_splits, 10), dtype=int)
+    fold_blk = np.zeros(n_splits, dtype=int)
+    cls_order = sorted(range(10), key=lambda c: (int(blocks_per_cls[c]), int(cls_tot[c])))
+    for c in cls_order:
+        unassigned = [int(b) for b in np.flatnonzero(counts[:, c] > 0) if fold_p[b] == -1]
+        unassigned.sort(key=lambda b: (-int(counts[b, c]), b))
+        for b in unassigned:
+            k = min(
+                range(n_splits),
+                key=lambda f: (fold_cls[f, c] > 0, int(fold_cls[f, c]), int(fold_blk[f]), f),
+            )
+            fold_p[b] = k
+            fold_cls[k] += counts[b]
+            fold_blk[k] += 1
+    leftovers = [int(b) for b in np.flatnonzero(fold_p == -1)]
+    leftovers.sort(key=lambda b: (-int(counts[b].sum()), b))
+    for b in leftovers:
+        k = min(range(n_splits), key=lambda f: (int(fold_blk[f]), f))
+        fold_p[b] = k
+        fold_cls[k] += counts[b]
+        fold_blk[k] += 1
+
+    def _score(p):
         mask = np.eye(n_splits, dtype=int)[p].T
         sizes = mask @ counts
-        if sizes.min() == 0:
+        fblks = mask.sum(axis=1)
+        if fblks.min() == 0 or (cls_tot[None, :] - sizes).min() <= 0:
+            return np.inf
+        val_pres = (sizes > 0).sum(axis=0)
+        return (
+            ((sizes / cls_tot[None, :] - target[:, None]) ** 2).sum()
+            + 0.05 * ((fblks / n_b - target) ** 2).sum()
+            + 10.0 * np.maximum(0, max_val_folds - val_pres).sum()
+        )
+
+    best_p = fold_p.copy()
+    best_err = _score(best_p)
+    assert np.isfinite(best_err), (
+        f"Failed to initialize whole-block {n_splits}-fold split with all 10 classes in every f_tr; "
+        f"blocks_per_cls={blocks_per_cls.tolist()}"
+    )
+
+    for _ in range(8000):
+        p = best_p.copy()
+        i, j = rng.integers(n_b, size=2)
+        if p[i] == p[j]:
             continue
-        err = ((sizes / cls_tot[None, :] - target[:, None]) ** 2).sum()
+        p[i], p[j] = p[j], p[i]
+        err = _score(p)
         if err < best_err:
             best_err, best_p = err, p
-    assert best_p is not None, "Failed to build balanced whole-block K-fold"
+
+    final_mask = np.eye(n_splits, dtype=int)[best_p].T
+    val_class_presence = ((final_mask @ counts) > 0).sum(axis=0).tolist()
 
     folds = []
     for k in range(n_splits):
         val_mask_b = best_p[inv] == k
         f_tr = tr_idx[~val_mask_b]
         f_va = tr_idx[val_mask_b]
-        assert not (set(blocks[f_tr].tolist()) & set(blocks[f_va].tolist()))
+        assert not (set(blocks[f_tr].tolist()) & set(blocks[f_va].tolist())), f"Block overlap in fold {k}"
+        assert np.bincount(y[f_tr], minlength=10).min() > 0, f"Fold {k} training split missing class"
         folds.append((f_tr, f_va))
-    log(f"BLOCK_KFOLD n={n_splits} blocks={n_b} err={best_err:.4f} val_sizes={[len(fv) for _, fv in folds]}")
+
+    log(
+        f"BLOCK_KFOLD n={n_splits} blocks={n_b} blocks_per_cls={blocks_per_cls.tolist()} "
+        f"val_class_presence={val_class_presence} err={best_err:.4f} val_sizes={[len(fv) for _, fv in folds]}"
+    )
     return folds
