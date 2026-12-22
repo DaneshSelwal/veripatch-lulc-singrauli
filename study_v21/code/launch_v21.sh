@@ -3,13 +3,14 @@ set -eu
 cd "$(dirname "$0")"
 
 if [ $# -lt 2 ]; then
-  echo "Usage: bash launch_v21.sh {extra-terrain|extra-stac|ms-models-33|ms-models-39|gbdt-33} {status|logs|files|launch}" >&2
+  echo "Usage: bash launch_v21.sh {extra-terrain|extra-stac|ms-models-33|ms-models-39|gbdt-33|b1-conv56|b2-dynvit56|b3-gbdt56|b4-terramind56} {status|logs|files|launch}" >&2
   exit 2
 fi
 
 JOB="$1"
 ACTION="$2"
 ksources=""
+bundle_f56=false
 
 case "$JOB" in
   extra-terrain)
@@ -23,6 +24,18 @@ case "$JOB" in
     ksources='"daneshselwal/singrauli-v21-extra-terrain"';;
   gbdt-33)
     owner=daneshselwal; profile=selwal; script=train_gbdt33.py; title="Singrauli V21 GBDT 33"; gpu=false; internet=false;;
+  b1-conv56)
+    owner=daneshselwal; profile=selwal; script=train_b1_ablation_cv5.py; title="Singrauli V21 B1 Conv56"; gpu=true; internet=false; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  b2-dynvit56)
+    owner=sujalml; profile=sujal; script=train_b2_dynlocal_stvit56.py; title="Singrauli V21 B2 DynViT56"; gpu=true; internet=false; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  b3-gbdt56)
+    owner=daneshselwal; profile=selwal; script=train_b3_gbdt56.py; title="Singrauli V21 B3 GBDT56"; gpu=false; internet=false; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  b4-terramind56)
+    owner=daneshjangra; profile=jangra; script=train_b4_terramind56.py; title="Singrauli V21 B4 TerraMind56"; gpu=true; internet=true; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
   *)
     echo "Unknown job: $JOB" >&2; exit 2;;
 esac
@@ -40,7 +53,7 @@ case "$ACTION" in
 esac
 
 folder=$(mktemp -d)
-trap 'rm -f "$folder/run.py" "$folder/v21_common.py" "$folder/kernel-metadata.json"; rmdir "$folder"' EXIT
+trap 'rm -f "$folder/run.py" "$folder/kernel-metadata.json"; rmdir "$folder"' EXIT
 
 {
   cat <<'PYHDR'
@@ -53,6 +66,17 @@ PYHDR
 ''', 'v21_common.py', 'exec'), _m.__dict__)
 sys.modules['v21_common'] = _m
 PYFTR
+  if [ "$bundle_f56" = true ]; then
+    cat <<'PYHDR2'
+_m2 = types.ModuleType('v21_features56')
+exec(compile(r'''
+PYHDR2
+    cat v21_features56.py
+    cat <<'PYFTR2'
+''', 'v21_features56.py', 'exec'), _m2.__dict__)
+sys.modules['v21_features56'] = _m2
+PYFTR2
+  fi
   cat "$script"
 } > "$folder/run.py"
 
