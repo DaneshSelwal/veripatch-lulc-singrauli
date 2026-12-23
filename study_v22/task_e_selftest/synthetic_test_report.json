@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "real_task_c_data_touched": false,
+  "tests": {
+    "full_k400": {
+      "n_labelled": 388,
+      "n_cannot_tell": 12,
+      "n_eff_labelled_adj": 312.87,
+      "n_eff_srs_only": 300.0,
+      "oa10_ht_by_model": {
+        "v2_dynlocal": 0.71251,
+        "V21_ENS_PRIMARY": 0.83862,
+        "v22_winner": 0.919
+      },
+      "warnings": []
+    },
+    "prefix_k150": {
+      "is_exact_prefix": true,
+      "n_labelled": 148,
+      "sum_w_adj": 2510003.77,
+      "sum_N_h_frame": 2510003.77,
+      "warnings": []
+    },
+    "nonprefix_k150": {
+      "is_exact_prefix": false,
+      "warnings": [
+        "NON_PREFIX_WARNING: 150/400 labels supplied, but IDs do NOT match page_order[:150]. Selection bias cannot be ruled out; interpret post-stratified weights cautiously."
+      ]
+    }
+  }
+}

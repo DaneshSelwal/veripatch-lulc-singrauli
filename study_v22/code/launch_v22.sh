@@ -13,6 +13,7 @@ ksources=""
 bundle_common=true
 bundle_f56=false
 slug_override=""
+preamble=""
 datasets='"daneshselwal/singrauli-lulc-v2-sites"'
 
 case "$JOB" in
@@ -22,6 +23,18 @@ case "$JOB" in
   a2-tm56-screen)
     owner=daneshjangra; profile=jangra; script=train_a2_tm56_screen.py; title="Singrauli V22 A2 TM56 Screen"; gpu=true; internet=true; bundle_f56=true; slug_override="singrauli-v22-a2-tm56-screen"
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  a2-tm56-seeds)
+    owner=daneshjangra; profile=jangra; script=train_a2_tm56_seeds_parallel.py; title="Singrauli V22 A2 TM56 Seeds"; gpu=true; internet=true; bundle_f56=true; slug_override="singrauli-v22-a2-tm56-seeds"
+    preamble="import os; os.environ['A2_SPLIT_TAG']='part_a'"
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac","daneshjangra/singrauli-v22-a2-tm56-screen"';;
+  a2-tm56-seeds-b)
+    owner=sujalml; profile=sujal; script=train_a2_tm56_seeds_parallel.py; title="Singrauli V22 A2 TM56 Seeds B"; gpu=true; internet=true; bundle_f56=true; slug_override="singrauli-v22-a2-tm56-seeds-b"
+    preamble="import os; os.environ['A2_SPLIT_TAG']='part_b'"
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac","daneshjangra/singrauli-v22-a2-tm56-screen"';;
+  a2-select-val)
+    owner=daneshselwal; profile=selwal; script=select_a2_val_only.py; title="Singrauli V22 A2 Select Val"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-a2-select-val"
+    datasets=''
+    ksources='"daneshjangra/singrauli-v22-a2-tm56-seeds","sujalml/singrauli-v22-a2-tm56-seeds-b","daneshjangra/singrauli-v21-c1-tm56-3s","daneshselwal/singrauli-v21-c2-prithvi56","sujalml/singrauli-v21-c3-full163-3s","daneshjangra/singrauli-v21-c4-tm-large56","daneshselwal/singrauli-v21-b3-gbdt56"';;
   task-b-twolevel)
     owner=daneshselwal; profile=selwal; script=task_b_twolevel_legend.py; title="Singrauli V22 B TwoLevel Legend"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-b-twolevel-legend"
     ksources='"daneshselwal/singrauli-v21-phase3-eval-uq","daneshjangra/singrauli-v21-c1-tm56-3s","daneshjangra/singrauli-locked-dynamic-44"';;
@@ -54,6 +67,9 @@ folder=$(mktemp -d)
 trap 'rm -f "$folder/run.py" "$folder/kernel-metadata.json"; rmdir "$folder"' EXIT
 
 {
+  if [ -n "$preamble" ]; then
+    echo "$preamble"
+  fi
   if [ "$bundle_common" = true ]; then
     cat <<'PYHDR'
 import sys, types

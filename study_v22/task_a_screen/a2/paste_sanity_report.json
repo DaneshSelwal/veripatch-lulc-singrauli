@@ -1,0 +1,94 @@
+{
+  "n_checked": 8,
+  "samples": [
+    {
+      "idx": 31955,
+      "y": 3,
+      "donor_idx": 6286,
+      "donor_y": 0,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.8509
+    },
+    {
+      "idx": 45149,
+      "y": 3,
+      "donor_idx": 38338,
+      "donor_y": 5,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.3786
+    },
+    {
+      "idx": 20986,
+      "y": 3,
+      "donor_idx": 35365,
+      "donor_y": 0,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.7658
+    },
+    {
+      "idx": 24776,
+      "y": 3,
+      "donor_idx": 29004,
+      "donor_y": 2,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.2074
+    },
+    {
+      "idx": 31165,
+      "y": 1,
+      "donor_idx": 21478,
+      "donor_y": 3,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.3252
+    },
+    {
+      "idx": 43177,
+      "y": 8,
+      "donor_idx": 24316,
+      "donor_y": 3,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.2465
+    },
+    {
+      "idx": 5309,
+      "y": 3,
+      "donor_idx": 39986,
+      "donor_y": 1,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.5367
+    },
+    {
+      "idx": 33930,
+      "y": 4,
+      "donor_idx": 14276,
+      "donor_y": 5,
+      "core_diff_s2": 0.0,
+      "core_diff_s1": 0.0,
+      "core_diff_aux": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.7661
+    }
+  ],
+  "status": "PASS"
+}
