@@ -20,6 +20,9 @@ case "$JOB" in
   a1-conv56-screen)
     owner=sujalml; profile=sujal; script=train_a1_conv56_screen.py; title="Singrauli V22 A1 Conv56 Screen"; gpu=true; internet=false; bundle_f56=true; slug_override="singrauli-v22-a1-conv56-screen"
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  a1-conv56-seeds)
+    owner=daneshselwal; profile=selwal; script=train_a1_conv56_seeds.py; title="Singrauli V22 A1 Conv56 Seeds"; gpu=true; internet=false; bundle_f56=true; slug_override="singrauli-v22-a1-conv56-seeds"
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac","sujalml/singrauli-v22-a1-conv56-screen"';;
   a2-tm56-screen)
     owner=daneshjangra; profile=jangra; script=train_a2_tm56_screen.py; title="Singrauli V22 A2 TM56 Screen"; gpu=true; internet=true; bundle_f56=true; slug_override="singrauli-v22-a2-tm56-screen"
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;

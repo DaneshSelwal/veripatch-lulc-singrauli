@@ -61,6 +61,19 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 - **Validation-only V2.1 ensemble check:** on the 27 validation blocks (`val` 9-fold whole-block CV + `val_gold`, NEVER `test` or `blind`), test whether adding the winning 3-seed model (6-model equal logit) or swapping it in for `tm56_3s` improves `V21_ENS_PRIMARY` (`TOP5_EQ_LOGIT`).
 - **Strict holdout rule:** Do **NOT** score the saved `a2_winner_test.npz` or `a2_winner_blind.npz` files yet.
 
+#### A1 Seed-42 Screen (`sujalml/singrauli-v22-a1-conv56-screen`, `paste_sanity_gate` PASS 8/8)
+| Config | p_paste | gold_w | val OA / F1 / NLL (4,399) | val_gold OA / F1 / NLL (84) | val_pasted OA / F1 / NLL (4,399) | Mean 3-NLL |
+|---|---:|---:|---|---|---|---:|
+| `p00_g1` | 0.0 | 1.0 | 0.8072 / 0.7877 / 0.5288 | 0.7976 / 0.7710 / 0.6789 | 0.0509 / 0.0411 / 4.2199 | 1.8092 |
+| `p30_g1` | 0.3 | 1.0 | 0.8106 / 0.8008 / 0.5878 | 0.7619 / 0.6557 / 0.7422 | 0.7797 / 0.7334 / 0.6324 | 0.6541 |
+| `p50_g1` | 0.5 | 1.0 | 0.8047 / 0.8046 / 0.5786 | 0.7619 / 0.7370 / 0.7292 | 0.7934 / 0.7577 / 0.6103 | 0.6394 |
+| `p00_g3` | 0.0 | 3.0 | 0.7909 / 0.7959 / 0.6390 | 0.7619 / 0.7312 / 0.7689 | 0.0696 / 0.0767 / 4.2809 | 1.8963 |
+| `p30_g3` | 0.3 | 3.0 | **0.8172** / **0.8068** / 0.5957 | **0.7976** / **0.7694** / **0.6964** | 0.7927 / 0.7445 / **0.6068** | **0.6330** |
+| `p50_g3` | 0.5 | 3.0 | 0.8063 / 0.8054 / 0.5885 | 0.7857 / 0.7686 / 0.7344 | 0.7888 / 0.7498 / 0.6276 | 0.6502 |
+
+- Same striking finding replicated on CNN: without pasting, `CenterConvNeXtSE` collapses to **5.09% / 6.96% OA** on `val_pasted`.
+- Applying the **exact same locked 3-NLL rule** across seeds `42, 43, 44` for `p00_g1`, `p50_g1`, `p30_g3`, `p50_g3` on `daneshselwal/singrauli-v22-a1-conv56-seeds` (2× T4 parallel, reusing verified seed-42 `.pt` checkpoints; 8 new runs). Do NOT score `a1_winner_test.npz` or `a1_winner_blind.npz` yet.
+
 ### B. Two-level legend (agy, CPU)
 - Level 2: the 10 classes. Level 1: 8 classes (`Forest` = Dense + Open forest/Scrub; `Mine land` = Active mining + Overburden dump; the other six singletons).
 - Sum probabilities within a parent. Show Level 2 only where **conditional child confidence inside the winning parent** `P(child | parent) = max(p_c1, p_c2) / (p_c1 + p_c2) >= tau_sub` (comparing both per-parent `tau_sub` and a marginal `max(p_child)` threshold), otherwise show the parent. Set thresholds strictly on the 27 validation blocks (`task_b_lock.json`), never on test or blind.

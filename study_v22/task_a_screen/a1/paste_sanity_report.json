@@ -1,0 +1,102 @@
+{
+  "n_checked": 8,
+  "samples": [
+    {
+      "idx": 31955,
+      "y": 3,
+      "y_name": "Cropland",
+      "donor_idx": 6286,
+      "donor_y": 0,
+      "donor_name": "Water",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 1.6006,
+      "alpha_mean": 0.127
+    },
+    {
+      "idx": 45149,
+      "y": 3,
+      "y_name": "Cropland",
+      "donor_idx": 38338,
+      "donor_y": 5,
+      "donor_name": "Settlement",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 1.3006,
+      "alpha_mean": 0.1542
+    },
+    {
+      "idx": 20986,
+      "y": 3,
+      "y_name": "Cropland",
+      "donor_idx": 35365,
+      "donor_y": 0,
+      "donor_name": "Water",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 2.4653,
+      "alpha_mean": 0.1259
+    },
+    {
+      "idx": 24776,
+      "y": 3,
+      "y_name": "Cropland",
+      "donor_idx": 29004,
+      "donor_y": 2,
+      "donor_name": "Open forest/Scrub",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.7244,
+      "alpha_mean": 0.1508
+    },
+    {
+      "idx": 31165,
+      "y": 1,
+      "y_name": "Dense forest",
+      "donor_idx": 21478,
+      "donor_y": 3,
+      "donor_name": "Cropland",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.8249,
+      "alpha_mean": 0.1474
+    },
+    {
+      "idx": 43177,
+      "y": 8,
+      "y_name": "Overburden dump",
+      "donor_idx": 24316,
+      "donor_y": 3,
+      "donor_name": "Cropland",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 0.6582,
+      "alpha_mean": 0.1088
+    },
+    {
+      "idx": 5309,
+      "y": 3,
+      "y_name": "Cropland",
+      "donor_idx": 39986,
+      "donor_y": 1,
+      "donor_name": "Dense forest",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 1.0603,
+      "alpha_mean": 0.1315
+    },
+    {
+      "idx": 33930,
+      "y": 4,
+      "y_name": "Fallow/Barren",
+      "donor_idx": 14276,
+      "donor_y": 5,
+      "donor_name": "Settlement",
+      "core_max_diff": 0.0,
+      "terrain_max_abs": 0.0,
+      "outer_mean_diff": 1.2665,
+      "alpha_mean": 0.1531
+    }
+  ],
+  "status": "PASS"
+}
