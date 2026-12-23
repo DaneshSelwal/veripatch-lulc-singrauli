@@ -11,6 +11,7 @@ JOB="$1"
 ACTION="$2"
 ksources=""
 bundle_f56=false
+slug_override=""
 
 case "$JOB" in
   extra-terrain)
@@ -42,15 +43,15 @@ case "$JOB" in
   c2-prithvi56)
     owner=daneshselwal; profile=selwal; script=train_c2_prithvi56.py; title="Singrauli V21 C2 Prithvi56"; gpu=true; internet=true; bundle_f56=true
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
-  c3-full163)
-    owner=sujalml; profile=sujal; script=train_c3_full163_3s.py; title="Singrauli V21 C3 Full163 3S"; gpu=true; internet=false; bundle_f56=true
+  c3-full163|c3-full163-3s)
+    owner=sujalml; profile=sujal; script=train_c3_full163_3s.py; title="Singrauli V21 C3 Full163 3S"; gpu=true; internet=false; bundle_f56=true; slug_override="singrauli-v21-c3-full163-3s"
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
   *)
     echo "Unknown job: $JOB" >&2; exit 2;;
 esac
 
 cli="$HOME/Documents/agy/kaggle-cli/kaggle-$profile"
-id="$owner/singrauli-v21-$JOB"
+id="$owner/${slug_override:-singrauli-v21-$JOB}"
 
 case "$ACTION" in
   status|logs|files)
