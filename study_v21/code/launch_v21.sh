@@ -10,6 +10,7 @@ fi
 JOB="$1"
 ACTION="$2"
 ksources=""
+bundle_common=true
 bundle_f56=false
 slug_override=""
 
@@ -46,6 +47,15 @@ case "$JOB" in
   c3-full163|c3-full163-3s)
     owner=sujalml; profile=sujal; script=train_c3_full163_3s.py; title="Singrauli V21 C3 Full163 3S"; gpu=true; internet=false; bundle_f56=true; slug_override="singrauli-v21-c3-full163-3s"
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  c4-tm-large56)
+    owner=daneshjangra; profile=jangra; script=train_c4_tm_large56.py; title="Singrauli V21 C4 TM Large56"; gpu=true; internet=true; bundle_f56=true; slug_override="singrauli-v21-c4-tm-large56"
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  c5-ms39-3s)
+    owner=daneshselwal; profile=selwal; script=train_c5_ms39_3s.py; title="Singrauli V21 C5 MS39 3S"; gpu=true; internet=false; bundle_f56=false; slug_override="singrauli-v21-c5-ms39-3s"
+    ksources='"daneshselwal/singrauli-v21-extra-terrain"';;
+  phase3|phase3-eval-uq)
+    owner=daneshselwal; profile=selwal; script=phase3_eval_and_uq.py; title="Singrauli V21 Phase3 Eval UQ"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v21-phase3-eval-uq"
+    ksources='"daneshjangra/singrauli-v21-c1-tm56-3s","daneshselwal/singrauli-v21-c2-prithvi56","sujalml/singrauli-v21-c3-full163-3s","daneshjangra/singrauli-v21-c4-tm-large56","daneshselwal/singrauli-v21-c5-ms39-3s","daneshselwal/singrauli-v21-b1-conv56","sujalml/singrauli-v21-b2-dynvit56","daneshselwal/singrauli-v21-b3-gbdt56","daneshjangra/singrauli-v21-b4-terramind56","daneshselwal/singrauli-v21-ms-models-39","daneshjangra/singrauli-locked-dynamic-44","sujalml/singrauli-locked-hybrid-43","daneshselwal/singrauli-locked-terra-adapt","daneshjangra/singrauli-wave2-dynamic-44"';;
   *)
     echo "Unknown job: $JOB" >&2; exit 2;;
 esac
@@ -66,16 +76,18 @@ folder=$(mktemp -d)
 trap 'rm -f "$folder/run.py" "$folder/kernel-metadata.json"; rmdir "$folder"' EXIT
 
 {
-  cat <<'PYHDR'
+  if [ "$bundle_common" = true ]; then
+    cat <<'PYHDR'
 import sys, types
 _m = types.ModuleType('v21_common')
 exec(compile(r'''
 PYHDR
-  cat v21_common.py
-  cat <<'PYFTR'
+    cat v21_common.py
+    cat <<'PYFTR'
 ''', 'v21_common.py', 'exec'), _m.__dict__)
 sys.modules['v21_common'] = _m
 PYFTR
+  fi
   if [ "$bundle_f56" = true ]; then
     cat <<'PYHDR2'
 _m2 = types.ModuleType('v21_features56')
