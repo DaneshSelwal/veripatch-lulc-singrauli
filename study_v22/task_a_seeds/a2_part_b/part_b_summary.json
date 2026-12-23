@@ -1,0 +1,137 @@
+{
+  "split_fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+  "plan_commit": "b560937",
+  "part": "part_b",
+  "n_gpus_used": 2,
+  "total_sec": 2007.6,
+  "runs": {
+    "p30_g3_ctrmix_s44": {
+      "cname": "p30_g3_ctrmix",
+      "seed": 44,
+      "reused": false,
+      "p_paste": 0.3,
+      "gold_w": 3.0,
+      "split_pool": true,
+      "best_ep": 4,
+      "best_tag": "ema",
+      "val_T": 0.9731,
+      "val": {
+        "n": 4399,
+        "oa": 0.8293,
+        "macro_f1": 0.8139,
+        "nll": 0.4808
+      },
+      "val_gold": {
+        "n": 84,
+        "oa": 0.8333,
+        "macro_f1": 0.7876,
+        "nll": 0.5169
+      },
+      "val_pasted": {
+        "n": 4399,
+        "oa": 0.7652,
+        "macro_f1": 0.6997,
+        "nll": 0.6379
+      },
+      "avg3_nll": 0.5452,
+      "avg3_nll_cal": 0.54557,
+      "elapsed_sec": 900.2
+    },
+    "p50_g3_ctrmix_s42": {
+      "cname": "p50_g3_ctrmix",
+      "seed": 42,
+      "reused": false,
+      "p_paste": 0.5,
+      "gold_w": 3.0,
+      "split_pool": true,
+      "best_ep": 5,
+      "best_tag": "ema",
+      "val_T": 0.9754,
+      "val": {
+        "n": 4399,
+        "oa": 0.8154,
+        "macro_f1": 0.8062,
+        "nll": 0.5038
+      },
+      "val_gold": {
+        "n": 84,
+        "oa": 0.8095,
+        "macro_f1": 0.7733,
+        "nll": 0.5163
+      },
+      "val_pasted": {
+        "n": 4399,
+        "oa": 0.7697,
+        "macro_f1": 0.7017,
+        "nll": 0.6301
+      },
+      "avg3_nll": 0.55007,
+      "avg3_nll_cal": 0.55047,
+      "elapsed_sec": 983.4
+    },
+    "p50_g3_ctrmix_s43": {
+      "cname": "p50_g3_ctrmix",
+      "seed": 43,
+      "reused": false,
+      "p_paste": 0.5,
+      "gold_w": 3.0,
+      "split_pool": true,
+      "best_ep": 5,
+      "best_tag": "ema",
+      "val_T": 0.9596,
+      "val": {
+        "n": 4399,
+        "oa": 0.8259,
+        "macro_f1": 0.8147,
+        "nll": 0.4903
+      },
+      "val_gold": {
+        "n": 84,
+        "oa": 0.8452,
+        "macro_f1": 0.8126,
+        "nll": 0.5312
+      },
+      "val_pasted": {
+        "n": 4399,
+        "oa": 0.7756,
+        "macro_f1": 0.7171,
+        "nll": 0.6166
+      },
+      "avg3_nll": 0.54603,
+      "avg3_nll_cal": 0.54643,
+      "elapsed_sec": 954.2
+    },
+    "p50_g3_ctrmix_s44": {
+      "cname": "p50_g3_ctrmix",
+      "seed": 44,
+      "reused": false,
+      "p_paste": 0.5,
+      "gold_w": 3.0,
+      "split_pool": true,
+      "best_ep": 4,
+      "best_tag": "ema",
+      "val_T": 0.9481,
+      "val": {
+        "n": 4399,
+        "oa": 0.8261,
+        "macro_f1": 0.813,
+        "nll": 0.4898
+      },
+      "val_gold": {
+        "n": 84,
+        "oa": 0.8452,
+        "macro_f1": 0.8113,
+        "nll": 0.471
+      },
+      "val_pasted": {
+        "n": 4399,
+        "oa": 0.7713,
+        "macro_f1": 0.7122,
+        "nll": 0.6371
+      },
+      "avg3_nll": 0.53263,
+      "avg3_nll_cal": 0.53213,
+      "elapsed_sec": 876.8
+    }
+  }
+}
