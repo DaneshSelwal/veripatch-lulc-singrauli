@@ -1,0 +1,168 @@
+{
+  "split_fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+  "disclosure": "POST-HOC MERGE DISCLOSURE: The 8-class Level-1 merge (Forest = Dense + Open forest/Scrub; Mine land = Active mining + Overburden dump) was designed after viewing V2.1 Spatial Test errors. Therefore all 8-class and two-level scores on Spatial Test and Blind are descriptive, not independent evidence. V2.1 95% shortlist (LAC) coverage context: clean Spatial Test = 95.7% vs mixed Blind = 80.2% (do NOT describe calibration-block coverage as guaranteed on mixed sites).",
+  "models": {
+    "V21_ENS_PRIMARY": {
+      "conditional_t90": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.8400000000000001,
+          "Mine land": 0.9
+        },
+        "val_oa10": 0.8311,
+        "val_oa8": 0.912,
+        "val_frac_resolved_l2": 0.8286,
+        "val_resolved_l2_acc": 0.8782,
+        "val_hier_acc": 0.8925
+      },
+      "conditional_t95": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.98,
+          "Mine land": 0.98
+        },
+        "val_oa10": 0.8311,
+        "val_oa8": 0.912,
+        "val_frac_resolved_l2": 0.6647,
+        "val_resolved_l2_acc": 0.8813,
+        "val_hier_acc": 0.9059
+      },
+      "marginal_t90": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.75,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.8311,
+        "val_oa8": 0.912,
+        "val_frac_resolved_l2": 0.8065,
+        "val_resolved_l2_acc": 0.8768,
+        "val_hier_acc": 0.8868
+      },
+      "marginal_t95": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.8699999999999999,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.8311,
+        "val_oa8": 0.912,
+        "val_frac_resolved_l2": 0.7422,
+        "val_resolved_l2_acc": 0.8885,
+        "val_hier_acc": 0.9004
+      }
+    },
+    "tm56_3s": {
+      "conditional_t90": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.87,
+          "Mine land": 0.97
+        },
+        "val_oa10": 0.8277,
+        "val_oa8": 0.9116,
+        "val_frac_resolved_l2": 0.797,
+        "val_resolved_l2_acc": 0.8785,
+        "val_hier_acc": 0.895
+      },
+      "conditional_t95": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.98,
+          "Mine land": 0.98
+        },
+        "val_oa10": 0.8277,
+        "val_oa8": 0.9116,
+        "val_frac_resolved_l2": 0.6692,
+        "val_resolved_l2_acc": 0.8845,
+        "val_hier_acc": 0.9057
+      },
+      "marginal_t90": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.7699999999999999,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.8277,
+        "val_oa8": 0.9116,
+        "val_frac_resolved_l2": 0.8009,
+        "val_resolved_l2_acc": 0.8796,
+        "val_hier_acc": 0.8877
+      },
+      "marginal_t95": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.8699999999999999,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.8277,
+        "val_oa8": 0.9116,
+        "val_frac_resolved_l2": 0.7356,
+        "val_resolved_l2_acc": 0.8888,
+        "val_hier_acc": 0.9002
+      }
+    },
+    "v2_dynlocal": {
+      "conditional_t90": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.98,
+          "Mine land": 0.98
+        },
+        "val_oa10": 0.7975,
+        "val_oa8": 0.8982,
+        "val_frac_resolved_l2": 0.7031,
+        "val_resolved_l2_acc": 0.8477,
+        "val_hier_acc": 0.8782
+      },
+      "conditional_t95": {
+        "mode": "conditional",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.98,
+          "Mine land": 0.98
+        },
+        "val_oa10": 0.7975,
+        "val_oa8": 0.8982,
+        "val_frac_resolved_l2": 0.7031,
+        "val_resolved_l2_acc": 0.8477,
+        "val_hier_acc": 0.8782
+      },
+      "marginal_t90": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.9,
+        "taus": {
+          "Forest": 0.94,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.7975,
+        "val_oa8": 0.8982,
+        "val_frac_resolved_l2": 0.6702,
+        "val_resolved_l2_acc": 0.8667,
+        "val_hier_acc": 0.8786
+      },
+      "marginal_t95": {
+        "mode": "marginal",
+        "target_val_l2_acc": 0.95,
+        "taus": {
+          "Forest": 0.96,
+          "Mine land": 0.96
+        },
+        "val_oa10": 0.7975,
+        "val_oa8": 0.8982,
+        "val_frac_resolved_l2": 0.5738,
+        "val_resolved_l2_acc": 0.8586,
+        "val_hier_acc": 0.8863
+      }
+    }
+  }
+}

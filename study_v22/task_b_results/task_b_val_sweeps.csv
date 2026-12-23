@@ -1,0 +1,697 @@
+model,mode,parent,tau,frac_resolved,acc
+V21_ENS_PRIMARY,conditional,Forest,0.5,1.0,0.7862
+V21_ENS_PRIMARY,conditional,Forest,0.51,0.9871,0.7891
+V21_ENS_PRIMARY,conditional,Forest,0.52,0.9769,0.7903
+V21_ENS_PRIMARY,conditional,Forest,0.53,0.9662,0.7938
+V21_ENS_PRIMARY,conditional,Forest,0.54,0.955,0.7973
+V21_ENS_PRIMARY,conditional,Forest,0.55,0.9443,0.8015
+V21_ENS_PRIMARY,conditional,Forest,0.56,0.9364,0.8035
+V21_ENS_PRIMARY,conditional,Forest,0.57,0.9246,0.8071
+V21_ENS_PRIMARY,conditional,Forest,0.58,0.9128,0.8113
+V21_ENS_PRIMARY,conditional,Forest,0.59,0.8993,0.816
+V21_ENS_PRIMARY,conditional,Forest,0.6,0.8886,0.8201
+V21_ENS_PRIMARY,conditional,Forest,0.61,0.8807,0.8236
+V21_ENS_PRIMARY,conditional,Forest,0.62,0.8745,0.8269
+V21_ENS_PRIMARY,conditional,Forest,0.63,0.8689,0.829
+V21_ENS_PRIMARY,conditional,Forest,0.64,0.8588,0.8322
+V21_ENS_PRIMARY,conditional,Forest,0.65,0.8464,0.8371
+V21_ENS_PRIMARY,conditional,Forest,0.66,0.8368,0.8399
+V21_ENS_PRIMARY,conditional,Forest,0.67,0.8306,0.8428
+V21_ENS_PRIMARY,conditional,Forest,0.68,0.8216,0.8466
+V21_ENS_PRIMARY,conditional,Forest,0.69,0.8115,0.8474
+V21_ENS_PRIMARY,conditional,Forest,0.7,0.8019,0.8533
+V21_ENS_PRIMARY,conditional,Forest,0.71,0.7952,0.8563
+V21_ENS_PRIMARY,conditional,Forest,0.72,0.7828,0.8613
+V21_ENS_PRIMARY,conditional,Forest,0.73,0.7732,0.8646
+V21_ENS_PRIMARY,conditional,Forest,0.74,0.7648,0.8668
+V21_ENS_PRIMARY,conditional,Forest,0.75,0.7541,0.8701
+V21_ENS_PRIMARY,conditional,Forest,0.76,0.7479,0.8721
+V21_ENS_PRIMARY,conditional,Forest,0.77,0.7338,0.8811
+V21_ENS_PRIMARY,conditional,Forest,0.78,0.7254,0.8836
+V21_ENS_PRIMARY,conditional,Forest,0.79,0.7158,0.886
+V21_ENS_PRIMARY,conditional,Forest,0.8,0.7062,0.8876
+V21_ENS_PRIMARY,conditional,Forest,0.81,0.6961,0.8917
+V21_ENS_PRIMARY,conditional,Forest,0.82,0.6837,0.8955
+V21_ENS_PRIMARY,conditional,Forest,0.83,0.668,0.8989
+V21_ENS_PRIMARY,conditional,Forest,0.84,0.6556,0.9021
+V21_ENS_PRIMARY,conditional,Forest,0.85,0.6404,0.9042
+V21_ENS_PRIMARY,conditional,Forest,0.86,0.6286,0.9114
+V21_ENS_PRIMARY,conditional,Forest,0.87,0.614,0.912
+V21_ENS_PRIMARY,conditional,Forest,0.88,0.5976,0.9143
+V21_ENS_PRIMARY,conditional,Forest,0.89,0.5864,0.9155
+V21_ENS_PRIMARY,conditional,Forest,0.9,0.5667,0.9206
+V21_ENS_PRIMARY,conditional,Forest,0.91,0.5526,0.9216
+V21_ENS_PRIMARY,conditional,Forest,0.92,0.5324,0.9207
+V21_ENS_PRIMARY,conditional,Forest,0.93,0.5093,0.9293
+V21_ENS_PRIMARY,conditional,Forest,0.94,0.4896,0.9322
+V21_ENS_PRIMARY,conditional,Forest,0.95,0.4671,0.9313
+V21_ENS_PRIMARY,conditional,Forest,0.96,0.4344,0.9313
+V21_ENS_PRIMARY,conditional,Forest,0.97,0.381,0.9409
+V21_ENS_PRIMARY,conditional,Forest,0.98,0.3039,0.9556
+V21_ENS_PRIMARY,conditional,Mine land,0.5,1.0,0.8432
+V21_ENS_PRIMARY,conditional,Mine land,0.51,1.0,0.8432
+V21_ENS_PRIMARY,conditional,Mine land,0.52,0.9929,0.8445
+V21_ENS_PRIMARY,conditional,Mine land,0.53,0.9905,0.8441
+V21_ENS_PRIMARY,conditional,Mine land,0.54,0.9857,0.8458
+V21_ENS_PRIMARY,conditional,Mine land,0.55,0.9834,0.8478
+V21_ENS_PRIMARY,conditional,Mine land,0.56,0.9715,0.8533
+V21_ENS_PRIMARY,conditional,Mine land,0.57,0.9691,0.8554
+V21_ENS_PRIMARY,conditional,Mine land,0.58,0.9667,0.855
+V21_ENS_PRIMARY,conditional,Mine land,0.59,0.9596,0.854
+V21_ENS_PRIMARY,conditional,Mine land,0.6,0.9572,0.8536
+V21_ENS_PRIMARY,conditional,Mine land,0.61,0.9549,0.8557
+V21_ENS_PRIMARY,conditional,Mine land,0.62,0.9406,0.8611
+V21_ENS_PRIMARY,conditional,Mine land,0.63,0.9382,0.8633
+V21_ENS_PRIMARY,conditional,Mine land,0.64,0.9382,0.8633
+V21_ENS_PRIMARY,conditional,Mine land,0.65,0.9335,0.8626
+V21_ENS_PRIMARY,conditional,Mine land,0.66,0.9216,0.8711
+V21_ENS_PRIMARY,conditional,Mine land,0.67,0.9145,0.8727
+V21_ENS_PRIMARY,conditional,Mine land,0.68,0.9002,0.876
+V21_ENS_PRIMARY,conditional,Mine land,0.69,0.8931,0.875
+V21_ENS_PRIMARY,conditional,Mine land,0.7,0.886,0.8767
+V21_ENS_PRIMARY,conditional,Mine land,0.71,0.8741,0.8832
+V21_ENS_PRIMARY,conditional,Mine land,0.72,0.8575,0.8837
+V21_ENS_PRIMARY,conditional,Mine land,0.73,0.8504,0.8883
+V21_ENS_PRIMARY,conditional,Mine land,0.74,0.8409,0.8898
+V21_ENS_PRIMARY,conditional,Mine land,0.75,0.8337,0.8917
+V21_ENS_PRIMARY,conditional,Mine land,0.76,0.8266,0.8937
+V21_ENS_PRIMARY,conditional,Mine land,0.77,0.8171,0.8924
+V21_ENS_PRIMARY,conditional,Mine land,0.78,0.8171,0.8924
+V21_ENS_PRIMARY,conditional,Mine land,0.79,0.8124,0.8918
+V21_ENS_PRIMARY,conditional,Mine land,0.8,0.7933,0.8952
+V21_ENS_PRIMARY,conditional,Mine land,0.81,0.7862,0.8943
+V21_ENS_PRIMARY,conditional,Mine land,0.82,0.7696,0.8951
+V21_ENS_PRIMARY,conditional,Mine land,0.83,0.7482,0.8952
+V21_ENS_PRIMARY,conditional,Mine land,0.84,0.7387,0.8939
+V21_ENS_PRIMARY,conditional,Mine land,0.85,0.7292,0.8925
+V21_ENS_PRIMARY,conditional,Mine land,0.86,0.7221,0.8947
+V21_ENS_PRIMARY,conditional,Mine land,0.87,0.7078,0.896
+V21_ENS_PRIMARY,conditional,Mine land,0.88,0.6888,0.8966
+V21_ENS_PRIMARY,conditional,Mine land,0.89,0.6793,0.8986
+V21_ENS_PRIMARY,conditional,Mine land,0.9,0.6627,0.9032
+V21_ENS_PRIMARY,conditional,Mine land,0.91,0.6461,0.9044
+V21_ENS_PRIMARY,conditional,Mine land,0.92,0.6342,0.9026
+V21_ENS_PRIMARY,conditional,Mine land,0.93,0.6176,0.9
+V21_ENS_PRIMARY,conditional,Mine land,0.94,0.5986,0.9008
+V21_ENS_PRIMARY,conditional,Mine land,0.95,0.5819,0.902
+V21_ENS_PRIMARY,conditional,Mine land,0.96,0.5511,0.9009
+V21_ENS_PRIMARY,conditional,Mine land,0.97,0.5131,0.8981
+V21_ENS_PRIMARY,conditional,Mine land,0.98,0.4347,0.8907
+V21_ENS_PRIMARY,marginal,Forest,0.3,0.9983,0.7869
+V21_ENS_PRIMARY,marginal,Forest,0.31,0.9972,0.7872
+V21_ENS_PRIMARY,marginal,Forest,0.32,0.9972,0.7872
+V21_ENS_PRIMARY,marginal,Forest,0.33,0.9972,0.7872
+V21_ENS_PRIMARY,marginal,Forest,0.34,0.9972,0.7872
+V21_ENS_PRIMARY,marginal,Forest,0.35,0.9955,0.7886
+V21_ENS_PRIMARY,marginal,Forest,0.36,0.9949,0.789
+V21_ENS_PRIMARY,marginal,Forest,0.37,0.9944,0.7889
+V21_ENS_PRIMARY,marginal,Forest,0.38,0.9932,0.7898
+V21_ENS_PRIMARY,marginal,Forest,0.39,0.991,0.791
+V21_ENS_PRIMARY,marginal,Forest,0.4,0.9899,0.7914
+V21_ENS_PRIMARY,marginal,Forest,0.41,0.9876,0.7926
+V21_ENS_PRIMARY,marginal,Forest,0.42,0.9871,0.793
+V21_ENS_PRIMARY,marginal,Forest,0.43,0.9871,0.793
+V21_ENS_PRIMARY,marginal,Forest,0.44,0.9854,0.7944
+V21_ENS_PRIMARY,marginal,Forest,0.45,0.9848,0.7949
+V21_ENS_PRIMARY,marginal,Forest,0.46,0.9826,0.7955
+V21_ENS_PRIMARY,marginal,Forest,0.47,0.9786,0.7976
+V21_ENS_PRIMARY,marginal,Forest,0.48,0.9747,0.7979
+V21_ENS_PRIMARY,marginal,Forest,0.49,0.9651,0.8017
+V21_ENS_PRIMARY,marginal,Forest,0.5,0.9539,0.8035
+V21_ENS_PRIMARY,marginal,Forest,0.51,0.9454,0.8048
+V21_ENS_PRIMARY,marginal,Forest,0.52,0.9336,0.8089
+V21_ENS_PRIMARY,marginal,Forest,0.53,0.9173,0.816
+V21_ENS_PRIMARY,marginal,Forest,0.54,0.9083,0.8172
+V21_ENS_PRIMARY,marginal,Forest,0.55,0.8959,0.8216
+V21_ENS_PRIMARY,marginal,Forest,0.56,0.8863,0.826
+V21_ENS_PRIMARY,marginal,Forest,0.57,0.8728,0.8291
+V21_ENS_PRIMARY,marginal,Forest,0.58,0.8593,0.8356
+V21_ENS_PRIMARY,marginal,Forest,0.59,0.8464,0.8424
+V21_ENS_PRIMARY,marginal,Forest,0.6,0.8374,0.8448
+V21_ENS_PRIMARY,marginal,Forest,0.61,0.8312,0.8477
+V21_ENS_PRIMARY,marginal,Forest,0.62,0.8199,0.8504
+V21_ENS_PRIMARY,marginal,Forest,0.63,0.8092,0.8533
+V21_ENS_PRIMARY,marginal,Forest,0.64,0.7985,0.8555
+V21_ENS_PRIMARY,marginal,Forest,0.65,0.7901,0.859
+V21_ENS_PRIMARY,marginal,Forest,0.66,0.7828,0.8613
+V21_ENS_PRIMARY,marginal,Forest,0.67,0.7698,0.8626
+V21_ENS_PRIMARY,marginal,Forest,0.68,0.758,0.8686
+V21_ENS_PRIMARY,marginal,Forest,0.69,0.7468,0.8757
+V21_ENS_PRIMARY,marginal,Forest,0.7,0.7338,0.8788
+V21_ENS_PRIMARY,marginal,Forest,0.71,0.7214,0.8838
+V21_ENS_PRIMARY,marginal,Forest,0.72,0.7102,0.8899
+V21_ENS_PRIMARY,marginal,Forest,0.73,0.6967,0.8926
+V21_ENS_PRIMARY,marginal,Forest,0.74,0.6866,0.8992
+V21_ENS_PRIMARY,marginal,Forest,0.75,0.677,0.9044
+V21_ENS_PRIMARY,marginal,Forest,0.76,0.6674,0.9064
+V21_ENS_PRIMARY,marginal,Forest,0.77,0.659,0.9095
+V21_ENS_PRIMARY,marginal,Forest,0.78,0.6494,0.9142
+V21_ENS_PRIMARY,marginal,Forest,0.79,0.6359,0.9177
+V21_ENS_PRIMARY,marginal,Forest,0.8,0.6213,0.9239
+V21_ENS_PRIMARY,marginal,Forest,0.81,0.6055,0.9275
+V21_ENS_PRIMARY,marginal,Forest,0.82,0.5886,0.9331
+V21_ENS_PRIMARY,marginal,Forest,0.83,0.5796,0.9359
+V21_ENS_PRIMARY,marginal,Forest,0.84,0.5667,0.9424
+V21_ENS_PRIMARY,marginal,Forest,0.85,0.5481,0.9466
+V21_ENS_PRIMARY,marginal,Forest,0.86,0.5324,0.9471
+V21_ENS_PRIMARY,marginal,Forest,0.87,0.5177,0.9543
+V21_ENS_PRIMARY,marginal,Forest,0.88,0.4952,0.9591
+V21_ENS_PRIMARY,marginal,Forest,0.89,0.4733,0.9643
+V21_ENS_PRIMARY,marginal,Forest,0.9,0.4569,0.9667
+V21_ENS_PRIMARY,marginal,Forest,0.91,0.4333,0.9727
+V21_ENS_PRIMARY,marginal,Forest,0.92,0.4131,0.9728
+V21_ENS_PRIMARY,marginal,Forest,0.93,0.3883,0.9768
+V21_ENS_PRIMARY,marginal,Forest,0.94,0.3573,0.978
+V21_ENS_PRIMARY,marginal,Forest,0.95,0.3118,0.9838
+V21_ENS_PRIMARY,marginal,Forest,0.96,0.256,0.989
+V21_ENS_PRIMARY,marginal,Mine land,0.3,0.9952,0.8449
+V21_ENS_PRIMARY,marginal,Mine land,0.31,0.9952,0.8449
+V21_ENS_PRIMARY,marginal,Mine land,0.32,0.9929,0.8469
+V21_ENS_PRIMARY,marginal,Mine land,0.33,0.9905,0.8489
+V21_ENS_PRIMARY,marginal,Mine land,0.34,0.9857,0.8506
+V21_ENS_PRIMARY,marginal,Mine land,0.35,0.9834,0.8527
+V21_ENS_PRIMARY,marginal,Mine land,0.36,0.981,0.8547
+V21_ENS_PRIMARY,marginal,Mine land,0.37,0.981,0.8547
+V21_ENS_PRIMARY,marginal,Mine land,0.38,0.9786,0.8568
+V21_ENS_PRIMARY,marginal,Mine land,0.39,0.9762,0.8564
+V21_ENS_PRIMARY,marginal,Mine land,0.4,0.9739,0.8561
+V21_ENS_PRIMARY,marginal,Mine land,0.41,0.9739,0.8561
+V21_ENS_PRIMARY,marginal,Mine land,0.42,0.9715,0.8582
+V21_ENS_PRIMARY,marginal,Mine land,0.43,0.9715,0.8582
+V21_ENS_PRIMARY,marginal,Mine land,0.44,0.9667,0.86
+V21_ENS_PRIMARY,marginal,Mine land,0.45,0.9644,0.8621
+V21_ENS_PRIMARY,marginal,Mine land,0.46,0.9644,0.8621
+V21_ENS_PRIMARY,marginal,Mine land,0.47,0.9644,0.8621
+V21_ENS_PRIMARY,marginal,Mine land,0.48,0.962,0.8617
+V21_ENS_PRIMARY,marginal,Mine land,0.49,0.962,0.8617
+V21_ENS_PRIMARY,marginal,Mine land,0.5,0.9525,0.8678
+V21_ENS_PRIMARY,marginal,Mine land,0.51,0.9477,0.8697
+V21_ENS_PRIMARY,marginal,Mine land,0.52,0.9454,0.8693
+V21_ENS_PRIMARY,marginal,Mine land,0.53,0.9311,0.8724
+V21_ENS_PRIMARY,marginal,Mine land,0.54,0.924,0.8715
+V21_ENS_PRIMARY,marginal,Mine land,0.55,0.9121,0.8724
+V21_ENS_PRIMARY,marginal,Mine land,0.56,0.9097,0.8721
+V21_ENS_PRIMARY,marginal,Mine land,0.57,0.9026,0.8737
+V21_ENS_PRIMARY,marginal,Mine land,0.58,0.8955,0.8753
+V21_ENS_PRIMARY,marginal,Mine land,0.59,0.8907,0.8773
+V21_ENS_PRIMARY,marginal,Mine land,0.6,0.8884,0.8797
+V21_ENS_PRIMARY,marginal,Mine land,0.61,0.8884,0.8797
+V21_ENS_PRIMARY,marginal,Mine land,0.62,0.8812,0.8814
+V21_ENS_PRIMARY,marginal,Mine land,0.63,0.8741,0.8804
+V21_ENS_PRIMARY,marginal,Mine land,0.64,0.8622,0.8843
+V21_ENS_PRIMARY,marginal,Mine land,0.65,0.8527,0.883
+V21_ENS_PRIMARY,marginal,Mine land,0.66,0.8432,0.8845
+V21_ENS_PRIMARY,marginal,Mine land,0.67,0.8314,0.8914
+V21_ENS_PRIMARY,marginal,Mine land,0.68,0.8242,0.8963
+V21_ENS_PRIMARY,marginal,Mine land,0.69,0.8124,0.8977
+V21_ENS_PRIMARY,marginal,Mine land,0.7,0.8005,0.8961
+V21_ENS_PRIMARY,marginal,Mine land,0.71,0.791,0.8949
+V21_ENS_PRIMARY,marginal,Mine land,0.72,0.7743,0.8957
+V21_ENS_PRIMARY,marginal,Mine land,0.73,0.7696,0.8951
+V21_ENS_PRIMARY,marginal,Mine land,0.74,0.7601,0.8969
+V21_ENS_PRIMARY,marginal,Mine land,0.75,0.7577,0.8966
+V21_ENS_PRIMARY,marginal,Mine land,0.76,0.7482,0.8952
+V21_ENS_PRIMARY,marginal,Mine land,0.77,0.734,0.8932
+V21_ENS_PRIMARY,marginal,Mine land,0.78,0.7245,0.8951
+V21_ENS_PRIMARY,marginal,Mine land,0.79,0.715,0.8937
+V21_ENS_PRIMARY,marginal,Mine land,0.8,0.696,0.8942
+V21_ENS_PRIMARY,marginal,Mine land,0.81,0.6746,0.8944
+V21_ENS_PRIMARY,marginal,Mine land,0.82,0.6651,0.8929
+V21_ENS_PRIMARY,marginal,Mine land,0.83,0.6603,0.8921
+V21_ENS_PRIMARY,marginal,Mine land,0.84,0.6508,0.8905
+V21_ENS_PRIMARY,marginal,Mine land,0.85,0.6366,0.8918
+V21_ENS_PRIMARY,marginal,Mine land,0.86,0.6105,0.8911
+V21_ENS_PRIMARY,marginal,Mine land,0.87,0.6033,0.8937
+V21_ENS_PRIMARY,marginal,Mine land,0.88,0.5843,0.8984
+V21_ENS_PRIMARY,marginal,Mine land,0.89,0.5511,0.8922
+V21_ENS_PRIMARY,marginal,Mine land,0.9,0.5297,0.8879
+V21_ENS_PRIMARY,marginal,Mine land,0.91,0.5107,0.8837
+V21_ENS_PRIMARY,marginal,Mine land,0.92,0.4869,0.878
+V21_ENS_PRIMARY,marginal,Mine land,0.93,0.4632,0.8718
+V21_ENS_PRIMARY,marginal,Mine land,0.94,0.4252,0.8715
+V21_ENS_PRIMARY,marginal,Mine land,0.95,0.3943,0.8735
+V21_ENS_PRIMARY,marginal,Mine land,0.96,0.342,0.8681
+tm56_3s,conditional,Forest,0.5,1.0,0.7819
+tm56_3s,conditional,Forest,0.51,0.9921,0.7847
+tm56_3s,conditional,Forest,0.52,0.9859,0.7862
+tm56_3s,conditional,Forest,0.53,0.973,0.7897
+tm56_3s,conditional,Forest,0.54,0.9623,0.7938
+tm56_3s,conditional,Forest,0.55,0.9505,0.7972
+tm56_3s,conditional,Forest,0.56,0.9432,0.7998
+tm56_3s,conditional,Forest,0.57,0.9365,0.8007
+tm56_3s,conditional,Forest,0.58,0.9213,0.8066
+tm56_3s,conditional,Forest,0.59,0.9095,0.8109
+tm56_3s,conditional,Forest,0.6,0.8994,0.815
+tm56_3s,conditional,Forest,0.61,0.8865,0.8199
+tm56_3s,conditional,Forest,0.62,0.8786,0.8221
+tm56_3s,conditional,Forest,0.63,0.8718,0.8246
+tm56_3s,conditional,Forest,0.64,0.8645,0.827
+tm56_3s,conditional,Forest,0.65,0.8544,0.8303
+tm56_3s,conditional,Forest,0.66,0.8465,0.832
+tm56_3s,conditional,Forest,0.67,0.8353,0.8351
+tm56_3s,conditional,Forest,0.68,0.8241,0.839
+tm56_3s,conditional,Forest,0.69,0.8123,0.8408
+tm56_3s,conditional,Forest,0.7,0.8044,0.8456
+tm56_3s,conditional,Forest,0.71,0.796,0.8453
+tm56_3s,conditional,Forest,0.72,0.7864,0.8463
+tm56_3s,conditional,Forest,0.73,0.7735,0.8517
+tm56_3s,conditional,Forest,0.74,0.7617,0.8561
+tm56_3s,conditional,Forest,0.75,0.7515,0.8594
+tm56_3s,conditional,Forest,0.76,0.7364,0.8634
+tm56_3s,conditional,Forest,0.77,0.7251,0.8643
+tm56_3s,conditional,Forest,0.78,0.7144,0.8694
+tm56_3s,conditional,Forest,0.79,0.701,0.8725
+tm56_3s,conditional,Forest,0.8,0.688,0.8783
+tm56_3s,conditional,Forest,0.81,0.67,0.8834
+tm56_3s,conditional,Forest,0.82,0.6565,0.8878
+tm56_3s,conditional,Forest,0.83,0.6397,0.8902
+tm56_3s,conditional,Forest,0.84,0.6279,0.8908
+tm56_3s,conditional,Forest,0.85,0.6138,0.8919
+tm56_3s,conditional,Forest,0.86,0.5981,0.8929
+tm56_3s,conditional,Forest,0.87,0.5863,0.9022
+tm56_3s,conditional,Forest,0.88,0.57,0.9043
+tm56_3s,conditional,Forest,0.89,0.5497,0.911
+tm56_3s,conditional,Forest,0.9,0.534,0.9137
+tm56_3s,conditional,Forest,0.91,0.5143,0.9169
+tm56_3s,conditional,Forest,0.92,0.4918,0.9223
+tm56_3s,conditional,Forest,0.93,0.4716,0.9237
+tm56_3s,conditional,Forest,0.94,0.4508,0.9327
+tm56_3s,conditional,Forest,0.95,0.4199,0.9331
+tm56_3s,conditional,Forest,0.96,0.3828,0.9413
+tm56_3s,conditional,Forest,0.97,0.3406,0.9472
+tm56_3s,conditional,Forest,0.98,0.2872,0.9589
+tm56_3s,conditional,Mine land,0.5,1.0,0.827
+tm56_3s,conditional,Mine land,0.51,0.9976,0.829
+tm56_3s,conditional,Mine land,0.52,0.9929,0.8305
+tm56_3s,conditional,Mine land,0.53,0.9905,0.8325
+tm56_3s,conditional,Mine land,0.54,0.9905,0.8325
+tm56_3s,conditional,Mine land,0.55,0.9834,0.8313
+tm56_3s,conditional,Mine land,0.56,0.981,0.8309
+tm56_3s,conditional,Mine land,0.57,0.981,0.8309
+tm56_3s,conditional,Mine land,0.58,0.9739,0.8345
+tm56_3s,conditional,Mine land,0.59,0.9645,0.8354
+tm56_3s,conditional,Mine land,0.6,0.9645,0.8354
+tm56_3s,conditional,Mine land,0.61,0.9621,0.8374
+tm56_3s,conditional,Mine land,0.62,0.9573,0.8391
+tm56_3s,conditional,Mine land,0.63,0.955,0.8412
+tm56_3s,conditional,Mine land,0.64,0.9479,0.8425
+tm56_3s,conditional,Mine land,0.65,0.9455,0.8446
+tm56_3s,conditional,Mine land,0.66,0.9431,0.8467
+tm56_3s,conditional,Mine land,0.67,0.9408,0.8489
+tm56_3s,conditional,Mine land,0.68,0.936,0.8506
+tm56_3s,conditional,Mine land,0.69,0.9265,0.8517
+tm56_3s,conditional,Mine land,0.7,0.9242,0.8513
+tm56_3s,conditional,Mine land,0.71,0.9218,0.8509
+tm56_3s,conditional,Mine land,0.72,0.9194,0.8505
+tm56_3s,conditional,Mine land,0.73,0.9147,0.8497
+tm56_3s,conditional,Mine land,0.74,0.91,0.8516
+tm56_3s,conditional,Mine land,0.75,0.91,0.8516
+tm56_3s,conditional,Mine land,0.76,0.9028,0.8583
+tm56_3s,conditional,Mine land,0.77,0.8981,0.8602
+tm56_3s,conditional,Mine land,0.78,0.8957,0.8598
+tm56_3s,conditional,Mine land,0.79,0.891,0.8617
+tm56_3s,conditional,Mine land,0.8,0.8791,0.8652
+tm56_3s,conditional,Mine land,0.81,0.8768,0.8649
+tm56_3s,conditional,Mine land,0.82,0.8649,0.8658
+tm56_3s,conditional,Mine land,0.83,0.8602,0.8678
+tm56_3s,conditional,Mine land,0.84,0.8483,0.8743
+tm56_3s,conditional,Mine land,0.85,0.8412,0.8761
+tm56_3s,conditional,Mine land,0.86,0.8341,0.8778
+tm56_3s,conditional,Mine land,0.87,0.827,0.8768
+tm56_3s,conditional,Mine land,0.88,0.8128,0.8776
+tm56_3s,conditional,Mine land,0.89,0.8033,0.8791
+tm56_3s,conditional,Mine land,0.9,0.7986,0.8813
+tm56_3s,conditional,Mine land,0.91,0.7915,0.8832
+tm56_3s,conditional,Mine land,0.92,0.7773,0.8811
+tm56_3s,conditional,Mine land,0.93,0.7583,0.8812
+tm56_3s,conditional,Mine land,0.94,0.7275,0.8893
+tm56_3s,conditional,Mine land,0.95,0.6991,0.8949
+tm56_3s,conditional,Mine land,0.96,0.6659,0.8968
+tm56_3s,conditional,Mine land,0.97,0.628,0.9019
+tm56_3s,conditional,Mine land,0.98,0.5569,0.9149
+tm56_3s,marginal,Forest,0.3,0.9978,0.7825
+tm56_3s,marginal,Forest,0.31,0.9978,0.7825
+tm56_3s,marginal,Forest,0.32,0.9972,0.783
+tm56_3s,marginal,Forest,0.33,0.9972,0.783
+tm56_3s,marginal,Forest,0.34,0.9955,0.7837
+tm56_3s,marginal,Forest,0.35,0.9944,0.7846
+tm56_3s,marginal,Forest,0.36,0.9933,0.7849
+tm56_3s,marginal,Forest,0.37,0.9927,0.7854
+tm56_3s,marginal,Forest,0.38,0.9899,0.7865
+tm56_3s,marginal,Forest,0.39,0.9893,0.7869
+tm56_3s,marginal,Forest,0.4,0.9888,0.7874
+tm56_3s,marginal,Forest,0.41,0.9882,0.7878
+tm56_3s,marginal,Forest,0.42,0.9859,0.7891
+tm56_3s,marginal,Forest,0.43,0.9854,0.7895
+tm56_3s,marginal,Forest,0.44,0.9843,0.7893
+tm56_3s,marginal,Forest,0.45,0.9826,0.79
+tm56_3s,marginal,Forest,0.46,0.982,0.7899
+tm56_3s,marginal,Forest,0.47,0.9798,0.7917
+tm56_3s,marginal,Forest,0.48,0.9747,0.7935
+tm56_3s,marginal,Forest,0.49,0.9668,0.7977
+tm56_3s,marginal,Forest,0.5,0.9562,0.8001
+tm56_3s,marginal,Forest,0.51,0.9404,0.8057
+tm56_3s,marginal,Forest,0.52,0.9292,0.8088
+tm56_3s,marginal,Forest,0.53,0.9151,0.8151
+tm56_3s,marginal,Forest,0.54,0.9061,0.8182
+tm56_3s,marginal,Forest,0.55,0.8949,0.821
+tm56_3s,marginal,Forest,0.56,0.878,0.8252
+tm56_3s,marginal,Forest,0.57,0.8617,0.833
+tm56_3s,marginal,Forest,0.58,0.8516,0.8356
+tm56_3s,marginal,Forest,0.59,0.842,0.8385
+tm56_3s,marginal,Forest,0.6,0.8336,0.8415
+tm56_3s,marginal,Forest,0.61,0.8252,0.8433
+tm56_3s,marginal,Forest,0.62,0.8168,0.8479
+tm56_3s,marginal,Forest,0.63,0.8061,0.8515
+tm56_3s,marginal,Forest,0.64,0.7915,0.8572
+tm56_3s,marginal,Forest,0.65,0.7836,0.8608
+tm56_3s,marginal,Forest,0.66,0.7707,0.8651
+tm56_3s,marginal,Forest,0.67,0.756,0.8691
+tm56_3s,marginal,Forest,0.68,0.7431,0.8729
+tm56_3s,marginal,Forest,0.69,0.7307,0.8762
+tm56_3s,marginal,Forest,0.7,0.7189,0.8796
+tm56_3s,marginal,Forest,0.71,0.7099,0.8852
+tm56_3s,marginal,Forest,0.72,0.6993,0.8867
+tm56_3s,marginal,Forest,0.73,0.6824,0.8888
+tm56_3s,marginal,Forest,0.74,0.6672,0.8913
+tm56_3s,marginal,Forest,0.75,0.6577,0.8915
+tm56_3s,marginal,Forest,0.76,0.6447,0.8971
+tm56_3s,marginal,Forest,0.77,0.6268,0.9058
+tm56_3s,marginal,Forest,0.78,0.6076,0.9121
+tm56_3s,marginal,Forest,0.79,0.5919,0.9183
+tm56_3s,marginal,Forest,0.8,0.5818,0.9217
+tm56_3s,marginal,Forest,0.81,0.5683,0.9228
+tm56_3s,marginal,Forest,0.82,0.552,0.9236
+tm56_3s,marginal,Forest,0.83,0.5396,0.9281
+tm56_3s,marginal,Forest,0.84,0.5188,0.935
+tm56_3s,marginal,Forest,0.85,0.498,0.9436
+tm56_3s,marginal,Forest,0.86,0.4812,0.9498
+tm56_3s,marginal,Forest,0.87,0.4654,0.9505
+tm56_3s,marginal,Forest,0.88,0.4435,0.9569
+tm56_3s,marginal,Forest,0.89,0.4221,0.9601
+tm56_3s,marginal,Forest,0.9,0.4002,0.9649
+tm56_3s,marginal,Forest,0.91,0.3704,0.9727
+tm56_3s,marginal,Forest,0.92,0.3373,0.9783
+tm56_3s,marginal,Forest,0.93,0.3019,0.9814
+tm56_3s,marginal,Forest,0.94,0.2591,0.987
+tm56_3s,marginal,Forest,0.95,0.1894,0.9852
+tm56_3s,marginal,Forest,0.96,0.0787,0.9857
+tm56_3s,marginal,Mine land,0.3,0.9976,0.829
+tm56_3s,marginal,Mine land,0.31,0.9953,0.8286
+tm56_3s,marginal,Mine land,0.32,0.9929,0.8305
+tm56_3s,marginal,Mine land,0.33,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.34,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.35,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.36,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.37,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.38,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.39,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.4,0.9905,0.8325
+tm56_3s,marginal,Mine land,0.41,0.9882,0.8321
+tm56_3s,marginal,Mine land,0.42,0.9882,0.8321
+tm56_3s,marginal,Mine land,0.43,0.9882,0.8321
+tm56_3s,marginal,Mine land,0.44,0.9882,0.8321
+tm56_3s,marginal,Mine land,0.45,0.9858,0.8317
+tm56_3s,marginal,Mine land,0.46,0.9858,0.8317
+tm56_3s,marginal,Mine land,0.47,0.9834,0.8337
+tm56_3s,marginal,Mine land,0.48,0.9763,0.8374
+tm56_3s,marginal,Mine land,0.49,0.9739,0.8394
+tm56_3s,marginal,Mine land,0.5,0.9692,0.8411
+tm56_3s,marginal,Mine land,0.51,0.9645,0.8428
+tm56_3s,marginal,Mine land,0.52,0.9621,0.8448
+tm56_3s,marginal,Mine land,0.53,0.9597,0.8444
+tm56_3s,marginal,Mine land,0.54,0.9573,0.8465
+tm56_3s,marginal,Mine land,0.55,0.9526,0.8458
+tm56_3s,marginal,Mine land,0.56,0.9479,0.8475
+tm56_3s,marginal,Mine land,0.57,0.9431,0.8492
+tm56_3s,marginal,Mine land,0.58,0.936,0.8506
+tm56_3s,marginal,Mine land,0.59,0.9313,0.8524
+tm56_3s,marginal,Mine land,0.6,0.9218,0.8535
+tm56_3s,marginal,Mine land,0.61,0.91,0.8568
+tm56_3s,marginal,Mine land,0.62,0.9028,0.8556
+tm56_3s,marginal,Mine land,0.63,0.8957,0.8624
+tm56_3s,marginal,Mine land,0.64,0.8934,0.8647
+tm56_3s,marginal,Mine land,0.65,0.8863,0.869
+tm56_3s,marginal,Mine land,0.66,0.8791,0.8706
+tm56_3s,marginal,Mine land,0.67,0.872,0.8723
+tm56_3s,marginal,Mine land,0.68,0.872,0.8723
+tm56_3s,marginal,Mine land,0.69,0.8697,0.8747
+tm56_3s,marginal,Mine land,0.7,0.8602,0.876
+tm56_3s,marginal,Mine land,0.71,0.8578,0.8785
+tm56_3s,marginal,Mine land,0.72,0.8531,0.8806
+tm56_3s,marginal,Mine land,0.73,0.8531,0.8806
+tm56_3s,marginal,Mine land,0.74,0.8483,0.8799
+tm56_3s,marginal,Mine land,0.75,0.8436,0.8792
+tm56_3s,marginal,Mine land,0.76,0.8294,0.8829
+tm56_3s,marginal,Mine land,0.77,0.827,0.8825
+tm56_3s,marginal,Mine land,0.78,0.8223,0.8847
+tm56_3s,marginal,Mine land,0.79,0.8175,0.8841
+tm56_3s,marginal,Mine land,0.8,0.8081,0.8886
+tm56_3s,marginal,Mine land,0.81,0.7962,0.8929
+tm56_3s,marginal,Mine land,0.82,0.7891,0.8949
+tm56_3s,marginal,Mine land,0.83,0.782,0.8939
+tm56_3s,marginal,Mine land,0.84,0.7678,0.8951
+tm56_3s,marginal,Mine land,0.85,0.7607,0.8941
+tm56_3s,marginal,Mine land,0.86,0.7536,0.8931
+tm56_3s,marginal,Mine land,0.87,0.7346,0.8935
+tm56_3s,marginal,Mine land,0.88,0.7251,0.8922
+tm56_3s,marginal,Mine land,0.89,0.7062,0.8893
+tm56_3s,marginal,Mine land,0.9,0.6872,0.8897
+tm56_3s,marginal,Mine land,0.91,0.673,0.8908
+tm56_3s,marginal,Mine land,0.92,0.6445,0.8897
+tm56_3s,marginal,Mine land,0.93,0.6066,0.8906
+tm56_3s,marginal,Mine land,0.94,0.5806,0.8939
+tm56_3s,marginal,Mine land,0.95,0.5332,0.8978
+tm56_3s,marginal,Mine land,0.96,0.4976,0.9048
+v2_dynlocal,conditional,Forest,0.5,1.0,0.744
+v2_dynlocal,conditional,Forest,0.51,0.995,0.7455
+v2_dynlocal,conditional,Forest,0.52,0.9895,0.7475
+v2_dynlocal,conditional,Forest,0.53,0.9828,0.748
+v2_dynlocal,conditional,Forest,0.54,0.9756,0.7496
+v2_dynlocal,conditional,Forest,0.55,0.9712,0.7496
+v2_dynlocal,conditional,Forest,0.56,0.9662,0.7517
+v2_dynlocal,conditional,Forest,0.57,0.9568,0.7574
+v2_dynlocal,conditional,Forest,0.58,0.954,0.7578
+v2_dynlocal,conditional,Forest,0.59,0.9501,0.7592
+v2_dynlocal,conditional,Forest,0.6,0.9424,0.7596
+v2_dynlocal,conditional,Forest,0.61,0.9302,0.7624
+v2_dynlocal,conditional,Forest,0.62,0.9235,0.7648
+v2_dynlocal,conditional,Forest,0.63,0.918,0.7652
+v2_dynlocal,conditional,Forest,0.64,0.9069,0.7673
+v2_dynlocal,conditional,Forest,0.65,0.8981,0.7693
+v2_dynlocal,conditional,Forest,0.66,0.8909,0.7711
+v2_dynlocal,conditional,Forest,0.67,0.8859,0.7724
+v2_dynlocal,conditional,Forest,0.68,0.8803,0.7747
+v2_dynlocal,conditional,Forest,0.69,0.8748,0.7758
+v2_dynlocal,conditional,Forest,0.7,0.8665,0.7769
+v2_dynlocal,conditional,Forest,0.71,0.8587,0.78
+v2_dynlocal,conditional,Forest,0.72,0.851,0.7799
+v2_dynlocal,conditional,Forest,0.73,0.8404,0.7818
+v2_dynlocal,conditional,Forest,0.74,0.8316,0.7828
+v2_dynlocal,conditional,Forest,0.75,0.8244,0.7863
+v2_dynlocal,conditional,Forest,0.76,0.8177,0.7873
+v2_dynlocal,conditional,Forest,0.77,0.8111,0.7883
+v2_dynlocal,conditional,Forest,0.78,0.8,0.7895
+v2_dynlocal,conditional,Forest,0.79,0.7917,0.7915
+v2_dynlocal,conditional,Forest,0.8,0.7806,0.7921
+v2_dynlocal,conditional,Forest,0.81,0.7701,0.7935
+v2_dynlocal,conditional,Forest,0.82,0.7568,0.7958
+v2_dynlocal,conditional,Forest,0.83,0.7485,0.7972
+v2_dynlocal,conditional,Forest,0.84,0.7346,0.8002
+v2_dynlocal,conditional,Forest,0.85,0.7247,0.8005
+v2_dynlocal,conditional,Forest,0.86,0.7119,0.8016
+v2_dynlocal,conditional,Forest,0.87,0.6953,0.8024
+v2_dynlocal,conditional,Forest,0.88,0.6809,0.8039
+v2_dynlocal,conditional,Forest,0.89,0.6654,0.8068
+v2_dynlocal,conditional,Forest,0.9,0.6499,0.8099
+v2_dynlocal,conditional,Forest,0.91,0.631,0.8112
+v2_dynlocal,conditional,Forest,0.92,0.6089,0.8126
+v2_dynlocal,conditional,Forest,0.93,0.5856,0.8155
+v2_dynlocal,conditional,Forest,0.94,0.5601,0.82
+v2_dynlocal,conditional,Forest,0.95,0.5335,0.8276
+v2_dynlocal,conditional,Forest,0.96,0.4953,0.8367
+v2_dynlocal,conditional,Forest,0.97,0.4488,0.8395
+v2_dynlocal,conditional,Forest,0.98,0.3823,0.8449
+v2_dynlocal,conditional,Mine land,0.5,1.0,0.7065
+v2_dynlocal,conditional,Mine land,0.51,0.9935,0.7068
+v2_dynlocal,conditional,Mine land,0.52,0.9891,0.7077
+v2_dynlocal,conditional,Mine land,0.53,0.9891,0.7077
+v2_dynlocal,conditional,Mine land,0.54,0.9848,0.7064
+v2_dynlocal,conditional,Mine land,0.55,0.9804,0.7095
+v2_dynlocal,conditional,Mine land,0.56,0.9761,0.7127
+v2_dynlocal,conditional,Mine land,0.57,0.9717,0.7114
+v2_dynlocal,conditional,Mine land,0.58,0.9674,0.7146
+v2_dynlocal,conditional,Mine land,0.59,0.9587,0.7188
+v2_dynlocal,conditional,Mine land,0.6,0.9587,0.7188
+v2_dynlocal,conditional,Mine land,0.61,0.9587,0.7188
+v2_dynlocal,conditional,Mine land,0.62,0.9565,0.7205
+v2_dynlocal,conditional,Mine land,0.63,0.9522,0.7215
+v2_dynlocal,conditional,Mine land,0.64,0.9478,0.7225
+v2_dynlocal,conditional,Mine land,0.65,0.9478,0.7225
+v2_dynlocal,conditional,Mine land,0.66,0.9478,0.7225
+v2_dynlocal,conditional,Mine land,0.67,0.9478,0.7225
+v2_dynlocal,conditional,Mine land,0.68,0.9435,0.7235
+v2_dynlocal,conditional,Mine land,0.69,0.9413,0.7252
+v2_dynlocal,conditional,Mine land,0.7,0.937,0.7262
+v2_dynlocal,conditional,Mine land,0.71,0.9326,0.7296
+v2_dynlocal,conditional,Mine land,0.72,0.9261,0.73
+v2_dynlocal,conditional,Mine land,0.73,0.9239,0.7294
+v2_dynlocal,conditional,Mine land,0.74,0.9239,0.7294
+v2_dynlocal,conditional,Mine land,0.75,0.9174,0.7346
+v2_dynlocal,conditional,Mine land,0.76,0.913,0.7333
+v2_dynlocal,conditional,Mine land,0.77,0.9109,0.7327
+v2_dynlocal,conditional,Mine land,0.78,0.9065,0.7362
+v2_dynlocal,conditional,Mine land,0.79,0.9,0.7343
+v2_dynlocal,conditional,Mine land,0.8,0.8891,0.7335
+v2_dynlocal,conditional,Mine land,0.81,0.8783,0.7351
+v2_dynlocal,conditional,Mine land,0.82,0.8717,0.7332
+v2_dynlocal,conditional,Mine land,0.83,0.8696,0.735
+v2_dynlocal,conditional,Mine land,0.84,0.863,0.7355
+v2_dynlocal,conditional,Mine land,0.85,0.8587,0.7392
+v2_dynlocal,conditional,Mine land,0.86,0.8565,0.7411
+v2_dynlocal,conditional,Mine land,0.87,0.8543,0.7405
+v2_dynlocal,conditional,Mine land,0.88,0.8413,0.739
+v2_dynlocal,conditional,Mine land,0.89,0.837,0.7403
+v2_dynlocal,conditional,Mine land,0.9,0.8283,0.7428
+v2_dynlocal,conditional,Mine land,0.91,0.8152,0.744
+v2_dynlocal,conditional,Mine land,0.92,0.8022,0.7425
+v2_dynlocal,conditional,Mine land,0.93,0.7848,0.7424
+v2_dynlocal,conditional,Mine land,0.94,0.7522,0.7514
+v2_dynlocal,conditional,Mine land,0.95,0.7261,0.7575
+v2_dynlocal,conditional,Mine land,0.96,0.6913,0.7642
+v2_dynlocal,conditional,Mine land,0.97,0.6391,0.7483
+v2_dynlocal,conditional,Mine land,0.98,0.5848,0.7398
+v2_dynlocal,marginal,Forest,0.3,1.0,0.744
+v2_dynlocal,marginal,Forest,0.31,1.0,0.744
+v2_dynlocal,marginal,Forest,0.32,1.0,0.744
+v2_dynlocal,marginal,Forest,0.33,0.9989,0.7443
+v2_dynlocal,marginal,Forest,0.34,0.9989,0.7443
+v2_dynlocal,marginal,Forest,0.35,0.9989,0.7443
+v2_dynlocal,marginal,Forest,0.36,0.9978,0.7446
+v2_dynlocal,marginal,Forest,0.37,0.9967,0.7449
+v2_dynlocal,marginal,Forest,0.38,0.9961,0.7453
+v2_dynlocal,marginal,Forest,0.39,0.9956,0.7451
+v2_dynlocal,marginal,Forest,0.4,0.995,0.7455
+v2_dynlocal,marginal,Forest,0.41,0.995,0.7455
+v2_dynlocal,marginal,Forest,0.42,0.9928,0.7472
+v2_dynlocal,marginal,Forest,0.43,0.9906,0.7478
+v2_dynlocal,marginal,Forest,0.44,0.9889,0.7479
+v2_dynlocal,marginal,Forest,0.45,0.9884,0.7478
+v2_dynlocal,marginal,Forest,0.46,0.9867,0.7479
+v2_dynlocal,marginal,Forest,0.47,0.985,0.748
+v2_dynlocal,marginal,Forest,0.48,0.9812,0.7499
+v2_dynlocal,marginal,Forest,0.49,0.9729,0.7523
+v2_dynlocal,marginal,Forest,0.5,0.9679,0.7533
+v2_dynlocal,marginal,Forest,0.51,0.9562,0.7555
+v2_dynlocal,marginal,Forest,0.52,0.9479,0.758
+v2_dynlocal,marginal,Forest,0.53,0.9424,0.7607
+v2_dynlocal,marginal,Forest,0.54,0.9341,0.7639
+v2_dynlocal,marginal,Forest,0.55,0.9241,0.7686
+v2_dynlocal,marginal,Forest,0.56,0.9169,0.771
+v2_dynlocal,marginal,Forest,0.57,0.9042,0.7721
+v2_dynlocal,marginal,Forest,0.58,0.8903,0.7747
+v2_dynlocal,marginal,Forest,0.59,0.882,0.7795
+v2_dynlocal,marginal,Forest,0.6,0.8759,0.7805
+v2_dynlocal,marginal,Forest,0.61,0.8654,0.7823
+v2_dynlocal,marginal,Forest,0.62,0.8532,0.7857
+v2_dynlocal,marginal,Forest,0.63,0.8443,0.7887
+v2_dynlocal,marginal,Forest,0.64,0.8349,0.7936
+v2_dynlocal,marginal,Forest,0.65,0.8277,0.7945
+v2_dynlocal,marginal,Forest,0.66,0.8205,0.7954
+v2_dynlocal,marginal,Forest,0.67,0.8116,0.7986
+v2_dynlocal,marginal,Forest,0.68,0.8039,0.7988
+v2_dynlocal,marginal,Forest,0.69,0.7917,0.7999
+v2_dynlocal,marginal,Forest,0.7,0.7817,0.8044
+v2_dynlocal,marginal,Forest,0.71,0.774,0.8046
+v2_dynlocal,marginal,Forest,0.72,0.7668,0.8085
+v2_dynlocal,marginal,Forest,0.73,0.7535,0.811
+v2_dynlocal,marginal,Forest,0.74,0.7435,0.8152
+v2_dynlocal,marginal,Forest,0.75,0.7302,0.8156
+v2_dynlocal,marginal,Forest,0.76,0.7197,0.8168
+v2_dynlocal,marginal,Forest,0.77,0.7091,0.8187
+v2_dynlocal,marginal,Forest,0.78,0.6947,0.8222
+v2_dynlocal,marginal,Forest,0.79,0.6765,0.8288
+v2_dynlocal,marginal,Forest,0.8,0.662,0.8335
+v2_dynlocal,marginal,Forest,0.81,0.651,0.8349
+v2_dynlocal,marginal,Forest,0.82,0.6371,0.8391
+v2_dynlocal,marginal,Forest,0.83,0.6233,0.8409
+v2_dynlocal,marginal,Forest,0.84,0.605,0.8443
+v2_dynlocal,marginal,Forest,0.85,0.5861,0.8478
+v2_dynlocal,marginal,Forest,0.86,0.5673,0.8486
+v2_dynlocal,marginal,Forest,0.87,0.5463,0.8499
+v2_dynlocal,marginal,Forest,0.88,0.5235,0.855
+v2_dynlocal,marginal,Forest,0.89,0.503,0.8601
+v2_dynlocal,marginal,Forest,0.9,0.4803,0.8674
+v2_dynlocal,marginal,Forest,0.91,0.451,0.8698
+v2_dynlocal,marginal,Forest,0.92,0.4211,0.8789
+v2_dynlocal,marginal,Forest,0.93,0.3756,0.8879
+v2_dynlocal,marginal,Forest,0.94,0.328,0.902
+v2_dynlocal,marginal,Forest,0.95,0.2499,0.9091
+v2_dynlocal,marginal,Forest,0.96,0.0931,0.869
+v2_dynlocal,marginal,Mine land,0.3,0.9978,0.7081
+v2_dynlocal,marginal,Mine land,0.31,0.9978,0.7081
+v2_dynlocal,marginal,Mine land,0.32,0.9978,0.7081
+v2_dynlocal,marginal,Mine land,0.33,0.9957,0.7096
+v2_dynlocal,marginal,Mine land,0.34,0.9957,0.7096
+v2_dynlocal,marginal,Mine land,0.35,0.9913,0.7105
+v2_dynlocal,marginal,Mine land,0.36,0.987,0.7115
+v2_dynlocal,marginal,Mine land,0.37,0.9848,0.713
+v2_dynlocal,marginal,Mine land,0.38,0.9848,0.713
+v2_dynlocal,marginal,Mine land,0.39,0.9848,0.713
+v2_dynlocal,marginal,Mine land,0.4,0.9783,0.7156
+v2_dynlocal,marginal,Mine land,0.41,0.9761,0.7149
+v2_dynlocal,marginal,Mine land,0.42,0.9739,0.7165
+v2_dynlocal,marginal,Mine land,0.43,0.9717,0.7159
+v2_dynlocal,marginal,Mine land,0.44,0.9696,0.7175
+v2_dynlocal,marginal,Mine land,0.45,0.9652,0.7185
+v2_dynlocal,marginal,Mine land,0.46,0.963,0.7178
+v2_dynlocal,marginal,Mine land,0.47,0.9609,0.7172
+v2_dynlocal,marginal,Mine land,0.48,0.9609,0.7172
+v2_dynlocal,marginal,Mine land,0.49,0.9543,0.7221
+v2_dynlocal,marginal,Mine land,0.5,0.9457,0.7241
+v2_dynlocal,marginal,Mine land,0.51,0.937,0.7262
+v2_dynlocal,marginal,Mine land,0.52,0.9348,0.7256
+v2_dynlocal,marginal,Mine land,0.53,0.9239,0.7271
+v2_dynlocal,marginal,Mine land,0.54,0.9152,0.7292
+v2_dynlocal,marginal,Mine land,0.55,0.9065,0.7362
+v2_dynlocal,marginal,Mine land,0.56,0.9022,0.7349
+v2_dynlocal,marginal,Mine land,0.57,0.9,0.7367
+v2_dynlocal,marginal,Mine land,0.58,0.8913,0.739
+v2_dynlocal,marginal,Mine land,0.59,0.887,0.7402
+v2_dynlocal,marginal,Mine land,0.6,0.8826,0.7438
+v2_dynlocal,marginal,Mine land,0.61,0.8783,0.745
+v2_dynlocal,marginal,Mine land,0.62,0.8761,0.7444
+v2_dynlocal,marginal,Mine land,0.63,0.863,0.7456
+v2_dynlocal,marginal,Mine land,0.64,0.863,0.7456
+v2_dynlocal,marginal,Mine land,0.65,0.8609,0.7475
+v2_dynlocal,marginal,Mine land,0.66,0.8587,0.7494
+v2_dynlocal,marginal,Mine land,0.67,0.8565,0.7487
+v2_dynlocal,marginal,Mine land,0.68,0.8522,0.7474
+v2_dynlocal,marginal,Mine land,0.69,0.8478,0.7462
+v2_dynlocal,marginal,Mine land,0.7,0.8413,0.7468
+v2_dynlocal,marginal,Mine land,0.71,0.8326,0.7493
+v2_dynlocal,marginal,Mine land,0.72,0.8304,0.7487
+v2_dynlocal,marginal,Mine land,0.73,0.8261,0.75
+v2_dynlocal,marginal,Mine land,0.74,0.813,0.754
+v2_dynlocal,marginal,Mine land,0.75,0.8022,0.7561
+v2_dynlocal,marginal,Mine land,0.76,0.7957,0.7568
+v2_dynlocal,marginal,Mine land,0.77,0.7935,0.7562
+v2_dynlocal,marginal,Mine land,0.78,0.7826,0.7611
+v2_dynlocal,marginal,Mine land,0.79,0.7696,0.7571
+v2_dynlocal,marginal,Mine land,0.8,0.763,0.7607
+v2_dynlocal,marginal,Mine land,0.81,0.7543,0.7579
+v2_dynlocal,marginal,Mine land,0.82,0.7435,0.7602
+v2_dynlocal,marginal,Mine land,0.83,0.7304,0.7679
+v2_dynlocal,marginal,Mine land,0.84,0.7283,0.7701
+v2_dynlocal,marginal,Mine land,0.85,0.7239,0.7718
+v2_dynlocal,marginal,Mine land,0.86,0.7152,0.772
+v2_dynlocal,marginal,Mine land,0.87,0.7,0.7733
+v2_dynlocal,marginal,Mine land,0.88,0.687,0.7753
+v2_dynlocal,marginal,Mine land,0.89,0.6761,0.7814
+v2_dynlocal,marginal,Mine land,0.9,0.6652,0.7843
+v2_dynlocal,marginal,Mine land,0.91,0.65,0.7826
+v2_dynlocal,marginal,Mine land,0.92,0.6391,0.7857
+v2_dynlocal,marginal,Mine land,0.93,0.6043,0.7986
+v2_dynlocal,marginal,Mine land,0.94,0.5826,0.8022
+v2_dynlocal,marginal,Mine land,0.95,0.5348,0.813
+v2_dynlocal,marginal,Mine land,0.96,0.4826,0.8108
