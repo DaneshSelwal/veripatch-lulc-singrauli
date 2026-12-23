@@ -3,7 +3,7 @@ set -eu
 cd "$(dirname "$0")"
 
 if [ $# -lt 2 ]; then
-  echo "Usage: bash launch_v21.sh {extra-terrain|extra-stac|ms-models-33|ms-models-39|gbdt-33|b1-conv56|b2-dynvit56|b3-gbdt56|b4-terramind56} {status|logs|files|launch}" >&2
+  echo "Usage: bash launch_v21.sh {extra-terrain|extra-stac|ms-models-33|ms-models-39|gbdt-33|b1-conv56|b2-dynvit56|b3-gbdt56|b4-terramind56|c1-tm56-3s|c2-prithvi56|c3-full163} {status|logs|files|launch}" >&2
   exit 2
 fi
 
@@ -35,6 +35,15 @@ case "$JOB" in
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
   b4-terramind56)
     owner=daneshjangra; profile=jangra; script=train_b4_terramind56.py; title="Singrauli V21 B4 TerraMind56"; gpu=true; internet=true; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  c1-tm56-3s)
+    owner=daneshjangra; profile=jangra; script=train_c1_terramind56_3s.py; title="Singrauli V21 C1 TM56 3S"; gpu=true; internet=true; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  c2-prithvi56)
+    owner=daneshselwal; profile=selwal; script=train_c2_prithvi56.py; title="Singrauli V21 C2 Prithvi56"; gpu=true; internet=true; bundle_f56=true
+    ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
+  c3-full163)
+    owner=sujalml; profile=sujal; script=train_c3_full163_3s.py; title="Singrauli V21 C3 Full163 3S"; gpu=true; internet=false; bundle_f56=true
     ksources='"daneshselwal/singrauli-v21-extra-terrain","daneshjangra/singrauli-v21-extra-stac"';;
   *)
     echo "Unknown job: $JOB" >&2; exit 2;;
