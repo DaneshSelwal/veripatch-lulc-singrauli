@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "synthetic_test": true,
+  "real_task_c_data_touched": false,
+  "n_sites": 10,
+  "max_seasons": 1,
+  "elapsed_sec": 797.1,
+  "shapes": {
+    "terrain6": [
+      10,
+      21,
+      21,
+      6
+    ],
+    "rededge": [
+      10,
+      21,
+      21,
+      3
+    ],
+    "radar": [
+      10,
+      21,
+      21,
+      4
+    ]
+  },
+  "ranges": {
+    "DEM_elev": [
+      323.13,
+      486.21
+    ],
+    "DEM_slope": [
+      0.36,
+      45.42
+    ],
+    "rededge": [
+      0.1528,
+      0.5383
+    ],
+    "radar_first_season_VV_dB": [
+      -12.44,
+      0.57
+    ]
+  },
+  "site_prefill_nan_audit": {
+    "s2": {
+      "pm_B06": [],
+      "pm_B07": [],
+      "pm_B8A": []
+    },
+    "s1": {
+      "pm_VV": [],
+      "pm_VH": []
+    }
+  },
+  "mock_base33_phys21_parity": "PASS"
+}
