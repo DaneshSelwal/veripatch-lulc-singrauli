@@ -28,6 +28,9 @@ case "$JOB" in
   task-c-sample-chips)
     owner=daneshselwal; profile=selwal; script=task_c_sample_chips.py; title="Singrauli V22 C Sample Chips"; gpu=false; internet=true; bundle_common=true; bundle_f56=false; slug_override="singrauli-v22-c-sample-chips"
     ksources='';;
+  task-c-fast)
+    owner=daneshjangra; profile=jangra; script=task_c_fast_chips.py; title="Singrauli V22 C Fast Chips"; gpu=false; internet=true; bundle_common=true; bundle_f56=false; slug_override="singrauli-v22-c-fast-chips"
+    ksources='';;
   *)
     echo "Unknown job: $JOB" >&2; exit 2;;
 esac
