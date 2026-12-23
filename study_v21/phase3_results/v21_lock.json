@@ -1,0 +1,180 @@
+{
+  "status": "LOCKED_BEFORE_TEST_AND_BLIND_EVALUATION",
+  "split_fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+  "selection_rule": "Lowest 9-fold whole-block CV NLL across the 27 validation blocks (no test/blind access).",
+  "per_model_temperatures": {
+    "tm56_3s": 1.009881,
+    "tm_large56": 1.062942,
+    "prithvi56": 1.053612,
+    "conv56_3s": 1.076692,
+    "dynlocal56_3s": 0.96014,
+    "centerconv39_3s": 0.987573,
+    "stvit39_3s": 1.040251,
+    "conv56_abl": 0.995345,
+    "stvit56_cv3": 0.970769,
+    "tm56_b4": 1.114064,
+    "centerconv39_1s": 1.102616,
+    "stvit39_1s": 1.174912,
+    "xgb56": 1.087438,
+    "lgbm56": 1.103869,
+    "catboost56": 1.028436
+  },
+  "primary_ensemble": {
+    "strategy": "TOP5_EQ_LOGIT",
+    "mode": "equal_logit",
+    "candidates": [
+      "tm56_3s",
+      "prithvi56",
+      "dynlocal56_3s",
+      "tm_large56",
+      "catboost56"
+    ],
+    "weights": {
+      "tm56_3s": 0.2,
+      "prithvi56": 0.2,
+      "dynlocal56_3s": 0.2,
+      "tm_large56": 0.2,
+      "catboost56": 0.2
+    },
+    "class_bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ensemble_temperature": 0.985598,
+    "val_blockcv_oa": 0.8311,
+    "val_blockcv_f1": 0.8213,
+    "val_blockcv_nll": 0.4622,
+    "oof_per_class_f1": {
+      "Water": 0.9191,
+      "Dense forest": 0.8581,
+      "Open forest/Scrub": 0.6271,
+      "Cropland": 0.9013,
+      "Fallow/Barren": 0.8116,
+      "Settlement": 0.9263,
+      "Industrial": 0.9124,
+      "Active mining": 0.8669,
+      "Overburden dump": 0.8249,
+      "Fly-ash pond": 0.5652
+    }
+  },
+  "f1_cv_reference_ensemble": {
+    "strategy": "TOP5_EQ_LOGIT",
+    "mode": "equal_logit",
+    "candidates": [
+      "tm56_3s",
+      "prithvi56",
+      "dynlocal56_3s",
+      "tm_large56",
+      "catboost56"
+    ],
+    "weights": {
+      "tm56_3s": 0.2,
+      "prithvi56": 0.2,
+      "dynlocal56_3s": 0.2,
+      "tm_large56": 0.2,
+      "catboost56": 0.2
+    },
+    "class_bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ensemble_temperature": 0.985598,
+    "val_blockcv_oa": 0.8311,
+    "val_blockcv_f1": 0.8213,
+    "val_blockcv_nll": 0.4622,
+    "oof_per_class_f1": {
+      "Water": 0.9191,
+      "Dense forest": 0.8581,
+      "Open forest/Scrub": 0.6271,
+      "Cropland": 0.9013,
+      "Fallow/Barren": 0.8116,
+      "Settlement": 0.9263,
+      "Industrial": 0.9124,
+      "Active mining": 0.8669,
+      "Overburden dump": 0.8249,
+      "Fly-ash pond": 0.5652
+    }
+  },
+  "equal_all_reference_ensemble": {
+    "strategy": "ALL_EQ_LOGIT",
+    "mode": "equal_logit",
+    "candidates": [
+      "tm56_3s",
+      "tm_large56",
+      "prithvi56",
+      "conv56_3s",
+      "dynlocal56_3s",
+      "centerconv39_3s",
+      "stvit39_3s",
+      "conv56_abl",
+      "stvit56_cv3",
+      "tm56_b4",
+      "centerconv39_1s",
+      "stvit39_1s",
+      "xgb56",
+      "lgbm56",
+      "catboost56"
+    ],
+    "weights": {
+      "tm56_3s": 0.066667,
+      "tm_large56": 0.066667,
+      "prithvi56": 0.066667,
+      "conv56_3s": 0.066667,
+      "dynlocal56_3s": 0.066667,
+      "centerconv39_3s": 0.066667,
+      "stvit39_3s": 0.066667,
+      "conv56_abl": 0.066667,
+      "stvit56_cv3": 0.066667,
+      "tm56_b4": 0.066667,
+      "centerconv39_1s": 0.066667,
+      "stvit39_1s": 0.066667,
+      "xgb56": 0.066667,
+      "lgbm56": 0.066667,
+      "catboost56": 0.066667
+    },
+    "class_bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ensemble_temperature": 0.955475,
+    "val_blockcv_oa": 0.82519,
+    "val_blockcv_f1": 0.81065,
+    "val_blockcv_nll": 0.47961,
+    "oof_per_class_f1": {
+      "Water": 0.9191,
+      "Dense forest": 0.8511,
+      "Open forest/Scrub": 0.6041,
+      "Cropland": 0.9015,
+      "Fallow/Barren": 0.8044,
+      "Settlement": 0.9231,
+      "Industrial": 0.8597,
+      "Active mining": 0.8679,
+      "Overburden dump": 0.8588,
+      "Fly-ash pond": 0.5169
+    }
+  }
+}

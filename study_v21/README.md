@@ -30,10 +30,24 @@ Key V2 error bottlenecks (Spatial Test, `DynamicLocal`):
 4. All feature scalers fit strictly on `train` (163 blocks).
 5. Note on `≥90%` goal: Pushing clean Spatial Test toward `≥90%` is pursued via terrain, Red-Edge, seasonal radar, `21×21` full-resolution models, stronger foundation backbones, and diverse ensembling. On the 510 AI-interpreted blind set (`62.9%` in V2), human/field-verified labels and selective prediction (Uncertainty Phase) remain essential for operational claims.
 
+## V2.1 Final Results Summary (23 December 2026)
+
+Full locked evaluation, per-class F1, selective prediction, Blind shift check, and Conformal UQ tables: **[PHASE3_RESULTS.md](PHASE3_RESULTS.md)**.
+
+- **Locked Primary Ensemble (`TOP5_EQ_LOGIT`, selected strictly on 27 val blocks):** equal `0.20` logit average of `tm56_3s`, `tm_large56`, `prithvi56`, `dynlocal56_3s`, and `catboost56` (Val 9-fold block-CV: **`83.11% OA` / `82.13% F1` / `0.4622 NLL`**).
+- **Spatial Test (`6,486` pts, `41` unseen blocks):** **`85.68% OA`** (`[+0.83, +4.99 pp]` vs V2 `DynamicLocal`!), **`85.41% Macro F1`**, **`0.3900 NLL`** (`-31%` vs V2). Best single model `tm56_3s`: **`86.19% OA` / `86.52% F1`**.
+- **Selective Prediction (`≥90%` target):** `V21_ENS_PRIMARY` crosses **`90.68% OA`** at **`86.4%` coverage** (`max_prob ≥ 0.70`), **`93.04% OA`** at `78.8%` coverage, and **`96.03% OA`** at `64.8%` coverage.
+- **Conformal UQ (40 untouched calibration blocks, nominal 95% `LAC`):** **`95.67%` coverage**, **`1.313` mean set size** (vs V2 `1.548`), **`70.4%` singletons** (vs V2 `55.0%`), **`87.04%` worst-class coverage** (vs V2 `72.22%`).
+- **Blind Reference (`510` AI-interpreted sites):** `63.73% OA` / **`66.83% Macro F1`** (`+4.46 pp` vs V2) / `68.00% Area-Wtd OA` (`98.41%` on `conf=3`).
+
+---
+
 ## Reports & Documents
 
+- [PHASE3_RESULTS.md](PHASE3_RESULTS.md) — **Final V2.1 Phase 3 locked results, selective curve & conformal UQ**
 - [Singrauli-LULC-Classification-Study.pdf](reports/Singrauli-LULC-Classification-Study.pdf) — 15-page technical V2 report
 - [Singrauli-LULC-Complete-Guide.pdf](reports/Singrauli-LULC-Complete-Guide.pdf) — 12-page plain-language visual guide
 - [EXPERIMENTS_LOG.md](EXPERIMENTS_LOG.md) — Live experiment table updated as Kaggle runs finish
 - [code/v21_plan.md](code/v21_plan.md) — Expanded-stack plan & GEE follow-up export design
+- [code/v21_lock.json](code/v21_lock.json) — Frozen validation-only Phase 3 ensemble lock
 - [code/uq_lock.md](code/uq_lock.md) — Locked Uncertainty Quantification (conformal prediction) protocol

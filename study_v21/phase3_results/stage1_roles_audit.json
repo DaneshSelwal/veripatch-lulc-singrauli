@@ -1,0 +1,232 @@
+{
+  "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+  "roles": {
+    "locked-dynamic-44": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "locked-hybrid-43": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "locked-terra-adapt": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-b1-conv56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-b2-dynvit56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-b3-gbdt56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-b4-terramind56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-c1-tm56-3s": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-c2-prithvi56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-c3-full163-3s": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-ms-models-39": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "wave2-dynamic-44": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-c4-tm-large56": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    },
+    "v21-c5-ms39-3s": {
+      "fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+      "counts": [
+        25855,
+        4399,
+        6453,
+        6486
+      ],
+      "bcounts": [
+        163,
+        27,
+        40,
+        41
+      ]
+    }
+  },
+  "v21_models": [
+    "tm56_3s",
+    "tm_large56",
+    "prithvi56",
+    "conv56_3s",
+    "dynlocal56_3s",
+    "centerconv39_3s",
+    "stvit39_3s",
+    "conv56_abl",
+    "stvit56_cv3",
+    "tm56_b4",
+    "centerconv39_1s",
+    "stvit39_1s",
+    "xgb56",
+    "lgbm56",
+    "catboost56"
+  ]
+}
