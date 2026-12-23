@@ -37,7 +37,29 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 - Upweight individually interpreted training sites (gold `conf >= 2`: `540/807` sites) `×1 / ×3`, normalized by batch mean weight.
 - Paste sources and targets: training blocks only. **Mandatory pre-training sanity gate** asserts exact inner `5×5` preservation, terrain zeroed, labels unchanged, donor in `train` with `donor_y != y`, outer ring changed, and saves `paste_sanity_grid.png` + `paste_sanity_report.json`.
 - Choose on validation only, using **three** numbers: (1) normal `val` (`4,399` pts) OA/F1/NLL, (2) **`val_gold`** (real individually interpreted gold sites in the 27 val blocks — zero synthetic artifact), and (3) **`val_pasted`** (fixed-seed feathered context-pasted validation patches using only validation donors with `donor_y != y`). Accept if `val_pasted` improves, `val_gold` does not regress, and normal `val` F1 falls by `≤ 0.5 pp`.
-- Screen on seed 42, then 3 seeds for the winner only.
+- Screen on seed 42, then 3 seeds for shortlisted candidates.
+
+#### A2 Seed-42 Screen (`daneshjangra/singrauli-v22-a2-tm56-screen`, 5,690 s, `paste_sanity_gate` PASS 8/8)
+| Config | p_paste | gold_w | pool | val OA / F1 / NLL (4,399) | val_gold OA / F1 / NLL (84) | val_pasted OA / F1 / NLL (4,399) | Mean 3-NLL |
+|---|---:|---:|---|---|---|---:|---:|
+| `p00_g1_base` | 0.0 | 1.0 | base | 0.8241 / 0.8015 / 0.5192 | 0.7738 / 0.7460 / 0.6610 | 0.0534 / 0.0335 / 5.0559 | 2.0787 |
+| `p30_g1_base` | 0.3 | 1.0 | base | 0.8193 / 0.8112 / 0.5002 | 0.8333 / 0.7951 / 0.4910 | 0.7477 / 0.6732 / 0.7005 | 0.5639 |
+| `p50_g1_base` | 0.5 | 1.0 | base | 0.8172 / 0.8215 / 0.5039 | 0.8095 / 0.7768 / 0.5315 | 0.7784 / 0.7239 / 0.6161 | 0.5505 |
+| `p30_g3_base` | 0.3 | 3.0 | base | 0.8204 / 0.8135 / 0.4983 | 0.8214 / 0.7779 / 0.4705 | 0.7468 / 0.6702 / 0.7025 | 0.5571 |
+| `p50_g3_base` | 0.5 | 3.0 | base | 0.8193 / 0.8183 / 0.5024 | 0.8095 / 0.7728 / 0.4939 | 0.7763 / 0.7198 / 0.6188 | 0.5384 |
+| `p30_g3_ctrmix` | 0.3 | 3.0 | ctrmix | **0.8256** / **0.8245** / **0.4978** | **0.8333** / **0.8018** / 0.4764 | 0.7559 / 0.6873 / 0.6685 | 0.5476 |
+
+- Key finding: without pasting (`p00_g1_base`), TerraMind collapses to **5.34% OA / 3.35% F1 / 5.0559 NLL** on `val_pasted` — confirming it was reading the surroundings rather than the labelled `5×5` centre.
+- Orchestrator override (23 Dec 2026): rejected the original screen-rule winner `p50_g1_base` because `p30_g3_ctrmix` led on real `val` OA/F1/NLL and tied/led on `val_gold` (`n=84`, where 5 sites = `6 pp`), and all screen scores are single-seed.
+
+#### Fixed Multi-Seed Final Selection Rule (LOCKED 23 Dec 2026, before multi-seed runs)
+- **A2 candidates:** `p00_g1_base`, `p50_g1_base`, `p30_g3_ctrmix`, and untested `p50_g3_ctrmix` across **seeds `42, 43, 44`** (reusing verified seed-42 `.pt` checkpoints for the first three; 9 new training runs on `daneshjangra`, ~2.5–3.5 h).
+- **Binding gate & ranking rule (applies to A2 now, and to A1 with the same rule when A1 finishes):**
+  1. **Gate:** mean `val` macro F1 across seeds `42, 43, 44` must be **no more than `0.5 pp` (`0.005`) below** the `p00` baseline's mean `val` macro F1.
+  2. **Ranking:** among passing candidates, select the **lowest mean of `(val_NLL + val_gold_NLL + val_pasted_NLL) / 3`**, averaged over seeds `42, 43, 44`.
+  3. Also log 3-seed logit-averaged ensemble metrics (raw + val-temperature-scaled NLL) alongside per-seed means for transparency.
+- **Validation-only V2.1 ensemble check:** on the 27 validation blocks (`val` 9-fold whole-block CV + `val_gold`, NEVER `test` or `blind`), test whether adding the winning 3-seed model (6-model equal logit) or swapping it in for `tm56_3s` improves `V21_ENS_PRIMARY` (`TOP5_EQ_LOGIT`).
+- **Strict holdout rule:** Do **NOT** score the saved `a2_winner_test.npz` or `a2_winner_blind.npz` files yet.
 
 ### B. Two-level legend (agy, CPU)
 - Level 2: the 10 classes. Level 1: 8 classes (`Forest` = Dense + Open forest/Scrub; `Mine land` = Active mining + Overburden dump; the other six singletons).
@@ -66,6 +88,15 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 - Needs the 33 base bands for the whole district from Earth Engine (Danesh must sign in again), or a full rebuild on
   public imagery with retraining. Prefer Earth Engine. Draft the tiled inference script now so it is ready.
 
+### E. Human-labelled Task C Scoring Protocol (locked before labelling ends)
+- `task_e_score_human.py` (offline Kaggle CPU, deterministic `SEED=42`):
+  - **Primary estimator:** 6-stratum Hájek ratio estimator merging `(region, stratum)` (`R1:S0`, `R1:S1`, `R1:S2`, `R1:S3` with FPC `1 - n_h/N_h`, `R1:S4` combining 1 SRS + 25 extra, `R2:SRS`).
+  - **95% CIs:** stratified Taylor-linearization with FPC (primary), 5,000-draw design-stratified bootstrap (shared draws across models), and 5 km block-cluster bootstrap (spatial-correlation sensitivity), plus pure 300-site SRS cross-check and Kish `n_eff` warnings (`< 10`).
+  - **Partial-labelling mode (`k < 400`):** conditional post-stratification within the 6 strata using `label_page/sites.json` order (`w_adj = w * n_h / k_h`), emitting explicit `NON_PREFIX_WARNING` / `MISSING_STRATA_WARNING` plus `400/k` diagnostic.
+  - **Open `cannot-tell` (`label == 0`) accounting:** counts, weighted share, labelled-only accuracy, and Manski lower/upper sensitivity bounds (`all_wrong` / `all_right`).
+  - **Outputs:** 10-class accuracy first, 8-class accuracy (post-hoc merge disclosed), per-class User's & Producer's accuracy, breakdowns by confidence (`conf=1,2,3`), region, and outside training blocks (`block_role != 'train'`), 95% conformal shortlist coverage (thresholds strictly frozen on 40 untouched calibration blocks; NOT guaranteed on mixed Task C sites), and paired model differences.
+- `extract_task_c_features.py`: dry-run-default GEE `base33` extractor (`projects/lulc-467808/assets/singrauli_v2/features_2024_25`, exact `EXPECTED_BANDS_33` & `10 m` grid) + Kaggle CPU `terrain6` + `rededge9` + `radar8` extractor matching training bit-for-bit (with pre-fill STAC NaN and GEE boundary NaN audits). Neither script touches labels or runs any model on the 400 Task C sites before freeze.
+
 ## Rules
 - Choose nothing on calibration, test or blind. These ideas came from looking at test and blind errors, so any V2.2 score
   on them is descriptive, not independent evidence. The sample in C is the independent test.
@@ -79,3 +110,9 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 3. **Water definition mismatch (`34/70` blind Water → Fallow errors) — LOCKED for Task C (agy + Orchestrator, 23 Dec 2026):** `CELL_PROTOCOL` uses `MNDWI > 0` while `BLIND_PROTOCOL` allows `NDVI < 0 in 2+ seasons or rabi MNDWI >= -0.10`. **Locked rule for Task C labelling:** *"Water means the 50 m box is mostly open water in at least 2 of the 3 seasons; otherwise use what covers most of the box."* (Consider gold-Water-core-on-Cropland/Fallow paste oversampling in Task A round 2 if the screen succeeds.)
 4. **District boundary source mismatch (agy):** GEE used `gadm40_IND_2`, whereas public Task C uses GADM 4.1 (`gadm41_IND_2.json.zip`). **Action:** Task C logs the exact % of the `46,624` existing V2/blind sites contained inside the GADM 4.1 Singrauli polygon as a sanity check.
 5. **Conditional vs marginal thresholding in Task B & DEM staleness (agy):** Inside a confident `Forest` or `Mine land` pixel, `P(child | parent)` better captures sub-class ambiguity than marginal `max(p_child)`, so Task B compares both on validation. Task C's fresh mining/overburden human labels will directly test whether Copernicus GLO-30 (2011–2015) has gone stale on moved pits/dumps.
+6. **Subtle nuances in the fixed A2/A1 3-NLL multi-seed selection rule (agy, 23 Dec 2026):**
+   - *Synthetic `val_pasted` leverage:* equal 1/3 weight on `val_pasted` NLL gives a synthetic, terrain-zeroed distribution the same weight as real `val` (`n=4,399`) and real `val_gold` (`n=84`). On seed 42, `p50_g3_base` beats `p30_g3_ctrmix` on raw 3-NLL (`0.5384` vs `0.5476`) purely via `val_pasted` NLL (`-0.0497`), despite losing on both real `val` and `val_gold`.
+   - *`p=0.5` training-mix advantage:* higher `p_paste` matches the synthetic `val_pasted` test distribution more closely than `p=0.3`, so `p50_*` candidates are structurally favored on `val_pasted`.
+   - *Raw vs temperature-scaled NLL:* raw NLL penalizes slight over/under-confidence; log val-temperature-scaled 3-NLL alongside raw 3-NLL to check whether rankings are calibration-sensitive.
+   - *Per-seed mean vs 3-seed logit average:* ranking uses per-seed mean 3-NLL (as locked), whereas deployment uses the 3-seed logit average; we report both and keep `val_gold` (`n=84`) sample size uncertainty explicit.
+   - *Missing `catboost56` model weights for Task E:* `b3-gbdt56` saved `.npz` predictions only (no `.cbm`), unlike all neural `TOP5_EQ_LOGIT` members and `v2_dynlocal`, so scoring `V21_ENS_PRIMARY` on the 400 Task C sites requires a deterministic CPU refit of `catboost56` verified to `<1e-4` parity on `validation`/`calibration`.
