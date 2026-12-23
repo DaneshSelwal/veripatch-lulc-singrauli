@@ -114,6 +114,7 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 - Choose nothing on calibration, test or blind. These ideas came from looking at test and blind errors, so any V2.2 score
   on them is descriptive, not independent evidence. The sample in C is the independent test.
 - V2.1 stays locked and unchanged. All execution on Kaggle.
+- **Firm Mac execution rule (Danesh, 23 Dec 2026):** Never run any work on this Mac: no training, no inference, no tests, no data processing, no map or patch extraction, no package installs, not even small checks with real data. All of that runs on Kaggle. On this Mac only edit files, use `git`, and use the Kaggle CLI to start jobs, check status, and fetch small result files. The Earth Engine step counts too: do not start `run_after_gee_signin.sh` or any other local script without asking Danesh first.
 - Coverage of the 95% shortlist on mixed sites (80.2%) goes next to the clean-area figure (95.7%) in every summary.
   Do not write "guaranteed": the calibration blocks do not represent mixed sites.
 
