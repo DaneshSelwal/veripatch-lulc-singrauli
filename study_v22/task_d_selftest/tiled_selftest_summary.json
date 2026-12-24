@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "real_data_touched": false,
+  "earth_engine_used": false,
+  "grid_shape": [
+    160,
+    192
+  ],
+  "resampling_tested": "20m rededge9 & radar8 -> 10m UTM 44N bilinear window alignment",
+  "tiles_run": 9,
+  "valid_pixels": 20871,
+  "nodata_pixels": 9849,
+  "seam_diff_pixels_u8": {
+    "singrauli_l2_10cls.tif": 0,
+    "singrauli_l1_8cls.tif": 0,
+    "singrauli_twolevel.tif": 0,
+    "singrauli_lac95_setsize.tif": 0
+  },
+  "seam_max_abs_diff_f32": {
+    "singrauli_maxprob.tif": 0.0,
+    "singrauli_uncertainty.tif": 0.0
+  },
+  "phys21_helper": "PASS",
+  "twolevel_invariants": "PASS",
+  "peak_rss_mb": 186.8,
+  "class_area_km2": {
+    "Water": 0.1158,
+    "Dense forest": 0.0993,
+    "Open forest/Scrub": 0.2571,
+    "Cropland": 0.2741,
+    "Fallow/Barren": 0.2863,
+    "Settlement": 0.3016,
+    "Industrial": 0.2419,
+    "Active mining": 0.2386,
+    "Overburden dump": 0.1547,
+    "Fly-ash pond": 0.1177
+  },
+  "forest_l2_resolved_frac": 0.0,
+  "mineland_l2_resolved_frac": 0.0,
+  "elapsed_sec": 4.01
+}

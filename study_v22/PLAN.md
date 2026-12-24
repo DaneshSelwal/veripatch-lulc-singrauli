@@ -99,7 +99,8 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
 
 ### D. District map
 - Needs the 33 base bands for the whole district from Earth Engine (Danesh must sign in again), or a full rebuild on
-  public imagery with retraining. Prefer Earth Engine. Draft the tiled inference script now so it is ready.
+  public imagery with retraining. Prefer Earth Engine.
+- **Status (24 Dec 2026):** `task_d_tiled_inference.py` is upgraded to production quality (10-class, 8-class, two-level legend, max-prob, entropy uncertainty, LAC 95% set-size; tiled and memory-safe with halo alignment) and passed its synthetic Kaggle CPU self-test (`daneshselwal/singrauli-v22-d-tiled-selftest`: `PASS`, `9` tiles on `160×192`, `20 m -> 10 m` resampling, `0` seam pixel diffs across 4 uint8 layers, `0.0` float diff across 2 float32 layers, `phys21_helper: PASS`, `twolevel_invariants: PASS`, `186.8 MB` peak RSS, `4.01 s`; proof committed in [`task_d_selftest/tiled_selftest_summary.json`](task_d_selftest/tiled_selftest_summary.json)). Ready to run once Danesh signs in to Earth Engine and exports `base33`.
 
 ### E. Human-labelled Task C Scoring Protocol (locked before labelling ends)
 - `task_e_score_human.py` (offline Kaggle CPU, deterministic `SEED=42`):

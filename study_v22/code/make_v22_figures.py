@@ -126,6 +126,7 @@ def main():
             ax.text(
                 b.get_x() + b.get_width() / 2, y_txt, f"{vals[bi]:.2f}%",
                 ha="center", va="bottom", fontsize=8.4, fontweight="bold", color="#222222",
+                bbox=dict(fc="white", ec="none", pad=0.8, alpha=0.88),
             )
 
     ax.axhline(90.0, color="#B91C1C", linestyle="--", linewidth=1.3, label="90% 10-class target (not met)")
@@ -205,7 +206,7 @@ def main():
     # -------------------------------------------------------------------------
     # Figure 3: Clean-vs-Blind Selective Prediction & Confidence Tiers
     # -------------------------------------------------------------------------
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.4, 4.9), gridspec_kw={"width_ratios": [1.25, 1.0]})
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 5.0), gridspec_kw={"width_ratios": [1.25, 1.0], "wspace": 0.28})
     clean_axes(ax1)
     clean_axes(ax2)
 
@@ -217,7 +218,7 @@ def main():
         sub = sel_df[sel_df["model"] == m].sort_values("coverage")
         ax1.plot(100.0 * sub["coverage"], 100.0 * sub["accuracy"], color=col, marker=mk, linestyle=ls, linewidth=2.0, markersize=5.5, label=label)
     s22 = sel_df[sel_df["model"] == "V22_ENS_PRIMARY"].set_index("threshold")
-    for thr, dx, dy in [(0.7, -14, 1.3), (0.9, -15, -2.3)]:
+    for thr, dx, dy in [(0.7, -26, -2.4), (0.9, -14, -2.5)]:
         cx = 100.0 * s22.loc[thr, "coverage"]
         cy = 100.0 * s22.loc[thr, "accuracy"]
         ax1.annotate(
@@ -225,6 +226,7 @@ def main():
             xy=(cx, cy), xytext=(cx + dx, cy + dy),
             fontsize=8.0, fontweight="bold", color="#9A3412",
             arrowprops=dict(arrowstyle="->", color="#9A3412", lw=0.9),
+            bbox=dict(fc="white", ec="none", pad=0.8, alpha=0.85),
         )
     ax1.axhline(90.0, color="#B91C1C", linestyle=":", linewidth=1.2, label="90% target")
     ax1.set_xlabel("Coverage — Accepted Pixels (%)")
@@ -250,10 +252,10 @@ def main():
         vs = [100.0 * b_by[m][col_k] for _, col_k in tiers]
         bars = ax2.bar(xt + (i - 0.5) * wt, vs, width=wt * 0.92, color=col, edgecolor="white", label=label)
         for b, v in zip(bars, vs):
-            ax2.text(b.get_x() + b.get_width() / 2, v + 0.9, f"{v:.1f}%", ha="center", va="bottom", fontsize=7.8, fontweight="bold")
+            ax2.text(b.get_x() + b.get_width() / 2, v + 0.9, f"{v:.1f}%", ha="center", va="bottom", fontsize=7.4, fontweight="bold")
     ax2.axhline(90.0, color="#B91C1C", linestyle=":", linewidth=1.2)
     ax2.set_xticks(xt)
-    ax2.set_xticklabels([t[0] for t in tiers], fontsize=8.8)
+    ax2.set_xticklabels([t[0] for t in tiers], fontsize=8.3)
     ax2.set_ylabel("10-Class Accuracy (%)")
     ax2.set_ylim(40, 107)
     ax2.set_title("B. Mixed AI Blind by Label Confidence")
@@ -301,8 +303,8 @@ def main():
     ax.set_xticklabels(methods, fontsize=10.5)
     ax.set_ylabel("Empirical Coverage (%)")
     ax.set_ylim(72, 106.5)
-    ax.set_title("95% Conformal Shortlist Coverage: Clean Spatial Test vs Mixed AI Blind", pad=12)
-    ax.legend(loc="lower right", ncol=2, fontsize=8.4)
+    ax.set_title("95% Conformal Shortlist Coverage: Clean Spatial Test vs Mixed AI Blind", pad=42)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=3, fontsize=8.3)
     fig.text(
         0.5, -0.02,
         "Labels show coverage % and (mean shortlist size). Thresholds calibrated strictly on 40 untouched pure-cell calibration blocks (6,453 pts).\n"
@@ -338,13 +340,13 @@ def main():
     ax.set_yticks(ye)
     ax.set_yticklabels([lbl for _, lbl, _, _ in entries], fontsize=9.5)
     ax.set_xlabel("Water Sites Misclassified as Fallow/Barren (out of 70)")
-    ax.set_xlim(0, 44)
-    ax.set_title("Mixed AI Blind: Water → Fallow/Barren Error Count", pad=12)
+    ax.set_xlim(0, 46)
+    ax.set_title("Mixed AI Blind: Water → Fallow/Barren Error Count", pad=32)
     h_leg = [
         mpatches.Patch(facecolor=C_V22, edgecolor="#333333", label="Locked primary models"),
         mpatches.Patch(facecolor=C_HYP, edgecolor="#333333", hatch="//", label="*Hypothesis references only (NOT promoted)"),
     ]
-    ax.legend(handles=h_leg, loc="lower right", fontsize=8.4)
+    ax.legend(handles=h_leg, loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=2, fontsize=8.5)
     fig.text(
         0.5, -0.03,
         "No switch from locked V22_ENS_PRIMARY based on reused blind scores. Lower Water→Fallow counts for context-paste models\n"
