@@ -166,13 +166,17 @@ def main():
             assert np.array_equal(z["id"].astype(str), ids_va)
             logits[f"tm_{cname}"] = z["logits"].astype(np.float64)
 
-    # Load M3 TTA best logits
+    # Load M3 TTA best logits (all 3 cached variants)
     m3_npz = np.load(find_one("v23-m3-tta-val", "m3_best_tta_val_logits.npz"), allow_pickle=False)
     assert np.array_equal(m3_npz["id"].astype(str), ids_va)
     m3_best_vname = str(m3_npz["best_all_variant"])
     m3_map_best = {"catboost56": logits["catboost56"]}
+    m3_map_shift = {"catboost56": logits["catboost56"]}
+    m3_map_full48 = {"catboost56": logits["catboost56"]}
     for m in ["tm56_3s", "prithvi56", "dynlocal56_3s", "tm_large56", "v22_a2_winner_3s"]:
         m3_map_best[m] = m3_npz[f"{m}_best_all"].astype(np.float64)
+        m3_map_shift[m] = m3_npz[f"{m}_TTA_SHIFT5_WTD"].astype(np.float64)
+        m3_map_full48[m] = m3_npz[f"{m}_TTA_FULL_48"].astype(np.float64)
 
     # Load M2 best OOF logits
     m2_npz = np.load(find_one("v23-m2-stacking-val", "m2_best_oof_val.npz"), allow_pickle=False)
@@ -214,52 +218,70 @@ def main():
 
     add_row("V22_ENS_PRIMARY", "baseline", oof_v22)
     add_row(f"M2_{m2_best_name}", "method2_stack", m2_best_oof)
-    oof_m3 = eval_blockcv(m3_map_best, base_members, y_va, b_va, folds)
-    add_row(f"M3_ALL5_{m3_best_vname}", "method3_tta", oof_m3)
+    add_row(f"M3_ALL5_{m3_best_vname}", "method3_tta", eval_blockcv(m3_map_best, base_members, y_va, b_va, folds))
+    add_row("M3_ALL5_TTA_SHIFT5_WTD", "method3_tta", eval_blockcv(m3_map_shift, base_members, y_va, b_va, folds))
+    add_row("M3_ALL5_TTA_FULL_48", "method3_tta", eval_blockcv(m3_map_full48, base_members, y_va, b_va, folds))
 
-    # Method 1A/1B ADD candidates
-    best_dyn_add, best_dyn_nll = None, np.inf
+    # Method 1A/1B ADD & SWAP candidates
+    best_dyn_key, best_dyn_nll = None, np.inf
     for c in DYN_M1:
         k = f"dyn_{c}"
-        oof_c = eval_blockcv(logits, base_members + [k], y_va, b_va, folds)
-        add_row(f"M1A_ADD_{c}", "method1_dyn", oof_c)
-        if eval_m(oof_c, y_va)["nll"] < best_dyn_nll:
-            best_dyn_nll, best_dyn_add = eval_m(oof_c, y_va)["nll"], k
+        oof_add = eval_blockcv(logits, base_members + [k], y_va, b_va, folds)
+        add_row(f"M1A_ADD_{c}", "method1_dyn", oof_add)
+        oof_swp = eval_blockcv(logits, [k if m == "dynlocal56_3s" else m for m in base_members], y_va, b_va, folds)
+        add_row(f"M1A_SWAP_{c}", "method1_dyn", oof_swp)
+        for o in (oof_add, oof_swp):
+            if eval_m(o, y_va)["nll"] < best_dyn_nll:
+                best_dyn_nll, best_dyn_key = eval_m(o, y_va)["nll"], k
 
-    best_tm_add, best_tm_nll = None, np.inf
+    best_tm_key, best_tm_nll = None, np.inf
     for c in TM_M1:
         k = f"tm_{c}"
-        oof_c = eval_blockcv(logits, base_members + [k], y_va, b_va, folds)
-        add_row(f"M1B_ADD_{c}", "method1_tm", oof_c)
-        if eval_m(oof_c, y_va)["nll"] < best_tm_nll:
-            best_tm_nll, best_tm_add = eval_m(oof_c, y_va)["nll"], k
+        oof_add = eval_blockcv(logits, base_members + [k], y_va, b_va, folds)
+        add_row(f"M1B_ADD_{c}", "method1_tm", oof_add)
+        oof_swp = eval_blockcv(logits, [k if m == "tm56_3s" else m for m in base_members], y_va, b_va, folds)
+        add_row(f"M1B_SWAP_{c}", "method1_tm", oof_swp)
+        for o in (oof_add, oof_swp):
+            if eval_m(o, y_va)["nll"] < best_tm_nll:
+                best_tm_nll, best_tm_key = eval_m(o, y_va)["nll"], k
 
-    # Combined M1A + M1B, and M1 + M3
-    add_row(f"M1_ADD_BOTH_{best_dyn_add}_{best_tm_add}", "combined", eval_blockcv(logits, base_members + [best_dyn_add, best_tm_add], y_va, b_va, folds))
-    comb_map = dict(m3_map_best)
-    comb_map[best_dyn_add] = logits[best_dyn_add]
-    comb_map[best_tm_add] = logits[best_tm_add]
-    add_row(f"M1_BEST_PLUS_M3_{m3_best_vname}", "combined", eval_blockcv(comb_map, base_members + [best_dyn_add, best_tm_add], y_va, b_va, folds))
-    add_row(f"M1_DYN_PLUS_M3_{m3_best_vname}", "combined", eval_blockcv(comb_map, base_members + [best_dyn_add], y_va, b_va, folds))
-    add_row(f"M1_TM_PLUS_M3_{m3_best_vname}", "combined", eval_blockcv(comb_map, base_members + [best_tm_add], y_va, b_va, folds))
+    # Combined M1A + M1B (SWAP & ADD), and M1 + M3 (prob-avg D4 & shift5_wtd)
+    swp_both = [best_dyn_key if m == "dynlocal56_3s" else (best_tm_key if m == "tm56_3s" else m) for m in base_members]
+    add_row(f"M1_SWAP_BOTH_{best_dyn_key}_{best_tm_key}", "combined", eval_blockcv(logits, swp_both, y_va, b_va, folds))
+    add_row(f"M1_ADD_BOTH_{best_dyn_key}_{best_tm_key}", "combined", eval_blockcv(logits, base_members + [best_dyn_key, best_tm_key], y_va, b_va, folds))
+
+    comb_prob = dict(m3_map_best)
+    comb_prob[best_dyn_key] = logits[best_dyn_key]
+    comb_prob[best_tm_key] = logits[best_tm_key]
+    add_row(f"M1_SWAP_BOTH_PLUS_M3_{m3_best_vname}", "combined", eval_blockcv(comb_prob, swp_both, y_va, b_va, folds))
+    add_row(f"M1_ADD_BOTH_PLUS_M3_{m3_best_vname}", "combined", eval_blockcv(comb_prob, base_members + [best_dyn_key, best_tm_key], y_va, b_va, folds))
+
+    comb_shf = dict(m3_map_shift)
+    comb_shf[best_dyn_key] = logits[best_dyn_key]
+    comb_shf[best_tm_key] = logits[best_tm_key]
+    add_row("M1_SWAP_BOTH_PLUS_M3_SHIFT5_WTD", "combined", eval_blockcv(comb_shf, swp_both, y_va, b_va, folds))
 
     df = pd.DataFrame(rows).sort_values("nll").reset_index(drop=True)
     df.to_csv(OUT / "v23_master_val_leaderboard.csv", index=False)
     for _, r in df.iterrows():
-        log(f"  {r['candidate']:48s} | OA={r['oa']:.4f} F1={r['macro_f1']:.4f} NLL={r['nll']:.4f} | ΔOA=[{100*r['d_oa_lo']:+.2f},{100*r['d_oa_hi']:+.2f}]pp | gold={r['gold_oa']:.4f}")
+        log(f"  {r['candidate']:52s} | OA={r['oa']:.4f} F1={r['macro_f1']:.4f} NLL={r['nll']:.4f} | ΔOA=[{100*r['d_oa_lo']:+.2f},{100*r['d_oa_hi']:+.2f}]pp | gold={r['gold_oa']:.4f}")
 
+    # Load exact candidate counts tried across M1/M2/M3
+    n_consolidate_cands = int(len(df) - 1)
     summary = dict(
         status="COMPLETE_VAL_ONLY",
         split_fingerprint=EXPECTED_FP,
         holdout_touched=False,
+        n_candidates_in_master_table=n_consolidate_cands,
+        n_total_candidates_screened_note="M1: 9 trained (18 ADD/SWAP); M2: 10 stacking configs (M6x7 + M7x3 vs eq); M3: 14 ensemble TTA configs; combined: 5",
         v22_baseline=df[df["candidate"] == "V22_ENS_PRIMARY"].iloc[0].to_dict(),
         best_by_nll=df.iloc[0].to_dict(),
         best_by_oa=df.sort_values("oa", ascending=False).iloc[0].to_dict(),
         best_by_f1=df.sort_values("macro_f1", ascending=False).iloc[0].to_dict(),
         m2_best_method=m2_best_name,
         m3_best_variant=m3_best_vname,
-        best_m1_dyn=best_dyn_add,
-        best_m1_tm=best_tm_add,
+        best_m1_dyn=best_dyn_key,
+        best_m1_tm=best_tm_key,
         n_beating_v22_nll=int(df["beats_v22_nll"].sum()),
         elapsed_sec=round(time.monotonic() - t0, 1),
     )

@@ -7,6 +7,10 @@ Uses strict nested whole-block CV:
   - Inner: 6-fold whole-block CV inside the 24 train blocks (4 blocks/fold) to fit
     hyperparameters / early stopping strictly without touching outer held-out blocks.
 """
+import os
+for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+    os.environ[_k] = "1"
+
 import hashlib
 import json
 import math
@@ -18,6 +22,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import minimize, minimize_scalar
 from scipy.special import log_softmax, softmax
+from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
 from sklearn.preprocessing import StandardScaler
@@ -48,6 +53,12 @@ V22_EXTRA = [
 
 def log(*args):
     print(*args, flush=True)
+
+
+def scatter_scores(scores, classes, n_cls=NUM_CLASSES):
+    out = np.full((scores.shape[0], n_cls), -20.0, dtype=np.float64)
+    out[:, classes.astype(int)] = scores
+    return out
 
 
 def find_one(slug_frag, filename):
@@ -318,25 +329,20 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
         method_names = [
             "EQ_LOGIT", "SIMPLEX_WTD", "CLASSWISE_WTD",
             "LOGREG_RESIDUAL_L2", "LOGREG_FULL_L2", "LOGREG_PROB_UNC",
-            "GBDT_LGBM", "GBDT_CATBOOST",
+            "GBDT_LGBM", "GBDT_HIST",
         ]
 
     import lightgbm as lgb
-    try:
-        from catboost import CatBoostClassifier
-        has_cb = True
-    except Exception:
-        has_cb = False
-        log("WARN: catboost unavailable, skipping GBDT_CATBOOST")
 
-    oof = {mn: np.zeros((n, NUM_CLASSES), dtype=np.float64) for mn in method_names if mn != "GBDT_CATBOOST" or has_cb}
+    oof = {mn: np.zeros((n, NUM_CLASSES), dtype=np.float64) for mn in method_names}
     meta_info = {mn: [] for mn in oof}
 
     for fi, hb in enumerate(folds):
+        tf0 = time.monotonic()
         mv = np.isin(b_va, hb)
         mt = ~mv
         yt, bt = y_va[mt], b_va[mt]
-        iflds = make_inner_folds(bt, n_inner=6, seed=SEED + fi)
+        iflds = make_inner_folds(bt, n_inner=3, seed=SEED + fi)
 
         # Per-member temperature scaling fitted STRICTLY on outer 24 train blocks
         zt_list, zv_list, temps = [], [], {}
@@ -413,22 +419,22 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
 
         # 5. Full multinomial LogisticRegression on standardized calibrated logits
         if "LOGREG_FULL_L2" in oof:
-            cs = [1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.3, 1.0]
+            cs = [3e-3, 1e-2, 3e-2, 0.1, 0.3]
             best_c, best_nll = cs[0], np.inf
             for C in cs:
                 in_oof = np.zeros((len(yt), NUM_CLASSES), dtype=np.float64)
                 for ihb in iflds:
                     imv = np.isin(bt, ihb)
                     imt = ~imv
-                    clf = LogisticRegression(C=C, max_iter=500, random_state=SEED)
+                    clf = LogisticRegression(C=C, tol=1e-3, max_iter=200, random_state=SEED)
                     clf.fit(xtr_r[imt], yt[imt])
-                    in_oof[imv] = clf.decision_function(xtr_r[imv])
+                    in_oof[imv] = scatter_scores(clf.decision_function(xtr_r[imv]), clf.classes_)
                 nll = float(-log_softmax(in_oof, axis=1)[np.arange(len(yt)), yt].mean())
                 if nll < best_nll:
                     best_nll, best_c = nll, C
-            clf = LogisticRegression(C=best_c, max_iter=500, random_state=SEED).fit(xtr_r, yt)
-            Te_lr = fit_temp(clf.decision_function(xtr_r), yt)
-            oof["LOGREG_FULL_L2"][mv] = clf.decision_function(xva_r) / Te_lr
+            clf = LogisticRegression(C=best_c, tol=1e-3, max_iter=200, random_state=SEED).fit(xtr_r, yt)
+            Te_lr = fit_temp(scatter_scores(clf.decision_function(xtr_r), clf.classes_), yt)
+            oof["LOGREG_FULL_L2"][mv] = scatter_scores(clf.decision_function(xva_r), clf.classes_) / Te_lr
             meta_info["LOGREG_FULL_L2"].append({"C": best_c, "Te": round(Te_lr, 3)})
 
         # 6. LogisticRegression on log-probs + member entropies + margins
@@ -436,25 +442,25 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
             sc_u = StandardScaler().fit(ft["logp_unc"])
             xtr_u = sc_u.transform(ft["logp_unc"])
             xva_u = sc_u.transform(fv["logp_unc"])
-            cs = [1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.3, 1.0]
+            cs = [3e-3, 1e-2, 3e-2, 0.1, 0.3]
             best_c, best_nll = cs[0], np.inf
             for C in cs:
                 in_oof = np.zeros((len(yt), NUM_CLASSES), dtype=np.float64)
                 for ihb in iflds:
                     imv = np.isin(bt, ihb)
                     imt = ~imv
-                    clf = LogisticRegression(C=C, max_iter=500, random_state=SEED)
+                    clf = LogisticRegression(C=C, tol=1e-3, max_iter=200, random_state=SEED)
                     clf.fit(xtr_u[imt], yt[imt])
-                    in_oof[imv] = clf.decision_function(xtr_u[imv])
+                    in_oof[imv] = scatter_scores(clf.decision_function(xtr_u[imv]), clf.classes_)
                 nll = float(-log_softmax(in_oof, axis=1)[np.arange(len(yt)), yt].mean())
                 if nll < best_nll:
                     best_nll, best_c = nll, C
-            clf = LogisticRegression(C=best_c, max_iter=500, random_state=SEED).fit(xtr_u, yt)
-            Te_u = fit_temp(clf.decision_function(xtr_u), yt)
-            oof["LOGREG_PROB_UNC"][mv] = clf.decision_function(xva_u) / Te_u
+            clf = LogisticRegression(C=best_c, tol=1e-3, max_iter=200, random_state=SEED).fit(xtr_u, yt)
+            Te_u = fit_temp(scatter_scores(clf.decision_function(xtr_u), clf.classes_), yt)
+            oof["LOGREG_PROB_UNC"][mv] = scatter_scores(clf.decision_function(xva_u), clf.classes_) / Te_u
             meta_info["LOGREG_PROB_UNC"].append({"C": best_c, "Te": round(Te_u, 3)})
 
-        # 7. LightGBM shallow stacking meta-learner (inner CV early stopping)
+        # 7. LightGBM shallow stacking meta-learner (single-threaded, zero OpenMP deadlock)
         Xg_tr, Xg_va = ft["gbdt_feat"], fv["gbdt_feat"]
         best_iters = []
         for ihb in iflds:
@@ -463,23 +469,23 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
             m_in = lgb.LGBMClassifier(
                 objective="multiclass", num_class=NUM_CLASSES,
                 max_depth=2, num_leaves=4, min_child_samples=40,
-                learning_rate=0.03, subsample=0.8, subsample_freq=1,
+                learning_rate=0.04, subsample=0.8, subsample_freq=1,
                 colsample_bytree=0.5, reg_lambda=15.0, reg_alpha=1.0,
-                n_estimators=600, random_state=SEED, n_jobs=-1, verbose=-1,
+                n_estimators=300, random_state=SEED, n_jobs=1, verbose=-1,
             )
             m_in.fit(
                 Xg_tr[imt], yt[imt],
                 eval_set=[(Xg_tr[imv], yt[imv])],
-                callbacks=[lgb.early_stopping(40, verbose=False)],
+                callbacks=[lgb.early_stopping(30, verbose=False)],
             )
             best_iters.append(max(20, int(m_in.best_iteration_)))
         n_est = int(np.median(best_iters))
         m_lgb = lgb.LGBMClassifier(
             objective="multiclass", num_class=NUM_CLASSES,
             max_depth=2, num_leaves=4, min_child_samples=40,
-            learning_rate=0.03, subsample=0.8, subsample_freq=1,
+            learning_rate=0.04, subsample=0.8, subsample_freq=1,
             colsample_bytree=0.5, reg_lambda=15.0, reg_alpha=1.0,
-            n_estimators=n_est, random_state=SEED, n_jobs=-1, verbose=-1,
+            n_estimators=n_est, random_state=SEED, n_jobs=1, verbose=-1,
         )
         m_lgb.fit(Xg_tr, yt)
         z_lgb_tr = m_lgb.predict(Xg_tr, raw_score=True)
@@ -487,32 +493,36 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
         oof["GBDT_LGBM"][mv] = m_lgb.predict(Xg_va, raw_score=True) / Te_lgb
         meta_info["GBDT_LGBM"].append({"n_est": n_est, "Te": round(Te_lgb, 3)})
 
-        # 8. CatBoost shallow stacking meta-learner (inner CV early stopping)
-        if "GBDT_CATBOOST" in oof:
-            cb_iters = []
-            for ihb in iflds:
-                imv = np.isin(bt, ihb)
-                imt = ~imv
-                cb_in = CatBoostClassifier(
-                    loss_function="MultiClass", depth=3, l2_leaf_reg=15.0,
-                    learning_rate=0.05, iterations=350, random_seed=SEED, verbose=0,
-                    thread_count=-1, allow_writing_files=False,
-                )
-                cb_in.fit(Xg_tr[imt], yt[imt], eval_set=(Xg_tr[imv], yt[imv]), early_stopping_rounds=30, verbose=False)
-                cb_iters.append(max(25, int(cb_in.get_best_iteration() or 80)))
-            cb_n = int(np.median(cb_iters))
-            cb_f = CatBoostClassifier(
-                loss_function="MultiClass", depth=3, l2_leaf_reg=15.0,
-                learning_rate=0.05, iterations=cb_n, random_seed=SEED, verbose=0,
-                thread_count=-1, allow_writing_files=False,
-            )
-            cb_f.fit(Xg_tr, yt)
-            z_cb_tr = cb_f.predict(Xg_tr, prediction_type="RawFormulaVal")
-            Te_cb = fit_temp(z_cb_tr, yt)
-            oof["GBDT_CATBOOST"][mv] = cb_f.predict(Xg_va, prediction_type="RawFormulaVal") / Te_cb
-            meta_info["GBDT_CATBOOST"].append({"iters": cb_n, "Te": round(Te_cb, 3)})
+        # 8. sklearn HistGradientBoosting shallow stacker (inner 3-fold CV over max_iter)
+        if "GBDT_HIST" in oof:
+            h_iters = [40, 80, 140]
+            best_hi, best_nll = h_iters[0], np.inf
+            for hi in h_iters:
+                in_oof = np.zeros((len(yt), NUM_CLASSES), dtype=np.float64)
+                for ihb in iflds:
+                    imv = np.isin(bt, ihb)
+                    imt = ~imv
+                    hb_m = HistGradientBoostingClassifier(
+                        max_depth=2, max_leaf_nodes=4, min_samples_leaf=40,
+                        l2_regularization=15.0, learning_rate=0.05,
+                        max_iter=hi, early_stopping=False, random_state=SEED,
+                    )
+                    hb_m.fit(Xg_tr[imt], yt[imt])
+                    in_oof[imv] = scatter_scores(hb_m.decision_function(Xg_tr[imv]), hb_m.classes_)
+                nll = float(-log_softmax(in_oof, axis=1)[np.arange(len(yt)), yt].mean())
+                if nll < best_nll:
+                    best_nll, best_hi = nll, hi
+            hb_f = HistGradientBoostingClassifier(
+                max_depth=2, max_leaf_nodes=4, min_samples_leaf=40,
+                l2_regularization=15.0, learning_rate=0.05,
+                max_iter=best_hi, early_stopping=False, random_state=SEED,
+            ).fit(Xg_tr, yt)
+            z_hb_tr = scatter_scores(hb_f.decision_function(Xg_tr), hb_f.classes_)
+            Te_hb = fit_temp(z_hb_tr, yt)
+            oof["GBDT_HIST"][mv] = scatter_scores(hb_f.decision_function(Xg_va), hb_f.classes_) / Te_hb
+            meta_info["GBDT_HIST"].append({"max_iter": best_hi, "Te": round(Te_hb, 3)})
 
-        log(f"  outer fold {fi+1}/9 done")
+        log(f"  outer fold {fi+1}/9 done ({time.monotonic() - tf0:.1f}s)")
 
     rows = []
     ref_z = oof["EQ_LOGIT"]
