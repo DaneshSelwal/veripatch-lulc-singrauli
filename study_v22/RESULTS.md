@@ -73,6 +73,10 @@ Locked **`V22_ENS_PRIMARY` = `V22_ADD_A2`**: equal `1/6` logit weight on `[tm56_
 
 *(Note: `v22_a2_winner_3s` individually raised Active mining F1 to `68.64%` and Overburden dump F1 to `75.48%` vs V2.1's `63.68%` / `69.66%`; full per-class table in [`v22_holdout_results/v22_test_leaderboard.csv`](v22_holdout_results/v22_test_leaderboard.csv).)*
 
+![V2 vs V2.1 vs V2.2 10-class overall accuracy on Spatial Test and Mixed AI Blind](figures/fig1_v2_v21_v22_test_blind.png)
+
+![Spatial Test per-class F1-score for V2, V2.1, and locked V2.2](figures/fig2_v22_per_class_f1_test.png)
+
 ### Selective Prediction (`V22_ENS_PRIMARY` vs `V21_ENS_PRIMARY`, Spatial Test)
 | Max-Prob Threshold | V2.1 Cov / Acc / F1 | V2.2 Cov / Acc / F1 |
 |---:|---|---|
@@ -80,6 +84,8 @@ Locked **`V22_ENS_PRIMARY` = `V22_ADD_A2`**: equal `1/6` logit weight on `[tm56_
 | 0.70 | 86.4% / 90.68% / 89.73% | 86.2% / **90.91%** / **90.09%** |
 | 0.80 | 78.8% / 93.04% / 91.79% | 78.8% / **93.08%** / **91.98%** |
 | 0.90 | 64.8% / 96.03% / 94.77% | 64.7% / **96.24%** / **95.05%** |
+
+![Clean Spatial Test selective curve and Mixed AI Blind accuracy by confidence tier](figures/fig3_selective_prediction_curve.png)
 
 ---
 
@@ -95,6 +101,8 @@ Locked **`V22_ENS_PRIMARY` = `V22_ADD_A2`**: equal `1/6` logit weight on `[tm56_
 | *`v22_a1_winner_3s` (single ref)* | 66.47% | `[-0.20, +5.73 pp]` | 69.60% | 64.29% | 1.0931 | 51.40% | 85.71% | 98.41% | 29 |
 
 *Hypothesis for fresh human labels (Task C only):* `V22_MIXED_ONLY` and the individual context-paste winners (`v22_a2_winner_3s`, `v22_a1_winner_3s`) showed higher OA and fewer `Water → Fallow` errors (`27–29/70` vs `33–34/70`) on the reused AI blind set, at a trade-off on clean Spatial Test OA (`83.23%–85.34%`) and blind Macro F1 (`63.22%–64.37%`). **We do not switch models on blind.** This trade-off can be tested cleanly on the independent 400-site human-labelled Task C sample once labels are frozen.
+
+![Mixed AI Blind Water to Fallow/Barren error count out of 70 Water sites](figures/fig5_blind_water_to_fallow.png)
 
 ---
 
@@ -112,6 +120,8 @@ Locked **`V22_ENS_PRIMARY` = `V22_ADD_A2`**: equal `1/6` logit weight on `[tm56_
 | `V21_ENS_PRIMARY` | `Block-APS` | 98.15% (`1.963` / 44.1% / 92.3%) | **92.75%** (`3.424` / 23.1% / 82.9%) |
 | `V22_ENS_PRIMARY` | `Block-APS` | 98.18% (`1.969` / 43.9% / 92.0%) | 92.35% (`3.382` / 24.9% / 80.0%) |
 
+![95% conformal shortlist coverage on clean Spatial Test vs Mixed AI Blind](figures/fig4_shortlist_coverage_clean_vs_blind.png)
+
 ---
 
 ## 6. Related Tasks & Open Items
@@ -119,10 +129,12 @@ Locked **`V22_ENS_PRIMARY` = `V22_ADD_A2`**: equal `1/6` logit weight on `[tm56_
 - **Task B (Two-level 10→8 legend, done):** [`TASK_B_RESULTS.md`](TASK_B_RESULTS.md) — `V21_ENS_PRIMARY` conditional `t90` resolved `85.6%` of clean test pixels to L2 at `90.43%` acc (`91.61%` overall hierarchical).
 - **Task C (400-site sample & sheets, done):** [`TASK_C_SUMMARY.md`](TASK_C_SUMMARY.md) — `99.98%` finite coverage, `400` single `1440×960` JPEG sheets (`51.2 MB`), `0` missing panels, `0` panels `>1%` no-data.
 - **Task E scorer & extractor (synthetic-tested on Kaggle CPU, done):** [`code/task_e_score_human.py`](code/task_e_score_human.py), [`code/extract_task_c_features.py`](code/extract_task_c_features.py), [`task_e_selftest/`](task_e_selftest/).
+- **Result figures (Kaggle CPU offline, zero re-scoring, done):** [`figures/`](figures/) ([`figures_manifest.json`](figures/figures_manifest.json), `npz_opened: false`, `holdout_rescored: false`) generated from [`v22_holdout_results/`](v22_holdout_results/) by [`code/make_v22_figures.py`](code/make_v22_figures.py) (`daneshselwal/singrauli-v22-make-figures` v2).
+- **Task D tiled inference self-test (Kaggle CPU synthetic, done):** [`code/task_d_tiled_inference.py`](code/task_d_tiled_inference.py) passed [`task_d_selftest/tiled_selftest_summary.json`](task_d_selftest/tiled_selftest_summary.json) (`PASS`, `9` tiles, `160×192`, `20 m → 10 m` resampling, `0` seam diffs, `0.0` float diff, `186.8 MB` peak RSS, `4.01 s`, zero real data / no EE).
 
 ### Open Items (No More Training Planned)
 1. **400 human labels (Task C):** Danesh completes labelling on the Orchestrator's labelling page; once frozen, run `extract_task_c_features.py` + `task_e_score_human.py` on Kaggle (and compare `V22_ENS_PRIMARY`, `V21_ENS_PRIMARY`, `v2_dynlocal`, plus `V22_MIXED_ONLY` as a pre-registered secondary test). Note `catboost56` requires a deterministic CPU refit verified to `<1e-4` parity on `val`/`cal` since `b3-gbdt56` did not save `.cbm` weights.
 2. **Earth Engine sign-in:** Danesh signs in so `base33` windows for the 400 sites and the district `base33` GeoTIFF stack can be exported (no local script will be run without asking Danesh first).
 3. **District map:** Run [`code/export_district_base33.py`](code/export_district_base33.py) (server-side EE export to Drive) followed by [`code/task_d_tiled_inference.py`](code/task_d_tiled_inference.py) on Kaggle GPU.
 
-Raw machine-readable holdout tables: [`v22_holdout_results/`](v22_holdout_results/).
+Raw machine-readable holdout tables: [`v22_holdout_results/`](v22_holdout_results/). Publication PNGs: [`figures/`](figures/).

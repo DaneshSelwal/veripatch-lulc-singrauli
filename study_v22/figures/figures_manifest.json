@@ -1,0 +1,29 @@
+{
+  "status": "OK",
+  "source_kernel": "daneshselwal/singrauli-v22-eval-holdout",
+  "npz_opened": false,
+  "holdout_rescored": false,
+  "v22_primary_strategy": "V22_ADD_A2",
+  "figures": [
+    {
+      "file": "fig1_v2_v21_v22_test_blind.png",
+      "bytes": 284795
+    },
+    {
+      "file": "fig2_v22_per_class_f1_test.png",
+      "bytes": 275425
+    },
+    {
+      "file": "fig3_selective_prediction_curve.png",
+      "bytes": 365311
+    },
+    {
+      "file": "fig4_shortlist_coverage_clean_vs_blind.png",
+      "bytes": 292774
+    },
+    {
+      "file": "fig5_blind_water_to_fallow.png",
+      "bytes": 292241
+    }
+  ]
+}
