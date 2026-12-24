@@ -1,3 +1,9 @@
+> ### V2.2 Study Update — Training Closed (24 December 2026)
+> - **Results & honest verdict:** [study_v22/RESULTS.md](study_v22/RESULTS.md) · **Experiment log:** [study_v22/EXPERIMENTS_LOG.md](study_v22/EXPERIMENTS_LOG.md) · **Plan & rules:** [study_v22/PLAN.md](study_v22/PLAN.md)
+> - **Supporting tasks:** [Two-level legend (Task B)](study_v22/TASK_B_RESULTS.md) · [400-site sample summary (Task C)](study_v22/TASK_C_SUMMARY.md) · [`study_v22/code/`](study_v22/code/)
+> - **Key outcome (reused test/blind — 2nd use after V2.1):** Locked `V22_ENS_PRIMARY` (`V22_ADD_A2`, 6 equal-logit models) scored **85.80%** Spatial Test 10-class OA vs **85.68%** for V2.1 (`95% CI [-0.14, +0.41 pp]`, no meaningful gain) and **64.51%** vs **63.73%** on mixed AI Blind (`95% CI [0.00, +1.76 pp]`, small gain). **The 90% 10-class accuracy target is not met.** 95% conformal shortlist (`LAC`) covers **95.81%** on clean Spatial Test vs **80.20%** on mixed Blind (not guaranteed on mixed sites).
+> - **Open items (no more training):** (1) **400 human labels** (Task C / `task_e_score_human.py`), (2) **Earth Engine sign-in**, (3) **District map**.
+>
 > ### V2 & V2.1 Classification Study Update (22 December 2026)
 > - **Study hub & V2 baselines:** [study_v21/README.md](study_v21/README.md)
 > - **Live V2.1 experiment tracker:** [study_v21/EXPERIMENTS_LOG.md](study_v21/EXPERIMENTS_LOG.md)

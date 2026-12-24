@@ -110,6 +110,11 @@ Status 23 Dec 2026: Danesh has asked us to work on this together and finish it a
   - **Outputs:** 10-class accuracy first, 8-class accuracy (post-hoc merge disclosed), per-class User's & Producer's accuracy, breakdowns by confidence (`conf=1,2,3`), region, and outside training blocks (`block_role != 'train'`), 95% conformal shortlist coverage (thresholds strictly frozen on 40 untouched calibration blocks; NOT guaranteed on mixed Task C sites), and paired model differences.
 - `extract_task_c_features.py`: dry-run-default GEE `base33` extractor (`projects/lulc-467808/assets/singrauli_v2/features_2024_25`, exact `EXPECTED_BANDS_33` & `10 m` grid) + Kaggle CPU `terrain6` + `rededge9` + `radar8` extractor matching training bit-for-bit (with pre-fill STAC NaN and GEE boundary NaN audits). Neither script touches labels or runs any model on the 400 Task C sites before freeze.
 
+### Final Status (24 Dec 2026 — Training Closed)
+- **Results:** [`RESULTS.md`](RESULTS.md) | **Log:** [`EXPERIMENTS_LOG.md`](EXPERIMENTS_LOG.md) | **Lock:** [`v22_lock/v22_lock.json`](v22_lock/v22_lock.json) (`19779fd`).
+- Locked `V22_ENS_PRIMARY` (`V22_ADD_A2`): Test **`85.80%`** vs V2.1 `85.68%` (`[-0.14, +0.41 pp]`, no meaningful gain); Blind **`64.51%`** vs `63.73%` (`[0.00, +1.76 pp]`, small gain). 90% 10-class target **not met**. Test and Blind were used for the **second time after V2.1**. No switch to `V22_MIXED_ONLY` or single models (kept only as hypotheses for the fresh 400 human labels).
+- **Open items (no more training):** (1) 400 human labels (Task C / Task E scoring), (2) Earth Engine sign-in, (3) District map (`export_district_base33.py` + `task_d_tiled_inference.py`).
+
 ## Rules
 - Choose nothing on calibration, test or blind. These ideas came from looking at test and blind errors, so any V2.2 score
   on them is descriptive, not independent evidence. The sample in C is the independent test.
