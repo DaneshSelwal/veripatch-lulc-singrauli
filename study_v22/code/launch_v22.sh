@@ -38,6 +38,13 @@ case "$JOB" in
     owner=daneshselwal; profile=selwal; script=select_a2_val_only.py; title="Singrauli V22 A2 Select Val"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-a2-select-val"
     datasets=''
     ksources='"daneshjangra/singrauli-v22-a2-tm56-seeds","sujalml/singrauli-v22-a2-tm56-seeds-b","daneshjangra/singrauli-v21-c1-tm56-3s","daneshselwal/singrauli-v21-c2-prithvi56","sujalml/singrauli-v21-c3-full163-3s","daneshjangra/singrauli-v21-c4-tm-large56","daneshselwal/singrauli-v21-b3-gbdt56"';;
+  v22-ens-lock-val)
+    owner=daneshselwal; profile=selwal; script=lock_v22_ensemble_val.py; title="Singrauli V22 Ens Lock Val"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-ens-lock-val"
+    datasets=''
+    ksources='"daneshselwal/singrauli-v22-a2-select-val","daneshselwal/singrauli-v22-a1-conv56-seeds","daneshjangra/singrauli-v21-c1-tm56-3s","daneshselwal/singrauli-v21-c2-prithvi56","sujalml/singrauli-v21-c3-full163-3s","daneshjangra/singrauli-v21-c4-tm-large56","daneshselwal/singrauli-v21-b3-gbdt56"';;
+  v22-eval-holdout)
+    owner=daneshselwal; profile=selwal; script=eval_v22_holdout.py; title="Singrauli V22 Eval Holdout"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-eval-holdout"
+    ksources='"daneshselwal/singrauli-v22-ens-lock-val","daneshselwal/singrauli-v22-a2-select-val","daneshselwal/singrauli-v22-a1-conv56-seeds","daneshselwal/singrauli-v21-phase3-eval-uq","daneshjangra/singrauli-v21-c1-tm56-3s","daneshselwal/singrauli-v21-c2-prithvi56","sujalml/singrauli-v21-c3-full163-3s","daneshjangra/singrauli-v21-c4-tm-large56","daneshselwal/singrauli-v21-b3-gbdt56","daneshjangra/singrauli-locked-dynamic-44","daneshjangra/singrauli-wave2-dynamic-44"';;
   task-b-twolevel)
     owner=daneshselwal; profile=selwal; script=task_b_twolevel_legend.py; title="Singrauli V22 B TwoLevel Legend"; gpu=false; internet=false; bundle_common=false; bundle_f56=false; slug_override="singrauli-v22-b-twolevel-legend"
     ksources='"daneshselwal/singrauli-v21-phase3-eval-uq","daneshjangra/singrauli-v21-c1-tm56-3s","daneshjangra/singrauli-locked-dynamic-44"';;

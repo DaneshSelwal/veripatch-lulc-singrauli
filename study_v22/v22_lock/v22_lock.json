@@ -1,0 +1,231 @@
+{
+  "status": "LOCKED_VAL_ONLY_BEFORE_TEST_BLIND",
+  "split_fingerprint": "9695d0c78bb2bda3da06a38b72e5d9a7512de7b71707b17c0254e082eee07198",
+  "plan_commit": "b560937",
+  "a2_winner": "p50_g1_base",
+  "a1_winner": "p50_g3",
+  "selection_rule": "Among 8 V2.2 strategies, require 9-fold val block-CV macro F1 >= V21_ENS_PRIMARY - 0.005, then lowest 9-fold val block-CV NLL.",
+  "per_model_temperatures": {
+    "tm56_3s": 1.009881,
+    "prithvi56": 1.053611,
+    "dynlocal56_3s": 0.96014,
+    "tm_large56": 1.062943,
+    "catboost56": 1.028437,
+    "v22_a2_winner_3s": 0.974032,
+    "v22_a1_winner_3s": 1.059115
+  },
+  "single_models_val": {
+    "tm56_3s": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.82769,
+        "macro_f1": 0.80718,
+        "nll": 0.49086
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.82769,
+        "macro_f1": 0.80718,
+        "nll": 0.49081
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.79762,
+        "macro_f1": 0.76649,
+        "nll": 0.62955
+      }
+    },
+    "prithvi56": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.82905,
+        "macro_f1": 0.80698,
+        "nll": 0.51168
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.82905,
+        "macro_f1": 0.80698,
+        "nll": 0.51021
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.78571,
+        "macro_f1": 0.6828,
+        "nll": 0.68659
+      }
+    },
+    "dynlocal56_3s": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.81632,
+        "macro_f1": 0.79349,
+        "nll": 0.51375
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.81632,
+        "macro_f1": 0.79349,
+        "nll": 0.51288
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.82143,
+        "macro_f1": 0.79345,
+        "nll": 0.66728
+      }
+    },
+    "tm_large56": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.81973,
+        "macro_f1": 0.80506,
+        "nll": 0.53846
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.81973,
+        "macro_f1": 0.80506,
+        "nll": 0.53637
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.7619,
+        "macro_f1": 0.71959,
+        "nll": 0.69633
+      }
+    },
+    "catboost56": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.79586,
+        "macro_f1": 0.74606,
+        "nll": 0.53747
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.79586,
+        "macro_f1": 0.74606,
+        "nll": 0.53718
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.78571,
+        "macro_f1": 0.75319,
+        "nll": 0.58448
+      }
+    },
+    "v22_a2_winner_3s": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.82132,
+        "macro_f1": 0.81999,
+        "nll": 0.47955
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.82132,
+        "macro_f1": 0.81999,
+        "nll": 0.47923
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.84524,
+        "macro_f1": 0.8079,
+        "nll": 0.47959
+      }
+    },
+    "v22_a1_winner_3s": {
+      "raw": {
+        "n": 4399,
+        "oa": 0.80882,
+        "macro_f1": 0.80454,
+        "nll": 0.54136
+      },
+      "cal": {
+        "n": 4399,
+        "oa": 0.80882,
+        "macro_f1": 0.80454,
+        "nll": 0.53957
+      },
+      "gold_cal": {
+        "n": 84,
+        "oa": 0.79762,
+        "macro_f1": 0.76719,
+        "nll": 0.60578
+      }
+    }
+  },
+  "v21_reference_ensemble": {
+    "strategy": "V21_ENS_PRIMARY",
+    "mode": "equal_logit",
+    "members": [
+      "tm56_3s",
+      "prithvi56",
+      "dynlocal56_3s",
+      "tm_large56",
+      "catboost56"
+    ],
+    "weights": {
+      "tm56_3s": 0.2,
+      "prithvi56": 0.2,
+      "dynlocal56_3s": 0.2,
+      "tm_large56": 0.2,
+      "catboost56": 0.2
+    },
+    "ensemble_temperature": 0.985598,
+    "val_blockcv_oa": 0.83087,
+    "val_blockcv_f1": 0.82115,
+    "val_blockcv_nll": 0.46609,
+    "val_gold_oa": 0.7619,
+    "val_gold_f1": 0.73064,
+    "val_gold_nll": 0.59539
+  },
+  "primary_ensemble": {
+    "strategy": "V22_ADD_A2",
+    "mode": "equal_logit",
+    "members": [
+      "tm56_3s",
+      "prithvi56",
+      "dynlocal56_3s",
+      "tm_large56",
+      "catboost56",
+      "v22_a2_winner_3s"
+    ],
+    "weights": {
+      "tm56_3s": 0.16666667,
+      "prithvi56": 0.16666667,
+      "dynlocal56_3s": 0.16666667,
+      "tm_large56": 0.16666667,
+      "catboost56": 0.16666667,
+      "v22_a2_winner_3s": 0.16666667
+    },
+    "ensemble_temperature": 0.983835,
+    "val_blockcv_oa": 0.83019,
+    "val_blockcv_f1": 0.82356,
+    "val_blockcv_nll": 0.46267,
+    "val_gold_oa": 0.79762,
+    "val_gold_f1": 0.76274,
+    "val_gold_nll": 0.56515
+  },
+  "mixed_only_reference": {
+    "strategy": "V22_MIXED_ONLY",
+    "mode": "equal_logit",
+    "members": [
+      "v22_a2_winner_3s",
+      "v22_a1_winner_3s"
+    ],
+    "weights": {
+      "v22_a2_winner_3s": 0.5,
+      "v22_a1_winner_3s": 0.5
+    },
+    "ensemble_temperature": 0.978296,
+    "val_blockcv_oa": 0.8195,
+    "val_blockcv_f1": 0.82408,
+    "val_blockcv_nll": 0.48653,
+    "val_gold_oa": 0.83333,
+    "val_gold_f1": 0.80415,
+    "val_gold_nll": 0.516
+  },
+  "elapsed_sec": 9.9
+}
