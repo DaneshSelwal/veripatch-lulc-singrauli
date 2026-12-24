@@ -1,0 +1,44 @@
+{
+  "config": "ohem_pair_mine",
+  "arch": "DynamicLocalV21",
+  "seed": 42,
+  "best_ep": 20,
+  "best_tag": "raw",
+  "val": {
+    "n": 4399,
+    "oa": 0.79518,
+    "macro_f1": 0.77134,
+    "nll": 0.60864,
+    "pair_forest_f1": 0.69053,
+    "pair_mining_f1": 0.78683,
+    "pair_crop_f1": 0.83569,
+    "pair_err_forest": 354,
+    "pair_err_mining": 74,
+    "pair_err_crop": 101
+  },
+  "val_gold": {
+    "n": 84,
+    "oa": 0.78571,
+    "macro_f1": 0.66638,
+    "nll": 0.7805,
+    "pair_forest_f1": 0.82639,
+    "pair_mining_f1": 0.7,
+    "pair_crop_f1": 0.68182,
+    "pair_err_forest": 2,
+    "pair_err_mining": 3,
+    "pair_err_crop": 3
+  },
+  "val_pasted": {
+    "n": 4399,
+    "oa": 0.05456,
+    "macro_f1": 0.03887,
+    "nll": 5.41581,
+    "pair_forest_f1": 0.06582,
+    "pair_mining_f1": 0.02236,
+    "pair_crop_f1": 0.06272,
+    "pair_err_forest": 421,
+    "pair_err_mining": 13,
+    "pair_err_crop": 346
+  },
+  "mean_3nll": 2.26832
+}

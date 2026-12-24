@@ -1,0 +1,44 @@
+{
+  "config": "focal_ohem_paste50",
+  "arch": "DynamicLocalV21",
+  "seed": 42,
+  "best_ep": 18,
+  "best_tag": "raw",
+  "val": {
+    "n": 4399,
+    "oa": 0.81791,
+    "macro_f1": 0.78818,
+    "nll": 0.5203,
+    "pair_forest_f1": 0.74162,
+    "pair_mining_f1": 0.76828,
+    "pair_crop_f1": 0.8654,
+    "pair_err_forest": 321,
+    "pair_err_mining": 71,
+    "pair_err_crop": 83
+  },
+  "val_gold": {
+    "n": 84,
+    "oa": 0.69048,
+    "macro_f1": 0.61645,
+    "nll": 0.76331,
+    "pair_forest_f1": 0.7451,
+    "pair_mining_f1": 0.73333,
+    "pair_crop_f1": 0.49167,
+    "pair_err_forest": 3,
+    "pair_err_mining": 2,
+    "pair_err_crop": 6
+  },
+  "val_pasted": {
+    "n": 4399,
+    "oa": 0.78404,
+    "macro_f1": 0.7236,
+    "nll": 0.61305,
+    "pair_forest_f1": 0.71429,
+    "pair_mining_f1": 0.68157,
+    "pair_crop_f1": 0.82234,
+    "pair_err_forest": 313,
+    "pair_err_mining": 94,
+    "pair_err_crop": 101
+  },
+  "mean_3nll": 0.63222
+}

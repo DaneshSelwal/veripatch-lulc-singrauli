@@ -1,0 +1,44 @@
+{
+  "config": "focal_ohem_paste50",
+  "arch": "TerraMindBase",
+  "seed": 42,
+  "best_ep": 3,
+  "best_tag": "ema",
+  "val": {
+    "n": 4399,
+    "oa": 0.82428,
+    "macro_f1": 0.80545,
+    "nll": 0.48983,
+    "pair_forest_f1": 0.72108,
+    "pair_mining_f1": 0.81231,
+    "pair_crop_f1": 0.84551,
+    "pair_err_forest": 299,
+    "pair_err_mining": 59,
+    "pair_err_crop": 94
+  },
+  "val_gold": {
+    "n": 84,
+    "oa": 0.80952,
+    "macro_f1": 0.70809,
+    "nll": 0.532,
+    "pair_forest_f1": 0.76471,
+    "pair_mining_f1": 0.82857,
+    "pair_crop_f1": 0.6186,
+    "pair_err_forest": 3,
+    "pair_err_mining": 2,
+    "pair_err_crop": 5
+  },
+  "val_pasted": {
+    "n": 4399,
+    "oa": 0.77086,
+    "macro_f1": 0.70753,
+    "nll": 0.63892,
+    "pair_forest_f1": 0.66544,
+    "pair_mining_f1": 0.66692,
+    "pair_crop_f1": 0.81002,
+    "pair_err_forest": 334,
+    "pair_err_mining": 90,
+    "pair_err_crop": 116
+  },
+  "mean_3nll": 0.55358
+}

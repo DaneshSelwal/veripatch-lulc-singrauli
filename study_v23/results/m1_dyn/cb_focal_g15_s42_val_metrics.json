@@ -1,0 +1,44 @@
+{
+  "config": "cb_focal_g15",
+  "arch": "DynamicLocalV21",
+  "seed": 42,
+  "best_ep": 16,
+  "best_tag": "ema",
+  "val": {
+    "n": 4399,
+    "oa": 0.81382,
+    "macro_f1": 0.78437,
+    "nll": 0.51223,
+    "pair_forest_f1": 0.71764,
+    "pair_mining_f1": 0.77884,
+    "pair_crop_f1": 0.85159,
+    "pair_err_forest": 331,
+    "pair_err_mining": 73,
+    "pair_err_crop": 110
+  },
+  "val_gold": {
+    "n": 84,
+    "oa": 0.7381,
+    "macro_f1": 0.63747,
+    "nll": 0.65902,
+    "pair_forest_f1": 0.72755,
+    "pair_mining_f1": 0.79221,
+    "pair_crop_f1": 0.62698,
+    "pair_err_forest": 3,
+    "pair_err_mining": 2,
+    "pair_err_crop": 3
+  },
+  "val_pasted": {
+    "n": 4399,
+    "oa": 0.05001,
+    "macro_f1": 0.03464,
+    "nll": 4.30245,
+    "pair_forest_f1": 0.06033,
+    "pair_mining_f1": 0.02863,
+    "pair_crop_f1": 0.05929,
+    "pair_err_forest": 373,
+    "pair_err_mining": 14,
+    "pair_err_crop": 350
+  },
+  "mean_3nll": 1.82457
+}

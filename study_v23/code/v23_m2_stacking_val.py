@@ -208,22 +208,35 @@ def build_stack_features(z_list):
 
 
 def fit_simplex_weights(z_arr, y_true, lam):
-    m = z_arr.shape[1]
-    idx = np.arange(len(y_true))
+    n, m, c = z_arr.shape
+    idx = np.arange(n)
+    inv_n = 1.0 / n
     z_eq_w = 1.0 / m
+    y_oh = np.eye(c, dtype=np.float64)[y_true]
+    lt_lo, lt_hi = math.log(0.25), math.log(4.0)
 
-    def obj(theta):
-        logits_w = theta[:m] - theta[:m].max()
-        w = np.exp(logits_w)
+    def obj_and_grad(theta):
+        lw = theta[:m] - theta[:m].max()
+        w = np.exp(lw)
         w /= w.sum()
-        t = math.exp(np.clip(theta[m], math.log(0.25), math.log(4.0)))
-        z_comb = np.tensordot(z_arr, w, axes=([1], [0])) / t
-        nll = -log_softmax(z_comb, axis=1)[idx, y_true].mean()
-        reg = lam * np.sum((w - z_eq_w) ** 2)
-        return float(nll + reg)
+        lt = float(theta[m])
+        t = math.exp(lt)
+        z_raw = np.tensordot(z_arr, w, axes=([1], [0]))  # (n, c)
+        z_comb = z_raw / t
+        lp = log_softmax(z_comb, axis=1)
+        p = np.exp(lp)
+        nll = -float(lp[idx, y_true].mean())
+        diff_w = w - z_eq_w
+        reg = lam * float(np.sum(diff_w * diff_w))
+        dz = (p - y_oh) * (inv_n / t)  # (n, c)
+        gw = np.einsum("nc,nmc->m", dz, z_arr) + 2.0 * lam * diff_w
+        # Softmax Jacobian: dL/dlw = w * (gw - sum(w * gw))
+        g_lw = w * (gw - float(np.dot(w, gw)))
+        g_lt = -float(np.sum(dz * z_raw))
+        return nll + reg, np.append(g_lw, g_lt)
 
     x0 = np.zeros(m + 1, dtype=np.float64)
-    res = minimize(obj, x0, method="L-BFGS-B", bounds=[(-6.0, 6.0)] * m + [(math.log(0.25), math.log(4.0))])
+    res = minimize(obj_and_grad, x0, jac=True, method="L-BFGS-B", bounds=[(-6.0, 6.0)] * m + [(lt_lo, lt_hi)])
     lw = res.x[:m] - res.x[:m].max()
     w = np.exp(lw)
     w /= w.sum()
@@ -232,24 +245,36 @@ def fit_simplex_weights(z_arr, y_true, lam):
 
 
 def fit_classwise_weights(z_arr, y_true, lam):
-    """6x10 weights shrunk toward uniform 1/M, column-normalized via softmax."""
-    m, c = z_arr.shape[1], z_arr.shape[2]
-    idx = np.arange(len(y_true))
+    """6x10 weights shrunk toward uniform 1/M, column-normalized via softmax (analytic gradient)."""
+    n, m, c = z_arr.shape
+    idx = np.arange(n)
+    inv_n = 1.0 / n
     u = 1.0 / m
+    y_oh = np.eye(c, dtype=np.float64)[y_true]
+    lt_lo, lt_hi = math.log(0.25), math.log(4.0)
 
-    def obj(theta):
+    def obj_and_grad(theta):
         lw = theta[:m * c].reshape(m, c)
         lw = lw - lw.max(axis=0, keepdims=True)
         w = np.exp(lw)
         w /= w.sum(axis=0, keepdims=True)
-        t = math.exp(np.clip(theta[m * c], math.log(0.25), math.log(4.0)))
-        z_comb = (z_arr * w[None, :, :]).sum(axis=1) / t
-        nll = -log_softmax(z_comb, axis=1)[idx, y_true].mean()
-        reg = lam * np.sum((w - u) ** 2)
-        return float(nll + reg)
+        lt = float(theta[m * c])
+        t = math.exp(lt)
+        z_raw = np.einsum("nmc,mc->nc", z_arr, w)
+        z_comb = z_raw / t
+        lp = log_softmax(z_comb, axis=1)
+        p = np.exp(lp)
+        nll = -float(lp[idx, y_true].mean())
+        diff_w = w - u
+        reg = lam * float(np.sum(diff_w * diff_w))
+        dz = (p - y_oh) * (inv_n / t)
+        gw = np.einsum("nc,nmc->mc", dz, z_arr) + 2.0 * lam * diff_w
+        g_lw = w * (gw - np.sum(w * gw, axis=0, keepdims=True))
+        g_lt = -float(np.sum(dz * z_raw))
+        return nll + reg, np.append(g_lw.ravel(), g_lt)
 
     x0 = np.zeros(m * c + 1, dtype=np.float64)
-    res = minimize(obj, x0, method="L-BFGS-B", bounds=[(-4.0, 4.0)] * (m * c) + [(math.log(0.25), math.log(4.0))], options={"maxiter": 200})
+    res = minimize(obj_and_grad, x0, jac=True, method="L-BFGS-B", bounds=[(-4.0, 4.0)] * (m * c) + [(lt_lo, lt_hi)], options={"maxiter": 200})
     lw = res.x[:m * c].reshape(m, c)
     lw = lw - lw.max(axis=0, keepdims=True)
     w = np.exp(lw)
@@ -470,16 +495,16 @@ def run_pool(pool_name, members, val_logits, y_va, b_va, va_gold_mask, folds, ub
                 imt = ~imv
                 cb_in = CatBoostClassifier(
                     loss_function="MultiClass", depth=3, l2_leaf_reg=15.0,
-                    learning_rate=0.04, iterations=600, random_seed=SEED, verbose=0,
-                    allow_writing_files=False,
+                    learning_rate=0.05, iterations=350, random_seed=SEED, verbose=0,
+                    thread_count=-1, allow_writing_files=False,
                 )
-                cb_in.fit(Xg_tr[imt], yt[imt], eval_set=(Xg_tr[imv], yt[imv]), early_stopping_rounds=40, verbose=False)
-                cb_iters.append(max(30, int(cb_in.get_best_iteration() or 100)))
+                cb_in.fit(Xg_tr[imt], yt[imt], eval_set=(Xg_tr[imv], yt[imv]), early_stopping_rounds=30, verbose=False)
+                cb_iters.append(max(25, int(cb_in.get_best_iteration() or 80)))
             cb_n = int(np.median(cb_iters))
             cb_f = CatBoostClassifier(
                 loss_function="MultiClass", depth=3, l2_leaf_reg=15.0,
-                learning_rate=0.04, iterations=cb_n, random_seed=SEED, verbose=0,
-                allow_writing_files=False,
+                learning_rate=0.05, iterations=cb_n, random_seed=SEED, verbose=0,
+                thread_count=-1, allow_writing_files=False,
             )
             cb_f.fit(Xg_tr, yt)
             z_cb_tr = cb_f.predict(Xg_tr, prediction_type="RawFormulaVal")
